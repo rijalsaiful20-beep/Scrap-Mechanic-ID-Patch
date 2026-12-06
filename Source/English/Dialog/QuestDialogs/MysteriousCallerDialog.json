@@ -1,0 +1,135 @@
+{
+	"list" : 
+	[
+		{
+			"entries" : 
+			[
+				{
+					"audio" : "Dialog - Npc",
+					"lines" : 
+					[
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q01_02_01",
+							"text" : "Hey! Hey! You're the Wonk man, aren't you? Thank the stars, you're here, those bots are smashin' up the place!"
+						}
+					],
+					"name" : "FirstEncounter",
+					"speaker" : "#{DIALOG_NAME_HUBERT}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"lines" : 
+					[
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q01_03_01",
+							"text" : "Come on, Wonk man! Show 'em who's boss!"
+						}
+					],
+					"name" : "Combat1",
+					"speaker" : "#{DIALOG_NAME_HUBERT}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"lines" : 
+					[
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q01_03_02",
+							"text" : "Smash them clankers!"
+						}
+					],
+					"name" : "Combat2",
+					"speaker" : "#{DIALOG_NAME_HUBERT}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"lines" : 
+					[
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q01_04_01",
+							"text" : "Thunderation, Wonk man, you sure showed them bots what for!"
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q01_04_02",
+							"text" : "Not that I'm complainin', I know how busy corporate is."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q01_04_03",
+							"text" : "But that's why I'm payin' my fees, yes sir. Hubert F. Armer knows Wonk gets it done!"
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q01_04_04",
+							"text" : "Now where's the rest of the planetary support team?"
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q01_04_05",
+							"text" : "Wait. So it's just you? No, that won't do. That won't do at all."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q01_04_06",
+							"text" : "I'm a tiller and a gardener, not a fighting man. You know this is the bravest I've ever been in my whole dang life."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q01_04_07",
+							"text" : "And everyone else, well, they're worse than I am. This wasn't supposed to happen."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q01_04_08",
+							"text" : "When we bought those bots from Wonk, we thought they was gonna make our lives easier."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q01_04_09",
+							"text" : "And they did...so we bought more of them. Had them do all the work."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q01_04_10",
+							"text" : "And then something happened and...well, they went all homicidey."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q01_04_11",
+							"text" : "No warning, either. One of them just ran its weed whacker against my face. Got away without a scratch, thank the stars."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q01_04_12",
+							"text" : "You know, since it's just you here, I was wonderin'. You seem to have a knack for busting up clankers."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q01_04_13",
+							"text" : "There's this gaggle of Haybots out by the ol' homesteads. They like to go out from time to time an' attack us."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q01_04_14",
+							"text" : "Could you go and clear them out? We'd be so very thankful if you would."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q01_04_15",
+							"text" : "You will? Woo-ee, that's music to my ears! Let me know when you got rid of 'em."
+						}
+					],
+					"name" : "PostFight",
+					"speaker" : "#{DIALOG_NAME_HUBERT}"
+				}
+			],
+			"speaker" : "#{DIALOG_NAME_HUBERT}",
+			"title" : "Stranger in Need",
+			"uuid" : "f69bfef8-ab83-4896-9ad1-5ce883d6f8ac"
+		}
+	]
+}

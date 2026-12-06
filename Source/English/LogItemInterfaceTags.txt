@@ -1,0 +1,80 @@
+LOG_CRASHED_SHIP_TITLE Crashed Ship
+LOG_CRASHED_SHIP_DESC Better keep the ship coordinates handy. This ship may be the only way off the planet. There might be a way to get it up and running. Press the waypoint button to track this location in the compass.
+
+LOG_MECHANIC_STATION_TITLE Mechanic Station
+LOG_MECHANIC_STATION_DESC A home away from home for any Mechanic. Should have tools and equipment necessary for building and surviving. Press the waypoint button to track this location in the compass.
+
+LOG_PACKINGSTATION_VEG_TITLE Vegetable Packing Station
+LOG_PACKINGSTATION_VEG_DESC Bring vegetables to the Packing Station and get them packed into crates to be transported and delivered to the Hideout. Press the waypoint button to track this location in the compass.
+
+LOG_PACKINGSTATION_FRUIT_TITLE Fruit Packing Station
+LOG_PACKINGSTATION_FRUIT_DESC Bring fruit to the Packing Station and get them packed into crates to be transported and delivered to the Hideout. Press the waypoint button to track this location in the compass.
+
+LOG_HIDEOUT_TITLE Hideout
+LOG_HIDEOUT_DESC The Farmers have had a rough time with all the malfunctioning bots. Check in on them every now and then and do some trading. Press the waypoint button to track this location in the compass.
+
+LOG_GARAGE_TITLE Scrap Garage
+LOG_GARAGE_DESC The Scrap Garage is a place where creations can be built from blueprints. There seems to be a control panel on the second floor. Press the waypoint button to track this location in the compass.
+
+LOG_MININGHUB_TITLE Mining Hub
+LOG_MININGHUB_DESC The Mining Hub seems to have played a central role in the mine before the collapse. It should have the tools and equipment necessary for building and surviving. Press the waypoint button to track this location in the compass.
+
+LOG_WAREHOUSE_KEY_TITLE Warehouse Key
+LOG_WAREHOUSE_KEY_DESC The Warehouse needs to get investigated. But before entering, it would be a good idea to stack up on a lot of potato ammo and food. The warehouse is an extremely dangerous place.
+Once inside, approach it slowly and tactically.
+
+LOG_WAREHOUSE_MASTERKEY_TITLE Warehouse Master Key
+LOG_WAREHOUSE_MASTERKEY_DESC A ultra-rare master key that grants access to a forbidden area in the Warehouse.
+
+LOG_UNDERGROUND_ELEVATOR_01_TITLE Collapsed Mine Key
+LOG_UNDERGROUND_ELEVATOR_01_DESC A key that should unlock the old mine on the excavation island. Very little is known about what lies within.
+
+LOG_ACCESSCARD_01_TITLE Access Card 1
+LOG_ACCESSCARD_01_DESC An executive at Wonk likely misplaced this access card. The underground elevator levels are secured by the company’s unconventional paywall system. This card unlocks additional floors as soon as the bank quota is fulfilled. 
+
+LOG_ACCESSCARD_02_TITLE Access Card 2
+LOG_ACCESSCARD_02_DESC An executive at Wonk likely misplaced this access card. The underground elevator levels are secured by the company’s unconventional paywall system. This card unlocks additional floors as soon as the bank quota is fulfilled.
+
+LOG_ACCESSCARD_03_TITLE Access Card 3
+LOG_ACCESSCARD_03_DESC An executive at Wonk likely misplaced this access card. The underground elevator levels are secured by the company’s unconventional paywall system. This card unlocks additional floors as soon as the bank quota is fulfilled.
+
+LOG_ACCESSCARD_04_TITLE Access Card 4
+LOG_ACCESSCARD_04_DESC An executive at Wonk likely misplaced this access card. The underground elevator levels are secured by the company’s unconventional paywall system. This card unlocks additional floors as soon as the bank quota is fulfilled.
+
+LOG_GROWLAB_01_TITLE Growlab 1
+LOG_GROWLAB_01_DESC The farmers used these facilities to grow and experiment on non-Wonk regulated seeds, but they have now become infested with bots. The Growlab is a hostile place. Going there well equipped is recommended. This Growlab might contain carrot seeds...
+
+LOG_GROWLAB_02_TITLE Growlab 2
+LOG_GROWLAB_02_DESC The farmers used these facilities to grow and experiment on non-Wonk regulated seeds, but they have now become infested with bots. The Growlab is a hostile place. Going there well equipped is recommended. This Growlab might contain redbeat seeds...
+
+LOG_GROWLAB_03_TITLE Growlab 3
+LOG_GROWLAB_03_DESC The farmers used these facilities to grow and experiment on non-Wonk regulated seeds, but they have now become infested with bots. The Growlab is a hostile place. Going there well equipped is recommended. This Growlab might contain banana seeds...
+
+LOG_GROWLAB_04_TITLE Growlab 4
+LOG_GROWLAB_04_DESC The farmers used these facilities to grow and experiment on non-Wonk regulated seeds, but they have now become infested with bots. The Growlab is a hostile place. Going there well equipped is recommended. This Growlab might contain blueberry seeds...
+
+LOG_GROWLAB_05_TITLE Growlab 5
+LOG_GROWLAB_05_DESC The farmers used these facilities to grow and experiment on non-Wonk regulated seeds, but they have now become infested with bots. The Growlab is a hostile place. Going there well equipped is recommended. This Growlab might contain orange seeds...
+
+LOG_GROWLAB_06_TITLE Growlab 6
+LOG_GROWLAB_06_DESC The farmers used these facilities to grow and experiment on non-Wonk regulated seeds, but they have now become infested with bots. The Growlab is a hostile place. Going there well equipped is recommended. This Growlab might contain broccoli seeds...
+
+LOG_GROWLAB_07_TITLE Growlab 7
+LOG_GROWLAB_07_DESC The farmers used these facilities to grow and experiment on non-Wonk regulated seeds, but they have now become infested with bots. The Growlab is a hostile place. Going there well equipped is recommended. This Growlab might contain pineapple seeds...
+
+LOG_AUDIOLOG_SUMMARY SUMMARY
+
+LOG_AUDIOLOG_01_TITLE Audio Log 1
+LOG_AUDIOLOG_01_DESC A salvaged recording from a stranded Wonk mechanic named Lorenzo Lazers. With his ship having crashed on the planet and supplies running out, he sets off to the nearest Wonk Warehouse in hopes of finding supplies.
+
+LOG_AUDIOLOG_02_TITLE Audio Log 2
+LOG_AUDIOLOG_02_DESC Starved and hunted by rogue robots on his way to the Warehouse, Lorenzo has managed to put together some weapons to defend himself from his attackers. His fate is, for the time being, unknown.
+
+LOG_AUDIOLOG_03_TITLE Audio Log 3
+LOG_AUDIOLOG_03_DESC Stuck in the Warehouse for a considerable amount of time, Lorenzo realizes he needs to find a way off the planet. Drawn by loud, rumbling noises from the top of the Warehouse, he decides to investigate.
+
+LOG_BABYWOC_WHISTLE_TITLE New Best Friend
+LOG_BABYWOC_WHISTLE_DESC Use the whistle to summon or recall your companion. Can carry a revival baguette and a glowstick to help you survive.
+
+LOG_LORENZO_PHOTO_TITLE Mama Lazers Picture Frame
+LOG_LORENZO_PHOTO_DESC A precious picture with a good memory. Bring it back to Lorenzo.

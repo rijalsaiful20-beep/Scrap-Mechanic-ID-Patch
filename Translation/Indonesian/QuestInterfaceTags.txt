@@ -1,0 +1,437 @@
+﻿
+---- Main Quests in order -----
+--------------------------------------------------------------------------
+QUEST_TUTORIAL_TITLE Getting Started
+QUEST_TUTORIAL_FIRE_DESC No time to rest; put out the burning ship!
+QUEST_TUTORIAL_BUCKET Find a #FFFFC0bucket#FFFFFF of water
+QUEST_TUTORIAL_EXTINGUISH Put out all fires #FFFFC0inside#FFFFFF the ship
+QUEST_TUTORIAL_POWER_DESC The power is out. Search the crash site for the missing battery!
+QUEST_TUTORIAL_CONNECT_DESC The ship's console is broken and the wiring is severed.
+QUEST_TUTORIAL_CRAFT Craft a #FFFFC0Connect Tool
+QUEST_TUTORIAL_CONNECT Reconnect the ship's console
+QUEST_TUTORIAL_USE_CONSOLE_DESC The ship's console is now up and running.
+QUEST_TUTORIAL_USE_CONSOLE Use the ship's console
+QUEST_TUTORIAL_FIND_STATION_DESC The #FFFFC0Logbook#FFFFFF is an essential tool for every Mechanic.
+QUEST_TUTORIAL_OPEN Press #FFFFC0%s#FFFFFF to open the #FFFFC0Logbook
+QUEST_TUTORIAL_TRACK Set a waypoint to the #FFFFC0Mechanic Station#FFFFFF
+
+--------------------------------------------------------------------------
+QUEST_MECHANICSTATION_TITLE The Mechanic Station
+QUEST_MECHANICSTATION_FIND_DESC The planetary #FFFFC0Mechanic station#FFFFFF should have the equipment you need to survive.
+QUEST_MECHANICSTATION_FIND Reach the #FFFFC0Mechanic Station#FFFFFF
+QUEST_MECHANICSTATION_INVESTIGATE Investigate the Station
+QUEST_MECHANICSTATION_BATTERY_DESC You must restore power to the control panel.
+QUEST_MECHANICSTATION_CRAFTBOT_DESC You need a #FFFFC0Craftbot#FFFFFF to build better things to survive!
+QUEST_MECHANICSTATION_BUILD_CRAFTBOT Build a #FFFFC0Craftbot
+
+--------------------------------------------------------------------------
+
+QUEST_FIND_BATTERY Find the #FFFFC0Master Battery #FFFFFFnearby
+QUEST_RESTORE_POWER Restore power
+--------------------------------------------------------------------------
+
+QUEST_MYSTERIOUSCALLER_TITLE A Stranger in Need
+QUEST_MYSTERIOUSCALLER_HIDEOUT_DESC The stranger sounds distressed. Find out what's going on.
+QUEST_MYSTERIOUSCALLER_HIDEOUT_FIND Find the Stranger
+QUEST_MYSTERIOUSCALLER_DEFEND_DESC The stranger is under attack. Help him!
+QUEST_MYSTERIOUSCALLER_DEFEND Defend the Stranger
+QUEST_MYSTERIOUSCALLER_APPROACH Approach the Stranger
+QUEST_MYSTERIOUSCALLER_RUINS_DESC Help Hubert clear out the bots.
+QUEST_MYSTERIOUSCALLER_RUINS_FIND Go to the #FFFFC0nearby ruin
+QUEST_MYSTERIOUSCALLER_RUINS_DESTROY Destroy all bots
+
+--------------------------------------------------------------------------
+
+QUEST_FEEDTHEFARMERS_TITLE Palate Cleanser
+QUEST_FEEDTHEFARMERS_FIND_DESC The Farmers' are starving. Help them out!
+QUEST_FEEDTHEFARMERS_FIND_STATION Find the nearby #FFFFC0Packing Station#FFFFFF
+QUEST_FEEDTHEFARMERS_TOMATOES Tomatoes deposited
+QUEST_FEEDTHEFARMERS_DELIVER_CRATE_DESC Return to the #FFFFC0Farmers' Hideout.#FFFFFF
+QUEST_FEEDTHEFARMERS_DELIVER_CRATE Deliver the crate to the Hideout
+QUEST_FEEDTHEFARMERS_DEPOSIT_CRATE Deposit the crate at the Trader
+
+--------------------------------------------------------------------------
+
+QUEST_CLEARMINIDUNGEON_TITLE A Farmers Side Hustle 
+QUEST_CLEARMINIDUNGEON_HUBERT_DESC Find out what Hubert's up to.
+QUEST_CLEARMINIDUNGEON_KEY Take the #FFFFC0Growlab Key
+QUEST_CLEARMINIDUNGEON_TRACK_DESC Track the Growlab's location from the #FFFFC0Logbook.
+QUEST_CLEARMINIDUNGEON_ENTER Enter the #FFFFC0Growlab#FFFFFF
+QUEST_CLEARMINIDUNGEON_END_DESC Explore the #FFFFC0Growlab.
+QUEST_CLEARMINIDUNGEON_END Reach the end
+QUEST_CLEARMINIDUNGEON_REWARD Claim your reward
+QUEST_CLEARMINIDUNGEON_EXIT Exit through the #FFFFC0trash chute
+
+--------------------------------------------------------------------------
+
+QUEST_WATCHTOWER_TITLE Home is Where Your Couch Is
+QUEST_WATCHTOWER_BUILD_DESC Help Hubert rebuild his tower. See the required materials in the #FFFFC0console#FFFFFF or the #FFFFC0Quest log.
+QUEST_WATCHTOWER_BUILD Rebuild Hubert's Watchtower
+
+--------------------------------------------------------------------------
+
+QUEST_FINDRECORDING_TITLE Lost and Found
+QUEST_FINDRECORDING_RECORDING_DESC Meet Hubert at the entrance to the #FFFFC0Hideout.#FFFFFF
+QUEST_FINDRECORDING_RECORDING_LISTEN Get and listen to the #FFFFC0Audio Log#FFFFFF from Hubert
+QUEST_FINDRECORDING_FIND_DESC Find the #FFFFC0abandoned bunks#FFFFFF mentioned in the recording.
+QUEST_FIND_LOCATION_BUNKS Find the #FFFFC0Bunks
+QUEST_FINDRECORDING_INVESTIGATE Investigate the #FFFFC0Bunks
+QUEST_FINDRECORDING_RETRIEVE_DESC There's another recording here, retrieve and play it.
+QUEST_FINDRECORDING_RETRIEVE_LISTEN Listen to the #FFFFC0Audio Log
+
+--------------------------------------------------------------------------
+
+QUEST_CLEARWAREHOUSE_TITLE The Warehouse
+QUEST_CLEARWAREHOUSE_KEY Take the #FFFFC0Warehouse Key
+QUEST_CLEARWAREHOUSE_LOOK_DESC Reach the Warehouse and look for the #FFFFC0Mechanic#FFFFFF that made the recordings.
+QUEST_CLEARWAREHOUSE_FIND Find the #FFFFC0Warehouse
+QUEST_CLEARWAREHOUSE_ENTER Enter the #FFFFC0Warehouse
+QUEST_CLEARWAREHOUSE_INVESTIGATE Investigate the #FFFFC0Warehouse
+QUEST_CLEARWAREHOUSE_SHAKING_DESC The Warehouse is shaking. Something big is on the roof.
+QUEST_CLEARWAREHOUSE_ROOF Reach the roof
+QUEST_CLEARWAREHOUSE_DEFEAT Defeat the #FFFFC0Trashbot
+
+--------------------------------------------------------------------------
+
+QUEST_WAREHOUSEDESTRUCTIONQUEST_TITLE Wonk-Y Business
+QUEST_WAREHOUSEDESTRUCTIONQUEST_FOLLOW_DESC Lorenzo seems to know what's going on. Follow him
+QUEST_WAREHOUSEDESTRUCTIONQUEST_FOLLOW Follow Lorenzo
+QUEST_WAREHOUSEDESTRUCTIONQUEST_BREAK_CHEST Break the balloon chest
+QUEST_WAREHOUSEDESTRUCTIONQUEST_APPROACH Approach Lorenzo
+QUEST_WAREHOUSEDESTRUCTIONQUEST_OPEN Interact with console
+QUEST_WAREHOUSEDESTRUCTIONQUEST_BREAK_MAINFRAME_DESC Break the main frame
+QUEST_WAREHOUSEDESTRUCTIONQUEST_BREAK_MAINFRAME Break the main frame
+QUEST_WAREHOUSEDESTRUCTIONQUEST_ESCAPE_DESC The Warehouse is about to self-destruct
+QUEST_WAREHOUSEDESTRUCTIONQUEST_ESCAPE Escape the warehouse
+
+--------------------------------------------------------------------------
+
+QUEST_SAVEWATCHTOWER_TITLE Where's the Fire?
+QUEST_SAVEWATCHTOWER_RETURN_DESC Hubert needs you!
+QUEST_SAVEWATCHTOWER_RETURN Return to the #FFFFC0Hideout
+QUEST_SAVEWATCHTOWER_EXTINGUISH_DESC Help Hubert put out the fires.
+QUEST_SAVEWATCHTOWER_EXTINGUISHER Get Extinguisher from Hubert
+QUEST_SAVEWATCHTOWER_FIRES Put out the fires
+
+--------------------------------------------------------------------------
+
+QUEST_REBUILD_WATCHTOWER_TITLE Built to Last
+QUEST_REBUILD_WATCHTOWER_REBUILD_DESC The Watchtower's wrecked…again. Help Hubert out!
+QUEST_REBUILD_WATCHTOWER_REBUILD Build the new Watchtower
+
+--------------------------------------------------------------------------
+
+QUEST_FINDEXCAVATION_TITLE Down Below
+QUEST_FINDEXCAVATION_LORENZO_DESC Lorenzo says he's got a plan. Best prepare for a long journey!
+QUEST_FINDEXCAVATION_FIND Meet Lorenzo
+QUEST_FINDEXCAVATION_KEY Grab the Key
+QUEST_FINDEXCAVATION_ISLAND_DESC Cross the bridge and search the island for a way #FFFFC0Underground.#FFFFFF
+QUEST_FINDEXCAVATION_PULL_LEVER Pull the lever
+QUEST_FINDEXCAVATION_SEARCH Search the island
+QUEST_FINDEXCAVATION_OPEN_ELEVATOR Enter and use the #FFFFC0Elevator
+QUEST_FINDEXCAVATION_UNDERGROUND_DESC Explore the #FFFFC0Underground.
+QUEST_FINDEXCAVATION_EXPLORE Follow the abandoned tunnel
+
+--------------------------------------------------------------------------
+
+QUEST_ACTIVATE_MININGHUB_TITLE The Mining Hub
+QUEST_ACTIVATE_MININGHUB_POWER_DESC Find #FFFFC0Power-Batteries#FFFFFF and slot them into the stations.
+QUEST_ACTIVATE_MININGHUB_POWER_DISPENSER #FFFFC0Dispenser#FFFFFF Activated
+QUEST_ACTIVATE_MININGHUB_POWER_SMELTER #FFFFC0Smelter#FFFFFF Activated
+QUEST_ACTIVATE_MININGHUB_POWER_CASTER #FFFFC0Caster#FFFFFF Activated
+QUEST_ACTIVATE_MININGHUB_POWER_POWERRAILS #FFFFC0Power Rails#FFFFFF Activated
+QUEST_ACTIVATE_MININGHUB_ACTIVATE_PYLON_MAIN The #FFFFC0Mining Hub#FFFFFF is ready to be activated.
+QUEST_ACTIVATE_MININGHUB_ACTIVATE_PYLON Pull the #FFFFC0Lever
+QUEST_ACTIVATE_MININGHUB_VAULT_DESC The #FFFFC0Mining Hub#FFFFFF has been fully activated and the #FFFFC0Vault#FFFFFF has opened.
+QUEST_ACTIVATE_MININGHUB_ENTER_VAULT Investigate the #FFFFC0Vault
+QUEST_ACTIVATE_MININGHUB_INTERACT_SHOP_WAKE Wake the sleeping bot
+QUEST_ACTIVATE_MININGHUB_INTERACT_SHOP Interact with the bot
+QUEST_ACTIVATE_MININGHUB_PLACE_VALUABLE_DESC The #FFFFC0Mining Hub#FFFFFF has been fully activated and the #FFFFC0Vault#FFFFFF has opened.
+QUEST_ACTIVATE_MININGHUB_PICKUP_VALUABLE Pick up a #FFFFC0Valuable#FFFFFF
+QUEST_ACTIVATE_MININGHUB_PLACE_VALUABLE Place the #FFFFC0Valuable#FFFFFF in the #FFFFC0Vault
+QUEST_ACTIVATE_MININGHUB_GET_CARD Get the #FFFFC0Access Card#FFFFFF from Wonky
+QUEST_ACTIVATE_MININGHUB_GET_CARD_VERSION_2 Get the #FFFFC0Access Card#FFFFFF from Axobot
+
+--------------------------------------------------------------------------
+
+QUEST_VAULT_1_TITLE The Vault
+QUEST_VAULT_1_DESC Take the #FFFFC0Elevator#FFFFFF deeper in search of valuables for the #FFFFC0Vault.
+QUEST_VAULT_STEP_1 Quota progress
+
+--------------------------------------------------------------------------
+
+QUEST_MYSTERIOUS_SIGNAL_TITLE Mysterious Signal
+QUEST_MYSTERIOUS_SIGNAL_GO_TO_STATION_DESC Lorenzo mentioned a signal coming from the floor below.
+QUEST_MYSTERIOUS_SIGNAL_GO_TO_STATION Take the #FFFFC0Elevator#FFFFFF to #FFFFC0Level 3
+QUEST_MYSTERIOUS_SIGNAL_STATION_EXPLORE_AREA Investigate the area
+QUEST_MYSTERIOUS_SIGNAL_EXPLORE_STATION_DESC Lorenzo mentioned a signal coming from the floor below.
+QUEST_MYSTERIOUS_SIGNAL_EXPLORE_STATION Explore the #FFFFC0Station
+QUEST_MYSTERIOUS_SIGNAL_REACH_CONTROL_ROOM_DESC Lorenzo mentioned a signal coming from the floor below.
+QUEST_MYSTERIOUS_SIGNAL_REACH_CONTROL_ROOM Reach the #FFFFC0Control Room
+
+--------------------------------------------------------------------------
+
+QUEST_VAULT_2_TITLE Deep Pockets
+QUEST_VAULT_2_SPEAK_LORENZO Talk with Lorenzo
+QUEST_VAULT_2_SPEAK_LORENZO_DESC Find Lorenzo in the #FFFFC0Mining Hub#FFFFFF to discuss what to do next. 
+QUEST_VAULT_2_DESC Deposit more valuables in the #FFFFC0Vault#FFFFFF and reach the next quota.
+QUEST_VAULT_STEP_2 Quota progress
+
+--------------------------------------------------------------------------
+
+QUEST_SCRAPYARD_TITLE The Stench
+QUEST_SCRAPYARD_DESC The #FFFFC0Elevator#FFFFFF is stuck, something is clogging up the machinery. 
+QUEST_SCRAPYARD_DEFEAT Unclog the #FFFFC0Elevator
+
+--------------------------------------------------------------------------
+
+QUEST_VAULT_3_TITLE Rock and Loaded
+QUEST_VAULT_3_DESC Take the #FFFFC0Elevator#FFFFFF deeper in search of valuables for the #FFFFC0Vault.
+QUEST_VAULT_STEP_3 Vault value deposited
+
+--------------------------------------------------------------------------
+
+QUEST_STATION_2_TITLE Explosive Truth
+QUEST_STATION_2_GO_TO_STATION_DESC Seems like the next level contains another #FFFFC0Station.#FFFFFF Prepare for a fight.
+QUEST_STATION_2_GO_TO_STATION Take the #FFFFC0Elevator#FFFFFF to #FFFFC0Level 6
+QUEST_STATION_2_GO_TO_STATION_ALTERNATE Reach the #FFFFC0Station
+QUEST_STATION_2_REACH_CONTROL_ROOM Reach the #FFFFC0Control Room
+
+--------------------------------------------------------------------------
+
+QUEST_DRILLBOT_FIGHT_TITLE The Gyro-Core
+QUEST_BOSSTRAIN_DESCEND_DESC Wonk's secrets have been revealed. Meet the others at the bottom of the mine.
+QUEST_BOSSTRAIN_ENTER_ELEVATOR Get to the #FFFFC0Elevator
+QUEST_BOSSTRAIN_TAKE_ELEVATOR Take the #FFFFC0Elevator#FFFFFF all the way down
+QUEST_BOSSTRAIN_REACH_LORENZO Reach Lorenzo
+QUEST_BOSSTRAIN_BOSS_DESC The #FFFFC0Gyro-Core#FFFFFF is somewhere close. Take the #FFFFC0Train#FFFFFF and retrieve it.
+QUEST_BOSSTRAIN_SPEAK_LORENZO Speak with Lorenzo to depart
+QUEST_BOSSTRAIN_CORE_DESC The Drillbot has been defeated.
+QUEST_BOSSTRAIN_INSPECT_WRECK Inspect the wreck
+QUEST_BOSSTRAIN_GET_CORE Get the #FFFFC0Gyro-Core#FFFFFF
+QUEST_BOSSTRAIN_CORE_RETRIVED The core has been retrieved. The ship can finally be repaired!
+QUEST_BOSSTRAIN_CORE_RETRIVED_ALTERNATE The #FFFFC0Gyro-Core#FFFFFF has been retrieved. The ship can finally be repaired!
+QUEST_BOSSTRAIN_INSERT_CORE Place the #FFFFC0Gyro-Core#FFFFFF into the #FFFFC0Ship#FFFFFF
+
+--------------------------------------------------------------------------
+
+QUEST_ENDGAME_TITLE One Last Ride
+
+QUEST_ENDGAME_SHIP_DESC Do Lorenzo a small favour while he handles the repairs.
+QUEST_ENDGAME_GOTO_SHIP Retrieve the #FFFFC0Critical Object#FFFFFF
+QUEST_ENDGAME_PICKUP_PHOTO Bring the #FFFFC0Photo#FFFFFF back to Lorenzo
+
+QUEST_ENGAME_GOODBYE_DESC The #FFFFC0Ship#FFFFFF is looking brand new and is ready to depart. Take some time to say goodbye.
+QUEST_ENGAME_GOODBYE_HUBERT Speak with Hubert
+QUEST_ENGAME_GOODBYE_PHAE Speak with Phae
+
+QUEST_ENGAME_FINAL_DESC Lorenzo is ready when you are.
+QUEST_ENGAME_FINAL_DEPART Talk with Lorenzo to #FFFFC0Depart#FFFFFF
+
+--------------------------------------------------------------------------
+
+QUEST_BUILDPLATFORM_DESC Placeholder Description For:
+
+QUEST_FARMER_MEET Meet Hubert at the entrance to the #FFFFC0Hideout.
+QUEST_FARMER_TALK Talk to Hubert
+QUEST_FARMER_LISTEN Listen to Hubert
+QUEST_LORENZO_TALK Talk to Lorenzo
+QUEST_LORENZO_LISTEN Listen to Lorenzo
+QUEST_TAKE_ITEM Take the item
+QUEST_STRANGER_TALK Talk to the stranger
+QUEST_STRANGER_LISTEN Listen to the stranger
+
+QUEST_FIND_LOCATION Find the location
+
+QUEST_PLAY_AUDIO_LOG Play the audio log
+
+QUEST_SHARED_DEFEAT_BOTS Defeat the bots
+
+DIALOG_NAME_FARMER GRUMPY FARMER
+DIALOG_NAME_LORENZO LORENZO
+DIALOG_NAME_MYSTERIOUS ????
+DIALOG_NAME_HUBERT HUBERT
+DIALOG_NAME_PHAE PHAE
+DIALOG_NAME_RECORDING RECORDING
+DIALOG_NAME_BUILDERQUEST_FARMER GRUMPY FARMER
+DIALOG_NAME_BUILDERQUEST_SCRAPPER SCRAP COLLECTOR
+DIALOG_NAME_MAINFRAME MAINFRAME
+DIALOG_NAME_AXOBOT AXOBOT
+
+
+---- Builder Quests in (order) -----
+--------------------------------------------------------------------------
+
+QUEST_SCRAPCAR_TITLE Your First Car
+QUEST_SCRAPCAR_DESC A car is every Mechanics most important mode of transportation. Stay a while and build your first one! 
+QUEST_SCRAPCAR_PLACE_ON_LIFT Place the Builder Guide on the Lift.
+QUEST_BUILDERGUIDE_LIFT Place your lift in the highlighted area.
+QUEST_SCRAPCAR_BUILD_00 Place blocks in the highlighted area. You can rotate blocks and parts by using %s.
+QUEST_SCRAPCAR_BUILD_01 Place blocks in the highlighted area. Hold and drag to place more blocks.
+QUEST_SCRAPCAR_BUILD_02 Place blocks in the highlighted area. Use %s and %s to move the lift up and down.
+QUEST_SCRAPCAR_BUILD_03 Place Bearings to make parts and blocks spin. The Mini Craftbot in the ship can help you craft Bearings.
+QUEST_SCRAPCAR_BUILD_04 Place blocks in the highlighted area.
+QUEST_SCRAPCAR_BUILD_05 Place Bearings so the wheels can spin.
+QUEST_SCRAPCAR_BUILD_06 Place Wheels on the Bearings.
+QUEST_SCRAPCAR_BUILD_07A Add a Driver's Seat. Rotate by pressing %s.
+QUEST_SCRAPCAR_BUILD_07B Connect the Driver's Seat to the Bearings using the Connect Tool. Change rotational direction on the Bearings with the Connect Tool.
+QUEST_SCRAPCAR_BUILD_08 Place and connect a Gas Engine to the Wheels and the Driver's Seat. Change the rotational direction on the left wheels using the Connect Tool.
+QUEST_SCRAPCAR_ADD_FUEL Add Gasoline to the Gas Engine. Gasoline can be found in ruins and later also be crafted from Crude Oil.
+
+--------------------------------------------------------------------------
+
+QUEST_ADVANCED_CAR_TITLE Your Nice Car
+QUEST_ADVANCED_CAR_DESC Build a nice car designed for exploration.
+
+--------------------------------------------------------------------------
+
+QUEST_HARVEST_CAR_TITLE Your Work Car
+QUEST_HARVEST_CAR_DESC Follow the instructions to build a vehicle great for breaking rocks and transporting logs.
+
+--------------------------------------------------------------------------
+
+QUEST_WOCHOUSE_TITLE Home is Where the Woc Is
+QUEST_WOCHOUSE_DESC This farmer's woc looks cold. Build a woc pen!
+QUEST_WOCHOUSE_CHARACTER WORRIED FARMER
+
+--------------------------------------------------------------------------
+
+QUEST_POOP_TITLE Cardboard Munchies
+QUEST_POOP_DESC This Glowbug looks hungry. Get it some cardboard.
+QUEST_POOP_CHARACTER HUNGRY GLOW BUG
+
+--------------------------------------------------------------------------
+
+QUEST_TRADER_TITLE Some Trading
+QUEST_TRADER_DESCRIPTION Complete some more trades.
+QUEST_TRADER_COUNTER Trades fully completed
+
+QUEST_TOTEBOTKEY_TITLE Just a bot in a Cage
+QUEST_TOTEBOTKEY_DESC This Totebot is trapped. You can get it out with a key.
+QUEST_TOTEBOTKEY_CHARACTER CAGED TOTEBOT
+
+--------------------------------------------------------------------------
+
+QUEST_CORNHEART_TITLE Heart of Corn
+QUEST_CORNHEART_DESC This Woc looks sad. A heart of corn should cheer him up!
+QUEST_CORNHEART_CHARACTER LONELY WOC
+
+--------------------------------------------------------------------------
+
+QUEST_COZYBED_TITLE Home is Where You go to Bed
+QUEST_COZYBED_DESC This Farmer looks exhausted. He could use a bed.
+QUEST_COZYBED_CHARACTER SLEEPY FARMER
+
+--------------------------------------------------------------------------
+
+QUEST_XYLOPHONE_TITLE Make Some Noise
+QUEST_XYLOPHONE_DESC This Farmer wants to make some music. A glockenspiel should do it!
+QUEST_XYLOPHONE_CHARACTER INSTRUMENTAL FARMER
+
+--------------------------------------------------------------------------
+
+QUEST_BEESUIT_TITLE Bee Like Me
+QUEST_BEESUIT_DESC This Farmer is trying to harvest some honey. A bee suit should help.
+QUEST_BEESUIT_CHARACTER FORAGING FARMER
+
+--------------------------------------------------------------------------
+
+QUEST_BIGFAN_TITLE If You Can't Take the Heat…
+QUEST_BIGFAN_DESC The Scrapper can't stand the heat. He could use a giant fan.
+
+--------------------------------------------------------------------------
+
+QUEST_CAROUSEL_TITLE Round She Goes
+QUEST_CAROUSEL_DESC The Scrapper is bored. He could use a carousel.
+
+--------------------------------------------------------------------------
+
+QUEST_CATAPULT_TITLE Onwards and Upwards
+QUEST_CATAPULT_DESC The Scrapper wants to find a way out. A catapult will get him airborne.
+
+--------------------------------------------------------------------------
+
+QUEST_CROWBAR_TITLE Cageball Rock
+QUEST_CROWBAR_DESC This Farmer wants to escape. A crowbar should do it.
+QUEST_CROWBAR_CHARACTER TRAPPED FARMER
+--------------------------------------------------------------------------
+
+QUEST_COMPASS_TITLE Any Which Way but Home
+QUEST_COMPASS_DESC This Farmer can't get back to the hideout. A compass should help him!
+QUEST_COMPASS_CHARACTER LOST FARMER
+--------------------------------------------------------------------------
+
+QUEST_GARDEN_TITLE Now the Flowers Will Grow
+QUEST_GARDEN_DESC This Farmer wants to plant things. He needs a garden.
+QUEST_GARDEN_CHARACTER GARDENER FARMER
+
+--------------------------------------------------------------------------
+
+QUEST_SAWBLADEARM_TITLE Timber!
+QUEST_SAWBLADEARM_DESC The Scrapper wants to cut down some trees. You should get him a saw blade!
+
+--------------------------------------------------------------------------
+
+QUEST_POPCORN_TITLE The Pop Don't Stop
+QUEST_POPCORN_DESC This Farmer wants a snack. A popcorn maker should do it.
+QUEST_POPCORN_CHARACTER GRUMPY FARMER
+
+--------------------------------------------------------------------------
+
+QUEST_MUSICBOX_TITLE Itty Bitty Ditty
+QUEST_MUSICBOX_DESC The Scrapper has a weird idea. He needs 7 Tote bot heads.
+
+--------------------------------------------------------------------------
+
+QUEST_NICEHOUSE_TITLE A Place to Dump Your Scrap
+QUEST_NICEHOUSE_DESC This Farmer wants a place to rest. You should build him a house.
+QUEST_NICEHOUSE_CHARACTER HOMELESS FARMER
+
+--------------------------------------------------------------------------
+
+QUEST_SLEDGEHAMMER_TITLE Every Bot Looks Like a Nail
+QUEST_SLEDGEHAMMER_DESC This Farmer wants a sledgehammer to get rid of some bots.
+QUEST_SLEDGEHAMMER_CHARACTER ANGRY FARMER
+
+--------------------------------------------------------------------------
+
+QUEST_STEELBRIDGE_TITLE Building Bridges
+QUEST_STEELBRIDGE_DESC This Farmer can't cross the river. You should build him a bridge.
+QUEST_STEELBRIDGE_CHARACTER OBSTRUCTED FARMER
+
+--------------------------------------------------------------------------
+
+QUEST_BAGUETTE_TITLE The Important Meal
+QUEST_BAGUETTE_DESC This Farmer is knocked out. You should get him a revival baguette.
+QUEST_BAGUETTE_CHARACTER KNOCKED OUT FARMER
+
+--------------------------------------------------------------------------
+
+-------------  Should be in game ??? -----------------------------------------
+
+QUEST_BUILDPLATFORM_TITLE Build the Platform
+
+QUEST_BUILDERGUIDE_REQUEST Listen to the request
+QUEST_BUILDERGUIDE_BUILD Build the requested creation
+QUEST_BUILDERGUIDE_TALK Talk with the requester
+QUEST_BUILDERGUIDE_FINISH_FARMER Talk with the Farmer
+QUEST_BUILDERGUIDE_FINISH_SCRAPPER Talk with the Scrapper
+QUEST_BUILDERGUIDE_FINISH_WOC Talk with the Woc
+QUEST_BUILDERGUIDE_FINISH_TOTEBOT Talk with the Totebot
+QUEST_BUILDERGUIDE_FINISH_GLOWBUG Talk with the Glowbug
+QUEST_BUILDERGUIDE_REWARD Receive your reward
+
+--------------------------------------------------------------------------------
+
+QUEST_TRADER_TRACKING_TITLE Supplying the Farmers
+QUEST_TRADER_TRACKING_TOMATOES_DESC Complete the Farmers' Supply request.
+QUEST_TRADER_TRACKING_CARROTS_DESC The Totebots have emptied the #FFFFC0Growlab's #FFFFFFcarrot seed reserves. Find them and start farming!
+QUEST_TRADER_TRACKING_DELIVERIES Completed deliveries
+QUEST_TRADER_TRACKING_DEPOSITS Completed deposits
+QUEST_TRADER_TRACKING_NEW_SEEDS_DESC The seed reserves you need are in another #FFFFC0Growlab.#FFFFFF Get the #FFFFC0key#FFFFFF and clear it out!
+QUEST_TRADER_TRACKING_KEY Find a #FFFFC0Growlab key
+QUEST_TRADER_TRACKING_CLEAR_GROWLAB Clear the #FFFFC0Growlab#FFFFFF
+QUEST_TRADER_TRACKING_FINISH_DESC Complete the Farmers' Supply request.
+
+
+--------------------------------------------------------------------------------

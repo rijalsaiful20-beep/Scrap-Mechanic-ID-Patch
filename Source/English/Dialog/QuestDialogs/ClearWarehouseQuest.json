@@ -1,0 +1,104 @@
+{
+	"list" : 
+	[
+		{
+			"entries" : 
+			[
+				{
+					"audio" : "Dialog - NpcPhone",
+					"lines" : 
+					[
+						{
+							"duration" : 5.0,
+							"sound" : "hubert_q07_01_01",
+							"text" : "Howdy! Didja figure out them recorders? You did? What was on them?"
+						},
+						{
+							"duration" : 6.0,
+							"sound" : "hubert_q07_01_02",
+							"text" : "Uh-huh. Uh-huuuh. You don' say. Thunderation! You're tellin' me there's another Mechanic on this planet?"
+						},
+						{
+							"duration" : 7.0,
+							"sound" : "hubert_q07_01_03",
+							"text" : "If'n he's got through all that, he must be tougher than a week-old biscuit. I think I know where he might‘ve gone."
+						},
+						{
+							"duration" : 6.0,
+							"sound" : "hubert_q07_01_04",
+							"text" : "But I gotta warn you: if he’s gone where I reckon he has, then it’s someplace real dangerous."
+						},
+						{
+							"duration" : 7.0,
+							"sound" : "hubert_q07_01_05",
+							"text" : "I'm talkin' about the ol’ Wonk Warehouse. But it's jus’ full of Tapebots and who knows what else."
+						},
+						{
+							"duration" : 6.0,
+							"sound" : "hubert_q07_01_06",
+							"text" : "They've been swarming in and out of it for days now. Whatever's in there is mighty important."
+						},
+						{
+							"duration" : 6.0,
+							"sound" : "hubert_q07_01_07",
+							"text" : "But also real dangerous. I wouldn't go anywhere near it, if I were you."
+						},
+						{
+							"duration" : 6.0,
+							"sound" : "hubert_q07_01_08",
+							"text" : "If’n you’re going in there, that Sledgehammer and Spud Gun isn't gonna cut the mustard."
+						},
+						{
+							"duration" : 7.0,
+							"sound" : "hubert_q07_01_09",
+							"text" : "You have to stock up on food an' a whole lotta spuds. You're gonna have to make it in there, too."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q07_01_10",
+							"text" : "I might've somethin' to help with that. Hop on over, will you?"
+						}
+					],
+					"name" : "Start",
+					"speaker" : "#{DIALOG_NAME_HUBERT}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"lines" : 
+					[
+						{
+							"duration" : 7.0,
+							"sound" : "hubert_q07_02_01",
+							"text" : "You sure I can't talk ya outta tryin' that Warehouse? Thunderation, Mechanic, that's crazy."
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "hubert_q07_02_02",
+							"text" : "Maybe the guy isn't even in there. You think about that? Maybe he's..."
+						},
+						{
+							"duration" : 7.0,
+							"sound" : "hubert_q07_02_03",
+							"text" : "Hey, don't look at me like that. I'm just tryin' ta keep ya safe. Least I can do after all you done for us."
+						},
+						{
+							"duration" : 6.0,
+							"sound" : "hubert_q07_02_04",
+							"text" : "Here. One of the guys had a spare key to the Warehouse. That should get you in real easy."
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "hubert_q07_02_05",
+							"text" : "Just…take care of yourself out there, you hear? We can’t afford to lose you."
+						}
+					],
+					"name" : "GetKey",
+					"speaker" : "#{DIALOG_NAME_HUBERT}"
+				}
+			],
+			"speaker" : "#{DIALOG_NAME_HUBERT}",
+			"title" : "The Warehouse",
+			"uuid" : "4753c0b3-dd4e-44a6-b5e6-5d4b8a511da9"
+		}
+	]
+}
