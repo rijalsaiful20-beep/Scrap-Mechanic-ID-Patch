@@ -62,69 +62,69 @@
 		"upperCaseTitle": "WADAH TANAMAN TERBUKA"
 	},
 	"12862001-666c-4bdd-8326-a1f43610d28b": {
-		"description": "Allows bearings to rotate in sequence. Perfect for building transforming creations. Needs to be connected to bearings. Activated by connecting a trigger or driver's seat to the controller.",
-		"title": "Controller",
-		"upperCaseTitle": "CONTROLLER"
+		"description": "Memungkinkan bearing berputar secara berurutan. Cocok untuk membuat kreasi yang dapat berubah bentuk. Harus terhubung ke bearing. Aktifkan dengan menghubungkan pemicu atau kursi pengemudi ke pengontrol.",
+		"title": "Pengontrol",
+		"upperCaseTitle": "PENGONTROL"
 	},
 	"12cc6e9a-6d66-4a9a-bb59-b13a50373fd8": {
-		"description": "Shot or hit capsule to release a friendly woc.",
-		"title": "Woc Capsule",
-		"upperCaseTitle": "WOC CAPSULE"
+		"description": "Tembak atau pukul kapsul ini untuk melepaskan Woc jinak.",
+		"title": "Kapsul Woc",
+		"upperCaseTitle": "KAPSUL WOC"
 	},
 	"1325d152-3dd1-41a1-9027-5823c5cb55c4": {
-		"title": "Air Conditioner",
-		"upperCaseTitle": "AIR CONDITIONER"
+		"title": "AC",
+		"upperCaseTitle": "AC"
 	},
 	"13ffabca-91ec-48ce-9dd6-4f6660714701": {
-		"title": "Grass Container",
-		"upperCaseTitle": "GRASS CONTAINER"
+		"title": "Wadah Rumput",
+		"upperCaseTitle": "WADAH RUMPUT"
 	},
 	"14e8f5d0-7d6a-41ab-96a1-fc34588de868": {
-		"title": "Beware Farmbots Sign",
-		"upperCaseTitle": "BEWARE FARMBOTS SIGN"
+		"title": "Rambu Waspada Farmbot",
+		"upperCaseTitle": "RAMBU WASPADA FARMBOT"
 	},
 	"15a8f24b-016a-4db6-adcc-967ee1b6c7b1": {
-		"title": "Large Support Structure",
-		"upperCaseTitle": "LARGE SUPPORT STRUCTURE"
+		"title": "Struktur Penyangga Besar",
+		"upperCaseTitle": "STRUKTUR PENYANGGA BESAR"
 	},
 	"161786c1-1290-4817-8f8b-7f80de755a06": {
-		"description": "This robot head is broken. But the sound generator inside seems to still be working. Creative mechanics can probably find a way to make music with this.",
-		"title": "Totebot Head: Bass",
-		"upperCaseTitle": "TOTEBOT HEAD: BASS"
+		"description": "Kepala robot ini rusak. Namun, generator suara di dalamnya tampaknya masih berfungsi. Mekanik kreatif mungkin bisa menemukan cara untuk membuat musik dengannya.",
+		"title": "Kepala Totebot: Bass",
+		"upperCaseTitle": "KEPALA TOTEBOT: BASS"
 	},
 	"17153a0e-8461-442f-b172-3a899c1ae99f": {
-		"title": "Large Pipe Corner",
-		"upperCaseTitle": "LARGE PIPE CORNER"
+		"title": "Siku Pipa Besar",
+		"upperCaseTitle": "SIKU PIPA BESAR"
 	},
 	"18a38c8e-18ec-46c5-be00-cee7724401e2": {
-		"title": "Banana Box",
-		"upperCaseTitle": "BANANA BOX"
+		"title": "Kotak Pisang",
+		"upperCaseTitle": "KOTAK PISANG"
 	},
 	"1c04327f-1de4-4b06-92a8-2c9b40e491aa": {
-		"description": "This robot head is broken. But the sound generator inside seems to still be working. Creative mechanics can probably find a way to make music with this.",
-		"title": "Totebot Head: Blip",
-		"upperCaseTitle": "TOTEBOT HEAD: BLIP"
+		"description": "Kepala robot ini rusak. Namun, generator suara di dalamnya tampaknya masih berfungsi. Mekanik kreatif mungkin bisa menemukan cara untuk membuat musik dengannya.",
+		"title": "Kepala Totebot: Blip",
+		"upperCaseTitle": "KEPALA TOTEBOT: BLIP"
 	},
 	"1daf2b8a-fd2f-4266-9942-c04feede4f7b": {
-		"title": "Satellite Dish",
-		"upperCaseTitle": "SATELLITE DISH"
+		"title": "Antena Parabola",
+		"upperCaseTitle": "ANTENA PARABOLA"
 	},
 	"1e8d93a4-506b-470d-9ada-9c0a321e2db5": {
-		"description": "Activates stuff. The button activates as long as it remains pressed.",
-		"title": "Button",
-		"upperCaseTitle": "BUTTON"
+		"description": "Mengaktifkan berbagai benda. Tombol akan tetap aktif selama ditekan.",
+		"title": "Tombol",
+		"upperCaseTitle": "TOMBOL"
 	},
 	"1ed1d5a8-466a-4b5e-867b-0d93cd9d2dcb": {
-		"title": "I-Beam Holder",
-		"upperCaseTitle": "I-BEAM HOLDER"
+		"title": "Penyangga Balok I",
+		"upperCaseTitle": "PENYANGGA BALOK I"
 	},
 	"1ef1f0e8-389c-4eb9-b4a8-784499353f14": {
-		"title": "Staircase Baluster",
-		"upperCaseTitle": "STAIRCASE BALUSTER"
+		"title": "Tiang Langkan Tangga",
+		"upperCaseTitle": "TIANG LANGKAN TANGGA"
 	},
 	"1f334b62-8955-4406-8848-91e03228c330": {
-		"title": "Traffic Cone",
-		"upperCaseTitle": "TRAFFIC CONE"
+		"title": "Kerucut Lalu Lintas",
+		"upperCaseTitle": "KERUCUT LALU LINTAS"
 	},
 	"203fdf06-b311-49fd-933d-a1c6b671a017": {
 		"title": "Small Pipe Corner",
