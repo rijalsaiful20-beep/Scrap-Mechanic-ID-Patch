@@ -1,91 +1,88 @@
 {
-	"list" : 
-	[
+	"list": [
 		{
-			"entries" : 
-			[
+			"entries": [
 				{
-					"audio" : "Dialog - NpcPhone",
-					"lines" : 
-					[
+					"audio": "Dialog - NpcPhone",
+					"lines": [
 						{
-							"duration" : 3.0,
-							"sound" : "hubert_q01_01_01",
-							"text" : "H-hello? Wonk? Thank my stars, someone picks up."
+							"duration": 3,
+							"sound": "hubert_q01_01_01",
+							"text": "H-halo? Wonk? Syukurlah, akhirnya ada yang mengangkat!"
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "hubert_q01_01_02",
-							"text" : "You know how long I’ve been trying to reach anybody? Weeks!"
+							"duration": 3,
+							"sound": "hubert_q01_01_02",
+							"text": "Kau tahu sudah berapa lama aku mencoba menghubungi siapa pun? Berminggu-minggu!"
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "hubert_q01_01_03",
-							"text" : "Listen, something’s very wrong with the Farmbots. Dang things gone on a rampage."
+							"duration": 3,
+							"sound": "hubert_q01_01_03",
+							"text": "Dengarkan, ada yang tidak beres dengan Farmbot. Robot-robot itu mengamuk!"
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "hubert_q01_01_04",
-							"text" : "Happened just a while ago."
+							"duration": 3,
+							"sound": "hubert_q01_01_04",
+							"text": "Baru saja terjadi."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "hubert_q01_01_05",
-							"text" : "I know this wasn't in the guarantee, but I got every farmer on the planet cowerin' for their lives."
+							"duration": 3,
+							"sound": "hubert_q01_01_05",
+							"text": "Aku tahu ini tidak termasuk dalam garansi, tapi semua petani di planet ini sekarang ketakutan setengah mati."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "hubert_q01_01_06",
-							"text" : "Now I don’t wanna scare you, but it's been gettin' real hairy and frankly we can't keep goin' like this!"
+							"duration": 3,
+							"sound": "hubert_q01_01_06",
+							"text": "Aku tidak bermaksud menakutimu, tapi keadaan semakin gawat. Sejujurnya, kami tidak bisa terus begini!"
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "hubert_q01_01_07",
-							"text" : "Have been a Wonk man all my life and I’ve seen some things, but I am about to lose it."
+							"duration": 3,
+							"sound": "hubert_q01_01_07",
+							"text": "Aku sudah menjadi pelanggan setia Wonk seumur hidup. Aku sudah melihat banyak hal, tapi sekarang aku benar-benar hampir kehilangan akal."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "hubert_q01_01_08",
-							"text" : "We're plum near outta food and down to suckin' on sunshakes. And let me tell ya, those get real old after a while."
+							"duration": 3,
+							"sound": "hubert_q01_01_08",
+							"text": "Persediaan makanan kami hampir habis. Kami sampai harus bertahan hidup dengan Sunshake. Percayalah, lama-lama minuman itu membosankan."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "hubert_q01_01_09",
-							"text" : "So please, please send somebody, anybody. Preferably people with lots of guns."
+							"duration": 3,
+							"sound": "hubert_q01_01_09",
+							"text": "Jadi kumohon, kirim siapa saja. Siapa pun! Kalau bisa, orang-orang yang membawa banyak senjata."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "hubert_q01_01_10",
-							"text" : "Besides, I bet the company’s gonna want all their property back, right?"
+							"duration": 3,
+							"sound": "hubert_q01_01_10",
+							"text": "Lagipula, perusahaan pasti ingin semua properti mereka kembali, kan?"
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "hubert_q01_01_11",
-							"text" : "Way things are now, we just can't give it back to ya. But you can come get it, soon as you get us out."
+							"duration": 3,
+							"sound": "hubert_q01_01_11",
+							"text": "Dalam keadaan seperti ini, kami tidak bisa mengembalikannya sendiri. Tapi kalian bisa datang mengambilnya setelah menyelamatkan kami."
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "hubert_q01_01_12",
-							"text" : "We promise we won’t make a fuss."
+							"duration": 4,
+							"sound": "hubert_q01_01_12",
+							"text": "Kami janji tidak akan membuat masalah."
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "hubert_q01_01_13",
-							"text" : "Alright, Mister Wonk whoever you are, I'm sending you the coordinates, alright?"
+							"duration": 4,
+							"sound": "hubert_q01_01_13",
+							"text": "Baiklah, Tuan Wonk, siapa pun namamu. Aku akan mengirimkan koordinatnya, ya?"
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "hubert_q01_01_14",
-							"text" : "Please! Hurry!"
+							"duration": 4,
+							"sound": "hubert_q01_01_14",
+							"text": "Tolong! Cepat!"
 						}
 					],
-					"name" : "FirstContact",
-					"speaker" : "#{DIALOG_NAME_MYSTERIOUS}"
+					"name": "FirstContact",
+					"speaker": "#{DIALOG_NAME_MYSTERIOUS}"
 				}
 			],
-			"speaker" : "#{DIALOG_NAME_MYSTERIOUS}",
-			"title" : "Mysterious Caller",
-			"uuid" : "6c6d4d88-4571-44d5-b2cf-9c19e82c0825"
+			"speaker": "#{DIALOG_NAME_MYSTERIOUS}",
+			"title": "Penelepon Misterius",
+			"uuid": "6c6d4d88-4571-44d5-b2cf-9c19e82c0825"
 		}
 	]
 }
