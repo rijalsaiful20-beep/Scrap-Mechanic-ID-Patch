@@ -49,7 +49,7 @@ Menerjemahkan antarmuka, deskripsi item, panduan editor, dan dialog agar lebih n
 
 | Kategori | Jumlah | Status |
 |:--|--:|:--:|
-| Dialog misi (`Dialog/QuestDialogs/`) | 27 file | 🕓 |
+| Dialog misi (`Dialog/QuestDialogs/`) | 24 file | 🕓 |
 | **Total tersisa** | **26 file** | |
 
 ### 🚫 Tidak termasuk target terjemahan
