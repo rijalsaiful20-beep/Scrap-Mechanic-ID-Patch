@@ -1,79 +1,75 @@
 {
-	"list" : 
-	[
+	"list": [
 		{
-			"entries" : 
-			[
+			"entries": [
 				{
-					"audio" : "Dialog - NpcPhone",
-					"lines" : 
-					[
+					"audio": "Dialog - NpcPhone",
+					"lines": [
 						{
-							"duration" : 4.0,
-							"sound" : "hubert_q09_01_01",
-							"text" : "Hello? Mechanic? Thunderation, am I glad you picked up!"
+							"duration": 4,
+							"sound": "hubert_q09_01_01",
+							"text": "Halo? Mekanik? Astaga, senang sekali kau mengangkat telepon!"
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "hubert_q09_01_02",
-							"text" : "You gotta get here right away!"
+							"duration": 3,
+							"sound": "hubert_q09_01_02",
+							"text": "Kau harus segera datang ke sini!"
 						},
 						{
-							"duration" : 7.0,
-							"sound" : "hubert_q09_01_03",
-							"text" : "There's a whole posse of clankers that's got me pinned down. Rolled out after the Warehouse blew up!"
+							"duration": 7,
+							"sound": "hubert_q09_01_03",
+							"text": "Sekumpulan robot mengepungku! Mereka muncul setelah Gudang meledak!"
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "hubert_q09_01_04",
-							"text" : "That wasn't you, was it? I never seen them this mean before!"
+							"duration": 4,
+							"sound": "hubert_q09_01_04",
+							"text": "Itu bukan ulahmu, kan? Belum pernah kulihat mereka seganas ini!"
 						},
 						{
-							"duration" : 5.0,
-							"sound" : "hubert_q09_01_05",
-							"text" : "Barely had time to haul my butt outta there before they put the whole thing to the torch."
+							"duration": 5,
+							"sound": "hubert_q09_01_05",
+							"text": "Aku nyaris tak sempat menyelamatkan diri sebelum mereka membakar seluruh tempat itu."
 						},
 						{
-							"duration" : 7.0,
-							"sound" : "hubert_q09_01_06",
-							"text" : "I hadda hide in some bushes till they was gone. You gotta give me a hand before the fire spreads or things are gonna turn nasty."
+							"duration": 7,
+							"sound": "hubert_q09_01_06",
+							"text": "Aku terpaksa bersembunyi di semak-semak sampai mereka pergi. Kau harus membantuku sebelum api menyebar, atau keadaan akan semakin buruk."
 						},
 						{
-							"duration" : 7.0,
-							"sound" : "hubert_q09_01_07",
-							"text" : "Found somethin’ I can use to put the fire out, I just…I can’t figure out how to use the dang thing!"
+							"duration": 7,
+							"sound": "hubert_q09_01_07",
+							"text": "Aku menemukan sesuatu yang bisa kupakai untuk memadamkan api, tapi... aku tidak tahu cara menggunakannya!"
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "hubert_q09_01_08",
-							"text" : "Please, Mechanic. You coming? I think we could still-"
+							"duration": 4,
+							"sound": "hubert_q09_01_08",
+							"text": "Kumohon, Mekanik. Kau datang, kan? Kurasa kita masih bisa—"
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "hubert_q09_01_09",
-							"text" : "Nevermind. Just get over here, quick as you can."
+							"duration": 3,
+							"sound": "hubert_q09_01_09",
+							"text": "Sudahlah. Cepat datang ke sini!"
 						}
 					],
-					"name" : "Start",
-					"speaker" : "#{DIALOG_NAME_HUBERT}"
+					"name": "Start",
+					"speaker": "#{DIALOG_NAME_HUBERT}"
 				},
 				{
-					"audio" : "Dialog - Npc",
-					"lines" : 
-					[
+					"audio": "Dialog - Npc",
+					"lines": [
 						{
-							"duration" : 4.0,
-							"sound" : "hubert_q09_02_01",
-							"text" : "Well don't just gawk at it! Put the fire out!"
+							"duration": 4,
+							"sound": "hubert_q09_02_01",
+							"text": "Jangan cuma bengong melihatnya! Padamkan apinya!"
 						}
 					],
-					"name" : "HelpFire",
-					"speaker" : "#{DIALOG_NAME_HUBERT}"
+					"name": "HelpFire",
+					"speaker": "#{DIALOG_NAME_HUBERT}"
 				}
 			],
-			"speaker" : "#{DIALOG_NAME_HUBERT}",
-			"title" : "Save The Tower",
-			"uuid" : "c255ca12-56dd-4625-8836-6d2801673aab"
+			"speaker": "#{DIALOG_NAME_HUBERT}",
+			"title": "Selamatkan Menara",
+			"uuid": "c255ca12-56dd-4625-8836-6d2801673aab"
 		}
 	]
 }
