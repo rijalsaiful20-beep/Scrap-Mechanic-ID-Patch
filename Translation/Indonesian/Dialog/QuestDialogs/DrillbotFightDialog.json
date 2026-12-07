@@ -1,424 +1,393 @@
 {
-	"list" : 
-	[
+	"list": [
 		{
-			"entries" : 
-			[
+			"entries": [
 				{
-					"audio" : "Dialog - Npc",
-					"hideInLogbook" : true,
-					"lines" : 
-					[
+					"audio": "Dialog - Npc",
+					"hideInLogbook": true,
+					"lines": [
 						{
-							"duration" : 3.0,
-							"sound" : "hubert_q19_09_01",
-							"text" : "Don’t let him get us!"
+							"duration": 3,
+							"sound": "hubert_q19_09_01",
+							"text": "Jangan biarkan dia menangkap kita!"
 						}
 					],
-					"name" : "hubert_dbf_fight_01",
-					"speaker" : "#{DIALOG_NAME_HUBERT}"
+					"name": "hubert_dbf_fight_01",
+					"speaker": "#{DIALOG_NAME_HUBERT}"
 				},
 				{
-					"audio" : "Dialog - Npc",
-					"hideInLogbook" : true,
-					"lines" : 
-					[
+					"audio": "Dialog - Npc",
+					"hideInLogbook": true,
+					"lines": [
 						{
-							"duration" : 3.0,
-							"sound" : "hubert_q19_09_02",
-							"text" : "Thunderation, it’s gettin’ closer!"
+							"duration": 3,
+							"sound": "hubert_q19_09_02",
+							"text": "Astaga, dia semakin dekat!"
 						}
 					],
-					"name" : "hubert_dbf_fight_02",
-					"speaker" : "#{DIALOG_NAME_HUBERT}"
+					"name": "hubert_dbf_fight_02",
+					"speaker": "#{DIALOG_NAME_HUBERT}"
 				},
 				{
-					"audio" : "Dialog - Npc",
-					"hideInLogbook" : true,
-					"lines" : 
-					[
+					"audio": "Dialog - Npc",
+					"hideInLogbook": true,
+					"lines": [
 						{
-							"duration" : 3.0,
-							"sound" : "hubert_q19_09_03",
-							"text" : "Oooooh, I felt that one!"
+							"duration": 3,
+							"sound": "hubert_q19_09_03",
+							"text": "Oooooh, yang itu terasa sekali!"
 						}
 					],
-					"name" : "hubert_dbf_fight_03",
-					"speaker" : "#{DIALOG_NAME_HUBERT}"
+					"name": "hubert_dbf_fight_03",
+					"speaker": "#{DIALOG_NAME_HUBERT}"
 				},
 				{
-					"audio" : "Dialog - Npc",
-					"hideInLogbook" : true,
-					"lines" : 
-					[
+					"audio": "Dialog - Npc",
+					"hideInLogbook": true,
+					"lines": [
 						{
-							"duration" : 3.0,
-							"sound" : "hubert_q19_09_04",
-							"text" : "Don’t let it get us!"
+							"duration": 3,
+							"sound": "hubert_q19_09_04",
+							"text": "Jangan biarkan benda itu menangkap kita!"
 						}
 					],
-					"name" : "hubert_dbf_fight_04",
-					"speaker" : "#{DIALOG_NAME_HUBERT}"
+					"name": "hubert_dbf_fight_04",
+					"speaker": "#{DIALOG_NAME_HUBERT}"
 				},
 				{
-					"audio" : "Dialog - Npc",
-					"hideInLogbook" : true,
-					"lines" : 
-					[
+					"audio": "Dialog - Npc",
+					"hideInLogbook": true,
+					"lines": [
 						{
-							"duration" : 3.0,
-							"sound" : "hubert_q19_09_05",
-							"text" : "Watch out, Mechanic!"
+							"duration": 3,
+							"sound": "hubert_q19_09_05",
+							"text": "Awas, Mekanik!"
 						}
 					],
-					"name" : "hubert_dbf_fight_05",
-					"speaker" : "#{DIALOG_NAME_HUBERT}"
+					"name": "hubert_dbf_fight_05",
+					"speaker": "#{DIALOG_NAME_HUBERT}"
 				},
 				{
-					"audio" : "Dialog - Npc",
-					"hideInLogbook" : true,
-					"lines" : 
-					[
+					"audio": "Dialog - Npc",
+					"hideInLogbook": true,
+					"lines": [
 						{
-							"duration" : 3.0,
-							"sound" : "hubert_q19_10_01",
-							"text" : "Hit it before it gets up!"
+							"duration": 3,
+							"sound": "hubert_q19_10_01",
+							"text": "Hantam sebelum dia bangkit!"
 						}
 					],
-					"name" : "hubert_dbf_down_01",
-					"speaker" : "#{DIALOG_NAME_HUBERT}"
+					"name": "hubert_dbf_down_01",
+					"speaker": "#{DIALOG_NAME_HUBERT}"
 				},
 				{
-					"audio" : "Dialog - Npc",
-					"hideInLogbook" : true,
-					"lines" : 
-					[
+					"audio": "Dialog - Npc",
+					"hideInLogbook": true,
+					"lines": [
 						{
-							"duration" : 3.0,
-							"sound" : "hubert_q19_10_02",
-							"text" : "Quick! Hit it with your wrench!"
+							"duration": 3,
+							"sound": "hubert_q19_10_02",
+							"text": "Cepat! Pukul dengan kunci pasmu!"
 						}
 					],
-					"name" : "hubert_dbf_down_02",
-					"speaker" : "#{DIALOG_NAME_HUBERT}"
+					"name": "hubert_dbf_down_02",
+					"speaker": "#{DIALOG_NAME_HUBERT}"
 				},
 				{
-					"audio" : "Dialog - Npc",
-					"hideInLogbook" : true,
-					"lines" : 
-					[
+					"audio": "Dialog - Npc",
+					"hideInLogbook": true,
+					"lines": [
 						{
-							"duration" : 3.0,
-							"sound" : "hubert_q19_10_03",
-							"text" : "That part’s blinking. Smash it!"
+							"duration": 3,
+							"sound": "hubert_q19_10_03",
+							"text": "Bagian itu berkedip. Hancurkan!"
 						}
 					],
-					"name" : "hubert_dbf_down_03",
-					"speaker" : "#{DIALOG_NAME_HUBERT}"
+					"name": "hubert_dbf_down_03",
+					"speaker": "#{DIALOG_NAME_HUBERT}"
 				},
 				{
-					"audio" : "Dialog - Npc",
-					"hideInLogbook" : true,
-					"lines" : 
-					[
+					"audio": "Dialog - Npc",
+					"hideInLogbook": true,
+					"lines": [
 						{
-							"duration" : 3.0,
-							"sound" : "hubert_q19_10_04",
-							"text" : "Thunderation, it’s still movin’. Hit it again!"
+							"duration": 3,
+							"sound": "hubert_q19_10_04",
+							"text": "Astaga, dia masih bergerak! Hantam lagi!"
 						}
 					],
-					"name" : "hubert_dbf_down_04",
-					"speaker" : "#{DIALOG_NAME_HUBERT}"
+					"name": "hubert_dbf_down_04",
+					"speaker": "#{DIALOG_NAME_HUBERT}"
 				},
 				{
-					"audio" : "Dialog - Npc",
-					"hideInLogbook" : true,
-					"lines" : 
-					[
+					"audio": "Dialog - Npc",
+					"hideInLogbook": true,
+					"lines": [
 						{
-							"duration" : 3.0,
-							"sound" : "hubert_q19_11_01",
-							"text" : "You got it. Now RUUUUN!"
+							"duration": 3,
+							"sound": "hubert_q19_11_01",
+							"text": "Berhasil! Sekarang LARIII!"
 						}
 					],
-					"name" : "hubert_dbf_transition_01",
-					"speaker" : "#{DIALOG_NAME_HUBERT}"
+					"name": "hubert_dbf_transition_01",
+					"speaker": "#{DIALOG_NAME_HUBERT}"
 				},
 				{
-					"audio" : "Dialog - Npc",
-					"hideInLogbook" : true,
-					"lines" : 
-					[
+					"audio": "Dialog - Npc",
+					"hideInLogbook": true,
+					"lines": [
 						{
-							"duration" : 3.0,
-							"sound" : "hubert_q19_11_02",
-							"text" : "Oh no, it’s getting up again."
+							"duration": 3,
+							"sound": "hubert_q19_11_02",
+							"text": "Oh tidak, dia bangkit lagi."
 						}
 					],
-					"name" : "hubert_dbf_transition_02",
-					"speaker" : "#{DIALOG_NAME_HUBERT}"
+					"name": "hubert_dbf_transition_02",
+					"speaker": "#{DIALOG_NAME_HUBERT}"
 				},
 				{
-					"audio" : "Dialog - Npc",
-					"hideInLogbook" : true,
-					"lines" : 
-					[
+					"audio": "Dialog - Npc",
+					"hideInLogbook": true,
+					"lines": [
 						{
-							"duration" : 3.0,
-							"sound" : "hubert_q19_11_03",
-							"text" : "Don’t let it catch me, don’t let it catch me!"
+							"duration": 3,
+							"sound": "hubert_q19_11_03",
+							"text": "Jangan biarkan dia menangkapku, jangan biarkan dia menangkapku!"
 						}
 					],
-					"name" : "hubert_dbf_transition_03",
-					"speaker" : "#{DIALOG_NAME_HUBERT}"
+					"name": "hubert_dbf_transition_03",
+					"speaker": "#{DIALOG_NAME_HUBERT}"
 				},
 				{
-					"audio" : "Dialog - Npc",
-					"hideInLogbook" : true,
-					"lines" : 
-					[
+					"audio": "Dialog - Npc",
+					"hideInLogbook": true,
+					"lines": [
 						{
-							"duration" : 3.0,
-							"sound" : "hubert_q19_11_04",
-							"text" : "No no no, get away, get away!"
+							"duration": 3,
+							"sound": "hubert_q19_11_04",
+							"text": "Tidak, tidak, tidak! Menjauh, menjauh!"
 						}
 					],
-					"name" : "hubert_dbf_transition_04",
-					"speaker" : "#{DIALOG_NAME_HUBERT}"
+					"name": "hubert_dbf_transition_04",
+					"speaker": "#{DIALOG_NAME_HUBERT}"
 				},
 				{
-					"audio" : "Dialog - Npc",
-					"hideInLogbook" : true,
-					"lines" : 
-					[
+					"audio": "Dialog - Npc",
+					"hideInLogbook": true,
+					"lines": [
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_q19_09_06",
-							"text" : "Smash that clanker’s head!"
+							"duration": 3,
+							"sound": "lorenzo_q19_09_06",
+							"text": "Hancurkan kepala robot itu!"
 						}
 					],
-					"name" : "lorenzo_dbf_fight_01",
-					"speaker" : "#{DIALOG_NAME_LORENZO}"
+					"name": "lorenzo_dbf_fight_01",
+					"speaker": "#{DIALOG_NAME_LORENZO}"
 				},
 				{
-					"audio" : "Dialog - Npc",
-					"hideInLogbook" : true,
-					"lines" : 
-					[
+					"audio": "Dialog - Npc",
+					"hideInLogbook": true,
+					"lines": [
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_q19_09_07",
-							"text" : "The bigger they are, the harder they fall!"
+							"duration": 3,
+							"sound": "lorenzo_q19_09_07",
+							"text": "Semakin besar mereka, semakin keras jatuhnya!"
 						}
 					],
-					"name" : "lorenzo_dbf_fight_02",
-					"speaker" : "#{DIALOG_NAME_LORENZO}"
+					"name": "lorenzo_dbf_fight_02",
+					"speaker": "#{DIALOG_NAME_LORENZO}"
 				},
 				{
-					"audio" : "Dialog - Npc",
-					"hideInLogbook" : true,
-					"lines" : 
-					[
+					"audio": "Dialog - Npc",
+					"hideInLogbook": true,
+					"lines": [
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_q19_09_08",
-							"text" : "Oh yeah, hotshot. You show it who’s boss!"
+							"duration": 3,
+							"sound": "lorenzo_q19_09_08",
+							"text": "Nah, begitu, jagoan! Tunjukkan siapa bosnya!"
 						}
 					],
-					"name" : "lorenzo_dbf_fight_03",
-					"speaker" : "#{DIALOG_NAME_LORENZO}"
+					"name": "lorenzo_dbf_fight_03",
+					"speaker": "#{DIALOG_NAME_LORENZO}"
 				},
 				{
-					"audio" : "Dialog - Npc",
-					"hideInLogbook" : true,
-					"lines" : 
-					[
+					"audio": "Dialog - Npc",
+					"hideInLogbook": true,
+					"lines": [
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_q19_09_09",
-							"text" : "Yeeeeah! Get some!"
+							"duration": 3,
+							"sound": "lorenzo_q19_09_09",
+							"text": "Yaaaa! Rasakan itu!"
 						}
 					],
-					"name" : "lorenzo_dbf_fight_04",
-					"speaker" : "#{DIALOG_NAME_LORENZO}"
+					"name": "lorenzo_dbf_fight_04",
+					"speaker": "#{DIALOG_NAME_LORENZO}"
 				},
 				{
-					"audio" : "Dialog - Npc",
-					"hideInLogbook" : true,
-					"lines" : 
-					[
+					"audio": "Dialog - Npc",
+					"hideInLogbook": true,
+					"lines": [
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_q19_09_10",
-							"text" : "Suffering sprockets, I felt that one!"
+							"duration": 3,
+							"sound": "lorenzo_q19_09_10",
+							"text": "Demi roda gigi, yang itu terasa sekali!"
 						}
 					],
-					"name" : "lorenzo_dbf_fight_05",
-					"speaker" : "#{DIALOG_NAME_LORENZO}"
+					"name": "lorenzo_dbf_fight_05",
+					"speaker": "#{DIALOG_NAME_LORENZO}"
 				},
 				{
-					"audio" : "Dialog - Npc",
-					"hideInLogbook" : true,
-					"lines" : 
-					[
+					"audio": "Dialog - Npc",
+					"hideInLogbook": true,
+					"lines": [
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_q19_10_05",
-							"text" : "Bash its visor in!"
+							"duration": 3,
+							"sound": "lorenzo_q19_10_05",
+							"text": "Hancurkan pelindung wajahnya!"
 						}
 					],
-					"name" : "lorenzo_dbf_down_01",
-					"speaker" : "#{DIALOG_NAME_LORENZO}"
+					"name": "lorenzo_dbf_down_01",
+					"speaker": "#{DIALOG_NAME_LORENZO}"
 				},
 				{
-					"audio" : "Dialog - Npc",
-					"hideInLogbook" : true,
-					"lines" : 
-					[
+					"audio": "Dialog - Npc",
+					"hideInLogbook": true,
+					"lines": [
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_q19_10_06",
-							"text" : "It’s down, hotshot! Now finish it off!"
+							"duration": 3,
+							"sound": "lorenzo_q19_10_06",
+							"text": "Dia tumbang, jagoan! Sekarang habisi!"
 						}
 					],
-					"name" : "lorenzo_dbf_down_02",
-					"speaker" : "#{DIALOG_NAME_LORENZO}"
+					"name": "lorenzo_dbf_down_02",
+					"speaker": "#{DIALOG_NAME_LORENZO}"
 				},
 				{
-					"audio" : "Dialog - Npc",
-					"hideInLogbook" : true,
-					"lines" : 
-					[
+					"audio": "Dialog - Npc",
+					"hideInLogbook": true,
+					"lines": [
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_q19_10_07",
-							"text" : "Scrap that clanker, hotshot!"
+							"duration": 3,
+							"sound": "lorenzo_q19_10_07",
+							"text": "Jadikan robot itu rongsokan, jagoan!"
 						}
 					],
-					"name" : "lorenzo_dbf_down_03",
-					"speaker" : "#{DIALOG_NAME_LORENZO}"
+					"name": "lorenzo_dbf_down_03",
+					"speaker": "#{DIALOG_NAME_LORENZO}"
 				},
 				{
-					"audio" : "Dialog - Npc",
-					"hideInLogbook" : true,
-					"lines" : 
-					[
+					"audio": "Dialog - Npc",
+					"hideInLogbook": true,
+					"lines": [
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_q19_10_08",
-							"text" : "Bash it up. Bash it up!"
+							"duration": 3,
+							"sound": "lorenzo_q19_10_08",
+							"text": "Hantam terus! Hantam terus!"
 						}
 					],
-					"name" : "lorenzo_dbf_down_04",
-					"speaker" : "#{DIALOG_NAME_LORENZO}"
+					"name": "lorenzo_dbf_down_04",
+					"speaker": "#{DIALOG_NAME_LORENZO}"
 				},
 				{
-					"audio" : "Dialog - Npc",
-					"hideInLogbook" : true,
-					"lines" : 
-					[
+					"audio": "Dialog - Npc",
+					"hideInLogbook": true,
+					"lines": [
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_q19_11_05",
-							"text" : "Lets dump this clanker!"
+							"duration": 3,
+							"sound": "lorenzo_q19_11_05",
+							"text": "Ayo kita singkirkan robot ini!"
 						}
 					],
-					"name" : "lorenzo_dbf_transition_01",
-					"speaker" : "#{DIALOG_NAME_LORENZO}"
+					"name": "lorenzo_dbf_transition_01",
+					"speaker": "#{DIALOG_NAME_LORENZO}"
 				},
 				{
-					"audio" : "Dialog - Npc",
-					"hideInLogbook" : true,
-					"lines" : 
-					[
+					"audio": "Dialog - Npc",
+					"hideInLogbook": true,
+					"lines": [
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_q19_11_06",
-							"text" : "That’s it, I’m cutting it off!"
+							"duration": 3,
+							"sound": "lorenzo_q19_11_06",
+							"text": "Itu dia! Akan kupotong bagian ini!"
 						}
 					],
-					"name" : "lorenzo_dbf_transition_02",
-					"speaker" : "#{DIALOG_NAME_LORENZO}"
+					"name": "lorenzo_dbf_transition_02",
+					"speaker": "#{DIALOG_NAME_LORENZO}"
 				},
 				{
-					"audio" : "Dialog - Npc",
-					"hideInLogbook" : true,
-					"lines" : 
-					[
+					"audio": "Dialog - Npc",
+					"hideInLogbook": true,
+					"lines": [
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_q19_11_07",
-							"text" : "So long, you evil little robot."
+							"duration": 3,
+							"sound": "lorenzo_q19_11_07",
+							"text": "Selamat tinggal, robot jahat kecil."
 						}
 					],
-					"name" : "lorenzo_dbf_transition_03",
-					"speaker" : "#{DIALOG_NAME_LORENZO}"
+					"name": "lorenzo_dbf_transition_03",
+					"speaker": "#{DIALOG_NAME_LORENZO}"
 				},
 				{
-					"audio" : "Dialog - Npc",
-					"hideInLogbook" : true,
-					"lines" : 
-					[
+					"audio": "Dialog - Npc",
+					"hideInLogbook": true,
+					"lines": [
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_q19_11_08",
-							"text" : "Catch you on the scrap heap!"
+							"duration": 3,
+							"sound": "lorenzo_q19_11_08",
+							"text": "Sampai jumpa di tumpukan rongsokan!"
 						}
 					],
-					"name" : "lorenzo_dbf_transition_04",
-					"speaker" : "#{DIALOG_NAME_LORENZO}"
+					"name": "lorenzo_dbf_transition_04",
+					"speaker": "#{DIALOG_NAME_LORENZO}"
 				},
 				{
-					"audio" : "Dialog - Npc",
-					"hideInLogbook" : true,
-					"lines" : 
-					[
+					"audio": "Dialog - Npc",
+					"hideInLogbook": true,
+					"lines": [
 						{
-							"duration" : 3.0,
-							"sound" : "phae_q19_09_01",
-							"text" : "Get your greasy drill away from our dynamo!"
+							"duration": 3,
+							"sound": "phae_q19_09_01",
+							"text": "Jauhkan bor kotormu dari dinamo kami!"
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "phae_q19_09_02",
-							"text" : "We ain’t done yet."
+							"duration": 3,
+							"sound": "phae_q19_09_02",
+							"text": "Kami belum selesai!"
 						}
 					],
-					"name" : "phae_dbf_cutscene_01",
-					"speaker" : "#{DIALOG_NAME_PHAE}"
+					"name": "phae_dbf_cutscene_01",
+					"speaker": "#{DIALOG_NAME_PHAE}"
 				},
 				{
-					"audio" : "Dialog - Npc",
-					"hideInLogbook" : true,
-					"lines" : 
-					[
+					"audio": "Dialog - Npc",
+					"hideInLogbook": true,
+					"lines": [
 						{
-							"duration" : 3.0,
-							"sound" : "phae_q19_09_03",
-							"text" : "What are you waiting for? Smoke that clanker!"
+							"duration": 3,
+							"sound": "phae_q19_09_03",
+							"text": "Apa yang kau tunggu? Hancurkan robot itu!"
 						}
 					],
-					"name" : "phae_dbf_cutscene_02",
-					"speaker" : "#{DIALOG_NAME_PHAE}"
+					"name": "phae_dbf_cutscene_02",
+					"speaker": "#{DIALOG_NAME_PHAE}"
 				},
 				{
-					"audio" : "Dialog - Npc",
-					"hideInLogbook" : true,
-					"lines" : 
-					[
+					"audio": "Dialog - Npc",
+					"hideInLogbook": true,
+					"lines": [
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_q19_12_01",
-							"text" : "Loooook Ouuut!"
+							"duration": 3,
+							"sound": "lorenzo_q19_12_01",
+							"text": "Awaaaas!"
 						}
 					],
-					"name" : "lorenzo_dbf_cutscene_01",
-					"speaker" : "#{DIALOG_NAME_LORENZO}"
+					"name": "lorenzo_dbf_cutscene_01",
+					"speaker": "#{DIALOG_NAME_LORENZO}"
 				}
 			],
-			"speaker" : "#{DIALOG_NAME_LORENZO}",
-			"title" : "Drillbot Fight",
-			"uuid" : "20d62271-e951-4af7-9ea8-e5426a76255e"
+			"speaker": "#{DIALOG_NAME_LORENZO}",
+			"title": "Pertarungan Drillbot",
+			"uuid": "20d62271-e951-4af7-9ea8-e5426a76255e"
 		}
 	]
 }
