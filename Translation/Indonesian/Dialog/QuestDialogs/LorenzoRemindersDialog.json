@@ -1,118 +1,108 @@
 {
-	"list" : 
-	[
+	"list": [
 		{
-			"entries" : 
-			[
+			"entries": [
 				{
-					"audio" : "Dialog - NpcPhone",
-					"lines" : 
-					[
+					"audio": "Dialog - NpcPhone",
+					"lines": [
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_r01_01",
-							"text" : "Ey, hotshot, what’s the rush?"
+							"duration": 3,
+							"sound": "lorenzo_r01_01",
+							"text": "Hei, jagoan, kenapa terburu-buru?"
 						}
 					],
-					"name" : "lorenzo_reminder_01",
-					"speaker" : "#{DIALOG_NAME_LORENZO}"
+					"name": "lorenzo_reminder_01",
+					"speaker": "#{DIALOG_NAME_LORENZO}"
 				},
 				{
-					"audio" : "Dialog - NpcPhone",
-					"lines" : 
-					[
+					"audio": "Dialog - NpcPhone",
+					"lines": [
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_r01_02",
-							"text" : "Still got a couple things left to do, eh?"
+							"duration": 3,
+							"sound": "lorenzo_r01_02",
+							"text": "Masih ada beberapa hal yang harus diselesaikan, ya?"
 						}
 					],
-					"name" : "lorenzo_reminder_02",
-					"speaker" : "#{DIALOG_NAME_LORENZO}"
+					"name": "lorenzo_reminder_02",
+					"speaker": "#{DIALOG_NAME_LORENZO}"
 				},
 				{
-					"audio" : "Dialog - NpcPhone",
-					"lines" : 
-					[
+					"audio": "Dialog - NpcPhone",
+					"lines": [
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_r01_03",
-							"text" : "Wrap ‘em up before you head down, okay?"
+							"duration": 3,
+							"sound": "lorenzo_r01_03",
+							"text": "Selesaikan semuanya sebelum kau turun ke bawah, oke?"
 						}
 					],
-					"name" : "lorenzo_reminder_03",
-					"speaker" : "#{DIALOG_NAME_LORENZO}"
+					"name": "lorenzo_reminder_03",
+					"speaker": "#{DIALOG_NAME_LORENZO}"
 				},
 				{
-					"audio" : "Dialog - NpcPhone",
-					"lines" : 
-					[
+					"audio": "Dialog - NpcPhone",
+					"lines": [
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_r01_04",
-							"text" : "Ey, hotshot, where you headin’ off to?"
+							"duration": 3,
+							"sound": "lorenzo_r01_04",
+							"text": "Hei, jagoan, mau ke mana?"
 						}
 					],
-					"name" : "lorenzo_reminder_04",
-					"speaker" : "#{DIALOG_NAME_LORENZO}"
+					"name": "lorenzo_reminder_04",
+					"speaker": "#{DIALOG_NAME_LORENZO}"
 				},
 				{
-					"audio" : "Dialog - NpcPhone",
-					"lines" : 
-					[
+					"audio": "Dialog - NpcPhone",
+					"lines": [
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_r01_05",
-							"text" : "Better make sure we got everything sorted before we go, alright?"
+							"duration": 3,
+							"sound": "lorenzo_r01_05",
+							"text": "Pastikan semuanya sudah beres sebelum kita pergi, mengerti?"
 						}
 					],
-					"name" : "lorenzo_reminder_05",
-					"speaker" : "#{DIALOG_NAME_LORENZO}"
+					"name": "lorenzo_reminder_05",
+					"speaker": "#{DIALOG_NAME_LORENZO}"
 				},
 				{
-					"audio" : "Dialog - NpcPhone",
-					"lines" : 
-					[
+					"audio": "Dialog - NpcPhone",
+					"lines": [
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_r01_06",
-							"text" : "Ey, hotshot, where you going in such a hurry"
+							"duration": 3,
+							"sound": "lorenzo_r01_06",
+							"text": "Hei, jagoan, kenapa buru-buru sekali?"
 						}
 					],
-					"name" : "lorenzo_reminder_06",
-					"speaker" : "#{DIALOG_NAME_LORENZO}"
+					"name": "lorenzo_reminder_06",
+					"speaker": "#{DIALOG_NAME_LORENZO}"
 				},
 				{
-					"audio" : "Dialog - NpcPhone",
-					"lines" : 
-					[
+					"audio": "Dialog - NpcPhone",
+					"lines": [
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_r01_07",
-							"text" : "We still got work to do, eh?"
+							"duration": 3,
+							"sound": "lorenzo_r01_07",
+							"text": "Kita masih punya pekerjaan, kan?"
 						}
 					],
-					"name" : "lorenzo_reminder_07",
-					"speaker" : "#{DIALOG_NAME_LORENZO}"
+					"name": "lorenzo_reminder_07",
+					"speaker": "#{DIALOG_NAME_LORENZO}"
 				},
 				{
-					"audio" : "Dialog - NpcPhone",
-					"lines" : 
-					[
+					"audio": "Dialog - NpcPhone",
+					"lines": [
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_r01_08",
-							"text" : "So come on, cross the Is, dot the Ts and all that first."
+							"duration": 3,
+							"sound": "lorenzo_r01_08",
+							"text": "Jadi, ayo selesaikan semuanya dulu. Jangan sampai ada yang terlewat."
 						}
 					],
-					"name" : "lorenzo_reminder_08",
-					"speaker" : "#{DIALOG_NAME_LORENZO}"
+					"name": "lorenzo_reminder_08",
+					"speaker": "#{DIALOG_NAME_LORENZO}"
 				}
 			],
-			"hideInLogbook" : true,
-			"speaker" : "#{DIALOG_NAME_LORENZO}",
-			"title" : "Lorenzo Reminders",
-			"uuid" : "72471c16-51fe-448d-961f-76507e46abab"
+			"hideInLogbook": true,
+			"speaker": "#{DIALOG_NAME_LORENZO}",
+			"title": "Pengingat Lorenzo",
+			"uuid": "72471c16-51fe-448d-961f-76507e46abab"
 		}
 	]
 }
