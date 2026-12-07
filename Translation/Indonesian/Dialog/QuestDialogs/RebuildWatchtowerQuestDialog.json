@@ -1,95 +1,91 @@
 {
-	"list" : 
-	[
+	"list": [
 		{
-			"entries" : 
-			[
+			"entries": [
 				{
-					"audio" : "Dialog - Npc",
-					"lines" : 
-					[
+					"audio": "Dialog - Npc",
+					"lines": [
 						{
-							"duration" : 5.0,
-							"sound" : "hubert_q10_01_01",
-							"text" : "So, fire's out. Eventually. 'Cept the bots had gotten to it already."
+							"duration": 5,
+							"sound": "hubert_q10_01_01",
+							"text": "Jadi, apinya akhirnya padam. Tapi robot-robot itu sudah lebih dulu menghancurkan menaranya."
 						},
 						{
-							"duration" : 5.0,
-							"sound" : "hubert_q10_01_02",
-							"text" : "Augh, I can't stand to look at it. You'd done such a good job of it too."
+							"duration": 5,
+							"sound": "hubert_q10_01_02",
+							"text": "Aduh, aku tak sanggup melihatnya. Padahal kau sudah membangunnya dengan sangat bagus."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "hubert_q10_01_03",
-							"text" : "Kinda place I called home."
+							"duration": 3,
+							"sound": "hubert_q10_01_03",
+							"text": "Tempat ini rasanya seperti rumah bagiku."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "hubert_q10_01_04",
-							"text" : "Now it's just ashes."
+							"duration": 3,
+							"sound": "hubert_q10_01_04",
+							"text": "Sekarang yang tersisa hanya abu."
 						},
 						{
-							"duration" : 5.0,
-							"sound" : "hubert_q10_01_05",
-							"text" : "Why if I knew how, I'd build it back up and make it clanker-proof, yes sir."
+							"duration": 5,
+							"sound": "hubert_q10_01_05",
+							"text": "Andai aku tahu caranya, pasti sudah kubangun kembali dan kubuat tahan robot."
 						},
 						{
-							"duration" : 5.0,
-							"sound" : "hubert_q10_01_06",
-							"text" : "Put some 'crete round that frame to hold it up, maybe add a tennis court."
+							"duration": 5,
+							"sound": "hubert_q10_01_06",
+							"text": "Mungkin rangkanya bisa diperkuat dengan beton. Sekalian tambahkan lapangan tenis."
 						},
 						{
-							"duration" : 5.0,
-							"sound" : "hubert_q10_01_07",
-							"text" : "But what do I know? I'm just some ole tiller. Ain't no builder. Not like you."
+							"duration": 5,
+							"sound": "hubert_q10_01_07",
+							"text": "Tapi apa yang kutahu? Aku cuma petani tua. Bukan pembangun sepertimu."
 						},
 						{
-							"duration" : 5.0,
-							"sound" : "hubert_q10_01_08",
-							"text" : "Say, I hate to ask you this but…could you put the tower back together? It'd mean a lot."
+							"duration": 5,
+							"sound": "hubert_q10_01_08",
+							"text": "Begini, aku tidak enak meminta, tapi... bisakah kau membangun kembali menara itu? Itu sangat berarti bagiku."
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "hubert_q10_01_09",
-							"text" : "I managed to save a little something special that I kept from the others. I bet you’re gonna like it…"
+							"duration": 4,
+							"sound": "hubert_q10_01_09",
+							"text": "Aku berhasil menyelamatkan sesuatu yang istimewa dan kusembunyikan dari yang lain. Kurasa kau akan menyukainya..."
 						}
 					],
-					"name" : "Start",
-					"speaker" : "#{DIALOG_NAME_HUBERT}"
+					"name": "Start",
+					"speaker": "#{DIALOG_NAME_HUBERT}"
 				},
 				{
-					"audio" : "Dialog - Npc",
-					"lines" : 
-					[
+					"audio": "Dialog - Npc",
+					"lines": [
 						{
-							"duration" : 4.0,
-							"sound" : "hubert_q10_02_01",
-							"text" : "Would you look. At. That! What a beauty! Sturdy too!"
+							"duration": 4,
+							"sound": "hubert_q10_02_01",
+							"text": "Coba lihat itu! Indah sekali! Kokoh pula!"
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "hubert_q10_02_02",
-							"text" : "Aw I knew I could count on you."
+							"duration": 3,
+							"sound": "hubert_q10_02_02",
+							"text": "Ah, aku tahu bisa mengandalkanmu."
 						},
 						{
-							"duration" : 6.0,
-							"sound" : "hubert_q10_02_03",
-							"text" : "Look at that! Them clankers gonna huff and puff but they ain’t never blowing this place down!"
+							"duration": 6,
+							"sound": "hubert_q10_02_03",
+							"text": "Lihat itu! Robot-robot itu boleh saja mencoba, tapi mereka tak akan pernah bisa merobohkan tempat ini!"
 						},
 						{
-							"callback" : "cl_e_onFinishQuest",
-							"duration" : 3.0,
-							"sound" : "hubert_q10_02_04",
-							"text" : "Here you go, you earned this."
+							"callback": "cl_e_onFinishQuest",
+							"duration": 3,
+							"sound": "hubert_q10_02_04",
+							"text": "Ini hadiah untukmu. Kau pantas mendapatkannya."
 						}
 					],
-					"name" : "RecieveReward",
-					"speaker" : "#{DIALOG_NAME_HUBERT}"
+					"name": "RecieveReward",
+					"speaker": "#{DIALOG_NAME_HUBERT}"
 				}
 			],
-			"speaker" : "#{DIALOG_NAME_HUBERT}",
-			"title" : "Rebuild The Tower",
-			"uuid" : "099a9311-91f9-476e-adbc-41f185f985cb"
+			"speaker": "#{DIALOG_NAME_HUBERT}",
+			"title": "Bangun Kembali Menara",
+			"uuid": "099a9311-91f9-476e-adbc-41f185f985cb"
 		}
 	]
 }
