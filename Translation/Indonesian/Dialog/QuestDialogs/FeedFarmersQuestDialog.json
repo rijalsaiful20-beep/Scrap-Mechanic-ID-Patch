@@ -1,130 +1,126 @@
 {
-	"list" : 
-	[
+	"list": [
 		{
-			"entries" : 
-			[
+			"entries": [
 				{
-					"audio" : "Dialog - NpcPhone",
-					"lines" : 
-					[
+					"audio": "Dialog - NpcPhone",
+					"lines": [
 						{
-							"duration" : 4.0,
-							"sound" : "hubert_q02_01_01",
-							"text" : "Hello? Are the bots gone? Thunderation, I knew you could do it!"
+							"duration": 4,
+							"sound": "hubert_q02_01_01",
+							"text": "Halo? Apa para robot sudah pergi? Astaga, aku tahu kau pasti bisa!"
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "hubert_q02_01_02",
-							"text" : "Heck, we could hear you goin' at it all the way from here. I'll let the others know the coast is clear."
+							"duration": 4,
+							"sound": "hubert_q02_01_02",
+							"text": "Wah, suara pertarunganmu terdengar sampai ke sini. Akan kuberitahu yang lain bahwa keadaan sudah aman."
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "hubert_q02_01_03",
-							"text" : "By gum, it's good to be out in the open. If only we had somethin' to eat besides sunshakes…"
+							"duration": 4,
+							"sound": "hubert_q02_01_03",
+							"text": "Syukurlah, rasanya menyenangkan bisa keluar dan menghirup udara bebas. Andai saja kita punya makanan selain Sunshake…"
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "hubert_q02_01_04",
-							"text" : "Now I'm not one to complain. Them sunshakes done wonders for my figure. But the others…"
+							"duration": 4,
+							"sound": "hubert_q02_01_04",
+							"text": "Sebenarnya aku tidak mau mengeluh. Sunshake memang bagus untuk menjaga bentuk tubuhku. Tapi yang lain…"
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "hubert_q02_01_05",
-							"text" : "They want something they can sink their teeth in, see. Something big and juicy that doesn't need any cooking."
+							"duration": 4,
+							"sound": "hubert_q02_01_05",
+							"text": "Mereka ingin sesuatu yang bisa langsung disantap. Sesuatu yang besar, berair, dan tidak perlu dimasak."
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "hubert_q02_01_06",
-							"text" : "Also, the peeler's busted so it's gotta be something they can eat straight away. Now what kinda veg's got all that?"
+							"duration": 4,
+							"sound": "hubert_q02_01_06",
+							"text": "Selain itu, alat pengupasnya rusak, jadi harus sesuatu yang bisa langsung dimakan. Sayuran apa yang cocok untuk itu, ya?"
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "hubert_q02_01_07",
-							"text" : "I know! How about some tomatoes? The biggest, reddest ones you can find. Think you can handle it?"
+							"duration": 4,
+							"sound": "hubert_q02_01_07",
+							"text": "Aku tahu! Bagaimana kalau tomat? Carilah yang paling besar dan paling merah. Kira-kira kau sanggup?"
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "hubert_q02_01_08",
-							"text" : "Aw shucks, what am I saying? Of course you can. And besides, we're gonna make it worth your while."
+							"duration": 4,
+							"sound": "hubert_q02_01_08",
+							"text": "Ah, untuk apa aku bertanya? Tentu saja kau sanggup. Lagi pula, kami akan memberimu imbalan yang sepadan."
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "hubert_q02_01_09",
-							"text" : "Signin' out now. See you soon!"
+							"duration": 4,
+							"sound": "hubert_q02_01_09",
+							"text": "Aku pamit dulu. Sampai jumpa!"
 						}
 					],
-					"name" : "ClearRuinsReturn",
-					"speaker" : "#{DIALOG_NAME_HUBERT}"
+					"name": "ClearRuinsReturn",
+					"speaker": "#{DIALOG_NAME_HUBERT}"
 				},
 				{
-					"audio" : "Dialog - NpcPhone",
-					"lines" : 
-					[
+					"audio": "Dialog - NpcPhone",
+					"lines": [
 						{
-							"duration" : 5.0,
-							"sound" : "hubert_q02_02_01",
-							"text" : "Hello? You at the packing station yet? You are! Thunderation, that was fast!"
+							"duration": 5,
+							"sound": "hubert_q02_02_01",
+							"text": "Halo? Apa kau sudah sampai di stasiun pengemasan? Sudah? Astaga, cepat sekali!"
 						},
 						{
-							"duration" : 5.0,
-							"sound" : "hubert_q02_02_02",
-							"text" : "You ever used one of these before? It's so easy, you could do it blindfolded."
+							"duration": 5,
+							"sound": "hubert_q02_02_02",
+							"text": "Pernah menggunakan alat seperti ini sebelumnya? Mudah sekali, bahkan kau bisa menggunakannya dengan mata tertutup."
 						},
 						{
-							"duration" : 5.0,
-							"sound" : "hubert_q02_02_03",
-							"text" : "What you need to do is stuff the produce on one end until it's full."
+							"duration": 5,
+							"sound": "hubert_q02_02_03",
+							"text": "Yang perlu kau lakukan hanyalah memasukkan hasil panen dari satu sisi sampai penuh."
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "hubert_q02_02_04",
-							"text" : "When it is it'll pack them up, lickety split!"
+							"duration": 4,
+							"sound": "hubert_q02_02_04",
+							"text": "Setelah penuh, alat itu akan langsung mengemas semuanya dengan cepat!"
 						},
 						{
-							"duration" : 5.0,
-							"sound" : "hubert_q02_02_05",
-							"text" : "You just gotta grow it first. Thank the stars these are Wonk brand tomatoes. They grow in a jiffy."
+							"duration": 5,
+							"sound": "hubert_q02_02_05",
+							"text": "Kau hanya perlu menanamnya terlebih dahulu. Untunglah ini tomat merek Wonk. Tomat ini tumbuh dengan sangat cepat."
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "hubert_q02_02_06",
-							"text" : "Yes sir, I pay my fees for wonders like this."
+							"duration": 4,
+							"sound": "hubert_q02_02_06",
+							"text": "Benar sekali, aku membayar biaya lisensi demi keajaiban seperti ini."
 						},
 						{
-							"duration" : 5.0,
-							"sound" : "hubert_q02_02_07",
-							"text" : "Just uh, mind the Farmbot DRM. See, the License Agreement says you ain't supposed to grow things yourself."
+							"duration": 5,
+							"sound": "hubert_q02_02_07",
+							"text": "Hanya saja, hati-hati dengan DRM Farmbot. Perjanjian Lisensinya menyatakan bahwa kau tidak boleh menanam sendiri."
 						},
 						{
-							"duration" : 5.0,
-							"sound" : "hubert_q02_02_08",
-							"text" : "And since the bots went all murdery, they uh, tend to use force to make sure of that. The deadly kind."
+							"duration": 5,
+							"sound": "hubert_q02_02_08",
+							"text": "Dan sejak para robot itu mulai mengamuk, mereka cenderung menggunakan kekerasan untuk memastikan aturan itu dipatuhi. Kekerasan yang mematikan."
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "hubert_q02_02_09",
-							"text" : "Guess we shoulda read the fine print before acceptin' huh?"
+							"duration": 4,
+							"sound": "hubert_q02_02_09",
+							"text": "Sepertinya kita seharusnya membaca tulisan kecil dalam perjanjiannya sebelum menyetujui, ya?"
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "hubert_q02_02_10",
-							"text" : "Anyway, make sure to secure your perimeter before you go a-plantin', alright?"
+							"duration": 4,
+							"sound": "hubert_q02_02_10",
+							"text": "Bagaimanapun, pastikan area sekitarmu aman sebelum mulai menanam, ya?"
 						},
 						{
-							"callback" : "cl_e_onDialogEnd",
-							"duration" : 4.0,
-							"sound" : "hubert_q02_02_11",
-							"text" : "Good luck, Wonk man! We're all countin' on ya!"
+							"callback": "cl_e_onDialogEnd",
+							"duration": 4,
+							"sound": "hubert_q02_02_11",
+							"text": "Semoga berhasil, kawan Wonk! Kami semua mengandalkanmu!"
 						}
 					],
-					"name" : "ThatsAPackingStation",
-					"speaker" : "#{DIALOG_NAME_HUBERT}"
+					"name": "ThatsAPackingStation",
+					"speaker": "#{DIALOG_NAME_HUBERT}"
 				}
 			],
-			"speaker" : "#{DIALOG_NAME_HUBERT}",
-			"title" : "Palate Cleanser",
-			"uuid" : "f49f65b9-f705-4e27-86a5-84ccc25def7a"
+			"speaker": "#{DIALOG_NAME_HUBERT}",
+			"title": "Penyegar Selera",
+			"uuid": "f49f65b9-f705-4e27-86a5-84ccc25def7a"
 		}
 	]
 }
