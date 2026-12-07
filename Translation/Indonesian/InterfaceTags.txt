@@ -712,236 +712,236 @@ MENU_YN_MESSAGE_SAVE_FILE_PRE_RELEASE_VERSION File simpanan ini berasal dari ver
 MENU_YN_MESSAGE_SAVE_FILE_UPGRADE_FOUND Ditemukan file simpanan yang sebelumnya telah ditingkatkan. Apakah kamu ingin memuatnya?
 MENU_YN_MESSAGE_SHARE_CHALLENGE_PACK Ini akan mengunggah paket tantangan ke Workshop
 MENU_YN_MESSAGE_SHARE_WORLD Ini akan mengunggah dunia ke Workshop
-MENU_YN_MESSAGE_UNANCHOR Unanchor this creation from the ground?
-MENU_YN_MESSAGE_UNSTUCK You will drop all items at this location and respawn at the crashed ship
-MENU_YN_MESSAGE_UNSTUCK_CREATIVE You will respawn at the start position
-MENU_YN_MESSAGE_UPDATE_CHALLENGE_PACK This will overwrite the existing challenge pack on the workshop
-MENU_YN_NO NO
-MENU_YN_OK OK
-MENU_YN_TITLE_ADD_CHALLENGE ADD CHALLENGE
-MENU_YN_TITLE_ARE_YOU_SURE ARE YOU SURE?
-MENU_YN_TITLE_MODS_MISSING_WARNING MISSING MOD
-MENU_YN_TITLE_SAVE_FILE_PRE_RELEASE_VERSION WELCOME BACK MECHANIC
-MENU_YN_TITLE_SAVE_FILE_UPGRADE_FOUND UPGRADE FOUND
-MENU_OK_TITLE_SAVE_FILE_PRE_RELEASE_VERSION_BLOCKED WELCOME BACK MECHANIC
-MENU_OK_MESSAGE_INVALID_GAME_NAME Invalid game name!
-MENU_OK_MESSAGE_SAVE_FILE_PRE_RELEASE_VERSION_BLOCKED This save is from the early access version. We recommend starting a fresh game to enjoy what's new! To play this save, switch to a previous version of the game via the "Game Versions & Betas" tab in Steam.
-MENU_OK_MESSAGE_SAVE_NAME_EXISTS A save with that name already exists!
-MENU_YN_YES YES
-MODS MODS
-NEW_GAME NEW GAME
-OFF Off
-OFF_CAPS OFF
-ON On
-ON_CAPS ON
-PAINT_TOOL_TITLE PAINT TOOL
-PART_FILTER_BLOCKS BLOCKS
-PART_FILTER_CONSUMABLE CONSUMABLE
-PART_FILTER_INTERACTIVE INTERACTIVE
-PART_FILTER_MODS MOD PARTS
-PART_FILTER_PARTS PARTS
-PART_FILTER_TOOLS TOOLS
-PART_FILTER_WEDGES WEDGES
-PLAY PLAY
-PLAYER_START_TITLE PLAYER SPAWNER
-PLAYTIME PLAYTIME
-PROPERTY_BUOYANCY BUOYANCY
-PROPERTY_DURABILITY DURABILITY
-PROPERTY_FLAMMABLE FLAMMABLE
-PROPERTY_FRICTION FRICTION
-PROPERTY_WEIGHT WEIGHT
-RAID RAID
-RAID_DEFEATED DEFEATED
-RAID_WARNING_MESSAGE LICENSE BREACH DETECTED
-REMOVE REMOVE
-REQUIRED_PARTS REQUIRED PARTS
-REQUIRED_RESOURCES REQUIRED RESOURCES
-REQUIRES_WATER Requires Water
+MENU_YN_MESSAGE_UNANCHOR Lepaskan kreasi ini dari tanah?
+MENU_YN_MESSAGE_UNSTUCK Semua item akan terjatuh di lokasi ini dan kamu akan muncul kembali di kapal yang jatuh
+MENU_YN_MESSAGE_UNSTUCK_CREATIVE Kamu akan muncul kembali di posisi awal
+MENU_YN_MESSAGE_UPDATE_CHALLENGE_PACK Ini akan menimpa paket tantangan yang sudah ada di Workshop
+MENU_YN_NO TIDAK
+MENU_YN_OK OKE
+MENU_YN_TITLE_ADD_CHALLENGE TAMBAHKAN TANTANGAN
+MENU_YN_TITLE_ARE_YOU_SURE APAKAH KAMU YAKIN?
+MENU_YN_TITLE_MODS_MISSING_WARNING MOD TIDAK DITEMUKAN
+MENU_YN_TITLE_SAVE_FILE_PRE_RELEASE_VERSION SELAMAT DATANG KEMBALI, MEKANIK!
+MENU_YN_TITLE_SAVE_FILE_UPGRADE_FOUND PEMBARUAN DITEMUKAN
+MENU_OK_TITLE_SAVE_FILE_PRE_RELEASE_VERSION_BLOCKED SELAMAT DATANG KEMBALI, MEKANIK!
+MENU_OK_MESSAGE_INVALID_GAME_NAME Nama permainan tidak valid!
+MENU_OK_MESSAGE_SAVE_FILE_PRE_RELEASE_VERSION_BLOCKED Simpanan ini berasal dari versi akses awal. Kami menyarankanmu memulai permainan baru agar dapat menikmati semua hal baru! Untuk memainkan simpanan ini, beralihlah ke versi game sebelumnya melalui tab "Versi Game & Beta" di Steam.
+MENU_OK_MESSAGE_SAVE_NAME_EXISTS Simpanan dengan nama tersebut sudah ada!
+MENU_YN_YES YA
+MODS MOD
+NEW_GAME PERMAINAN BARU
+OFF Mati
+OFF_CAPS MATI
+ON Hidup
+ON_CAPS HIDUP
+PAINT_TOOL_TITLE ALAT PENGECAT
+PART_FILTER_BLOCKS BALOK
+PART_FILTER_CONSUMABLE BARANG HABIS PAKAI
+PART_FILTER_INTERACTIVE INTERAKTIF
+PART_FILTER_MODS KOMPONEN MOD
+PART_FILTER_PARTS KOMPONEN
+PART_FILTER_TOOLS ALAT
+PART_FILTER_WEDGES BALOK MIRING
+PLAY MAIN
+PLAYER_START_TITLE PEMUNCUL PEMAIN
+PLAYTIME WAKTU BERMAIN
+PROPERTY_BUOYANCY DAYA APUNG
+PROPERTY_DURABILITY DAYA TAHAN
+PROPERTY_FLAMMABLE MUDAH TERBAKAR
+PROPERTY_FRICTION GESEKAN
+PROPERTY_WEIGHT BERAT
+RAID SERANGAN
+RAID_DEFEATED DIKALAHKAN
+RAID_WARNING_MESSAGE PELANGGARAN LISENSI TERDETEKSI
+REMOVE HAPUS
+REQUIRED_PARTS KOMPONEN YANG DIBUTUHKAN
+REQUIRED_RESOURCES SUMBER DAYA YANG DIBUTUHKAN
+REQUIRES_WATER Membutuhkan Air
 SCRAP_MECHANIC Scrap Mechanic
-SEARCH Search
-SHARE SHARE
-SLIDER_FAST FAST
-SLIDER_LIMIT LIMIT
-SLIDER_MAX MAX
-SLIDER_MIN MIN
-SLIDER_SLOW SLOW
-START START
+SEARCH Cari
+SHARE BAGIKAN
+SLIDER_FAST CEPAT
+SLIDER_LIMIT BATAS
+SLIDER_MAX MAKSIMUM
+SLIDER_MIN MINIMUM
+SLIDER_SLOW LAMBAT
+START MULAI
 STEAM_WORKSHOP STEAM WORKSHOP
 STEAM_WORKSHOP_2 Steam Workshop
-STEAM_WORKSHOP_ACTION_VERIFY_INTEGRITY Please verify integrity of game files
-STEAM_WORKSHOP_BY by
-STEAM_WORKSHOP_DOWNLOADING DOWNLOADING
-STEAM_WORKSHOP_EXPORT_UNNAMED Unnamed
-STEAM_WORKSHOP_FAILED_CREATE_ITEM Create workshop item failed
-STEAM_WORKSHOP_FAILED_DOWNLOAD Failed to download workshop item
-STEAM_WORKSHOP_FAILED_FIND_FOLDER Unable to find folder for
-STEAM_WORKSHOP_FAILED_REASON Reason
-STEAM_WORKSHOP_FAILED_REASON_ACCESS_DENIED Access denied
-STEAM_WORKSHOP_FAILED_REASON_DATA_CORRUPTION Data corruption
-STEAM_WORKSHOP_FAILED_REASON_DISK_FULL Disk full
-STEAM_WORKSHOP_FAILED_REASON_ERROR_CODE Error code
-STEAM_WORKSHOP_FAILED_UPLOAD Upload failed
-STEAM_WORKSHOP_IMPORT_MODS_MISSING MODS MISSING
-STEAM_WORKSHOP_IMPORT_PARTS_MISSING INSUFFICIENT PARTS
-STEAM_WORKSHOP_NO_DESCRIPTION This blueprint doesn't have a description
-STEAM_WORKSHOP_SHARING SHARING
-STEAM_WORKSHOP_UPDATE UPDATE
-STEAM_WORKSHOP_UPDATING UPDATING
-STEAM_WORKSHOP_UPLOAD_CHANGES_COMMIT Committing changes
-STEAM_WORKSHOP_UPLOAD_CONFIG_PREP Preparing config
-STEAM_WORKSHOP_UPLOAD_CONTENT_PREP Preparing content
-STEAM_WORKSHOP_UPLOAD_CONTENT_UPLOAD Uploading content
-STEAM_WORKSHOP_UPLOAD_IMAGE_UPLOAD Uploading preview image
-STEAM_WORKSHOP_UPLOADING Uploading
-TIME TIME
-TIME_DAY_SHORT d
-TIME_DAYS days ago
-TIME_HOUR hour ago
-TIME_HOUR_SHORT h
-TIME_HOURS hours ago
-TIME_MINUTE minute ago
+STEAM_WORKSHOP_ACTION_VERIFY_INTEGRITY Silakan verifikasi integritas file game
+STEAM_WORKSHOP_BY oleh
+STEAM_WORKSHOP_DOWNLOADING SEDANG MENGUNDUH
+STEAM_WORKSHOP_EXPORT_UNNAMED Tanpa Nama
+STEAM_WORKSHOP_FAILED_CREATE_ITEM Gagal membuat item Workshop
+STEAM_WORKSHOP_FAILED_DOWNLOAD Gagal mengunduh item Workshop
+STEAM_WORKSHOP_FAILED_FIND_FOLDER Tidak dapat menemukan folder untuk
+STEAM_WORKSHOP_FAILED_REASON Penyebab
+STEAM_WORKSHOP_FAILED_REASON_ACCESS_DENIED Akses ditolak
+STEAM_WORKSHOP_FAILED_REASON_DATA_CORRUPTION Kerusakan data
+STEAM_WORKSHOP_FAILED_REASON_DISK_FULL Ruang penyimpanan penuh
+STEAM_WORKSHOP_FAILED_REASON_ERROR_CODE Kode kesalahan
+STEAM_WORKSHOP_FAILED_UPLOAD Gagal mengunggah
+STEAM_WORKSHOP_IMPORT_MODS_MISSING MOD TIDAK DITEMUKAN
+STEAM_WORKSHOP_IMPORT_PARTS_MISSING KOMPONEN TIDAK MENCUKUPI
+STEAM_WORKSHOP_NO_DESCRIPTION Cetak biru ini tidak memiliki deskripsi
+STEAM_WORKSHOP_SHARING SEDANG MEMBAGIKAN
+STEAM_WORKSHOP_UPDATE PERBARUI
+STEAM_WORKSHOP_UPDATING SEDANG MEMPERBARUI
+STEAM_WORKSHOP_UPLOAD_CHANGES_COMMIT Menerapkan perubahan
+STEAM_WORKSHOP_UPLOAD_CONFIG_PREP Menyiapkan konfigurasi
+STEAM_WORKSHOP_UPLOAD_CONTENT_PREP Menyiapkan konten
+STEAM_WORKSHOP_UPLOAD_CONTENT_UPLOAD Mengunggah konten
+STEAM_WORKSHOP_UPLOAD_IMAGE_UPLOAD Mengunggah gambar pratinjau
+STEAM_WORKSHOP_UPLOADING SEDANG MENGUNGGAH
+TIME WAKTU
+TIME_DAY_SHORT h
+TIME_DAYS hari yang lalu
+TIME_HOUR jam yang lalu
+TIME_HOUR_SHORT j
+TIME_HOURS jam yang lalu
+TIME_MINUTE menit yang lalu
 TIME_MINUTE_SHORT m
-TIME_MINUTES minutes ago
-TIME_MONTH month ago
-TIME_MONTHS months ago
-TIME_YEAR year ago
-TIME_YEARS years ago
-TIME_YESTERDAY Yesterday
-TOOL_TIP_IE_BLOCK_NOT_FOUND BLOCK NOT FOUND
-TOOL_TIP_IE_DRAG_TO_ROTATE DRAG TO ROTATE
+TIME_MINUTES menit yang lalu
+TIME_MONTH bulan yang lalu
+TIME_MONTHS bulan yang lalu
+TIME_YEAR tahun yang lalu
+TIME_YEARS tahun yang lalu
+TIME_YESTERDAY Kemarin
+TOOL_TIP_IE_BLOCK_NOT_FOUND BALOK TIDAK DITEMUKAN
+TOOL_TIP_IE_DRAG_TO_ROTATE SERET UNTUK MEMUTAR
 
-TUTORIAL_BEARINGS_KEY_MESSAGE Anything you put on a bearing will spin or turn. Try hooking bearings up to gas engines or driver seats with the Connect Tool —or just let them spin any block or part freely on their own!
-TUTORIAL_BEARINGS_KEY_TITLE BEARINGS
+TUTORIAL_BEARINGS_KEY_MESSAGE Apa pun yang kamu pasang pada bearing akan berputar. Coba hubungkan bearing ke mesin bensin atau kursi pengemudi menggunakan Alat Penghubung — atau biarkan bearing memutar balok atau komponen apa pun dengan bebas!
+TUTORIAL_BEARINGS_KEY_TITLE BEARING
 
-TUTORIAL_CONNECTION_MESSAGE Every mechanic’s go-to tool! It lets you hook up interactive parts, like connecting a gas engine to a bearing or a simple switch to a radio.
-TUTORIAL_CONNECTION_TITLE CONNECT TOOL
+TUTORIAL_CONNECTION_MESSAGE Alat andalan setiap mekanik! Alat ini memungkinkanmu menghubungkan komponen interaktif, seperti mesin bensin ke bearing atau sakelar sederhana ke radio.
+TUTORIAL_CONNECTION_TITLE ALAT PENGHUBUNG
 
-TUTORIAL_CREATION_NEEDS_GAS_MESSAGE To get your vehicle moving, make sure to fill up the gas engine or gas tank that you link to the engine. Just remember to check the gas level regularly, as it can run low after a while.
-TUTORIAL_CREATION_NEEDS_GAS_TITLE OUT OF GAS
+TUTORIAL_CREATION_NEEDS_GAS_MESSAGE Agar kendaraanmu dapat bergerak, pastikan mesin bensin atau tangki bensin yang terhubung ke mesin sudah terisi. Jangan lupa periksa jumlah bensinnya secara berkala karena bisa habis seiring waktu.
+TUTORIAL_CREATION_NEEDS_GAS_TITLE KEHABISAN BENSIN
 
-TUTORIAL_DISMISS <p>Press</p> <p textShadow='false' bg='gui_keybinds_bg_orange' color='#66440C' spacing='9'>#{action_Cancel}</p> <p>to dismiss</p>
+TUTORIAL_DISMISS <p>Tekan</p> <p textShadow='false' bg='gui_keybinds_bg_orange' color='#66440C' spacing='9'>#{action_Cancel}</p> <p>untuk menutup</p>
 
-TUTORIAL_FLIPPED_CREATION_MESSAGE You can pick up creations or loose parts using the Lift. Just select the Lift from your hotbar, then press #{action_Create} on whatever you want to pick up. Need to rotate it? Press #{action_NextCreateRotation}. Press #{action_Create} again to place it back down. Super handy if something flips over!
+TUTORIAL_FLIPPED_CREATION_MESSAGE Kamu bisa mengangkat kreasi atau komponen yang terlepas menggunakan Lift. Pilih Lift dari bilah cepat, lalu tekan #{action_Create} pada objek yang ingin kamu angkat. Ingin memutarnya? Tekan #{action_NextCreateRotation}. Tekan #{action_Create} sekali lagi untuk meletakkannya kembali. Sangat berguna jika sesuatu terbalik!
 TUTORIAL_FLIPPED_CREATION_TITLE LIFT
 
-TUTORIAL_GARAGE_MESSAGE The Scrap Garage lets you import creations from other players or worlds. Looking for a new ride? Download blueprints from the Steam Workshop and start assembling your dream vehicle.
+TUTORIAL_GARAGE_MESSAGE Scrap Garage memungkinkanmu mengimpor kreasi dari pemain atau dunia lain. Ingin kendaraan baru? Unduh cetak biru dari Steam Workshop dan mulailah merakit kendaraan impianmu.
 TUTORIAL_GARAGE_TITLE SCRAP GARAGE
 
-TUTORIAL_GARMENT_BOX_MESSAGE Nice! You found your first garment box! These hold brand new clothes for your mechanic. Got enough cotton? Craft a Dressbot at the Mechanic Station to unlock them!
-TUTORIAL_GARMENT_BOX_TITLE GARMENT BOXES
+TUTORIAL_GARMENT_BOX_MESSAGE Bagus! Kamu menemukan kotak pakaian pertamamu! Kotak ini berisi pakaian baru untuk mekanikmu. Sudah punya cukup kapas? Buat Dressbot di Mechanic Station untuk membukanya!
+TUTORIAL_GARMENT_BOX_TITLE KOTAK PAKAIAN
 
-TUTORIAL_GAS_ENGINE_MESSAGE Want a bit more power from your engine or maybe save some gas? Just press #{action_Use} to adjust the engine power. More power means more fuel use.
-TUTORIAL_GAS_ENGINE_TITLE ENGINE SETTINGS
+TUTORIAL_GAS_ENGINE_MESSAGE Ingin mesinmu lebih bertenaga atau justru menghemat bensin? Tekan #{action_Use} untuk mengatur tenaga mesin. Semakin besar tenaganya, semakin banyak bensin yang digunakan.
+TUTORIAL_GAS_ENGINE_TITLE PENGATURAN MESIN
 
-TUTORIAL_HOW_TO_BUILD_A_CAR_MESSAGE Ready to dive into building your first car? This guide will walk you through the basics, setting you up for your future adventures. To get started, place the lift onto the marked spot. Then, view the panel to check out the parts you'll need.
-TUTORIAL_HOW_TO_BUILD_A_CAR_TITLE BUILD FIRST CAR
+TUTORIAL_HOW_TO_BUILD_A_CAR_MESSAGE Siap mulai membuat mobil pertamamu? Panduan ini akan membantumu memahami dasar-dasarnya sebagai bekal untuk petualangan berikutnya. Untuk memulai, letakkan Lift pada tempat yang ditandai. Kemudian lihat panel untuk mengetahui komponen yang kamu butuhkan.
+TUTORIAL_HOW_TO_BUILD_A_CAR_TITLE BUAT MOBIL PERTAMA
 
-TUTORIAL_HUNGER_AND_THIRST_MESSAGE Mechanics need to stay energized and healthy in order to survive. When your health bar dips, make sure your stomach is filled to replenish your health. Always pack some food and drinks for your adventures.
-TUTORIAL_HUNGER_AND_THIRST_TITLE FOOD AND DRINK
+TUTORIAL_HUNGER_AND_THIRST_MESSAGE Mekanik harus tetap bertenaga dan sehat agar bisa bertahan hidup. Saat bar kesehatanmu berkurang, pastikan perutmu terisi untuk memulihkan kesehatan. Selalu bawa makanan dan minuman dalam petualanganmu.
+TUTORIAL_HUNGER_AND_THIRST_TITLE MAKANAN DAN MINUMAN
 
-TUTORIAL_FOOD_PERKS_KEY_MESSAGE Eating burgers gives your Mechanic temporary perks that last until you get knocked out. There are four types of buffs: higher jumps, reduced fall damage, faster sledgehammer swings, and a larger health pool.
-TUTORIAL_FOOD_PERKS_KEY_TITLE FOOD PERKS
+TUTORIAL_FOOD_PERKS_KEY_MESSAGE Memakan burger memberikan keuntungan sementara bagi mekanikmu yang bertahan hingga kamu tumbang. Ada empat jenis peningkatan: lompatan lebih tinggi, pengurangan kerusakan akibat jatuh, ayunan palu godam lebih cepat, dan kapasitas kesehatan yang lebih besar.
+TUTORIAL_FOOD_PERKS_KEY_TITLE KEUNTUNGAN MAKANAN
 
-TUTORIAL_INTERACTIVE_KEY_MESSAGE Interactive parts have to be placed on a built surface to be connected to other parts. They do not work when placed directly on the world ground.
-TUTORIAL_INTERACTIVE_KEY_TITLE USING INTERACTIVE PARTS
+TUTORIAL_INTERACTIVE_KEY_MESSAGE Komponen interaktif harus dipasang pada permukaan bangunan agar dapat dihubungkan dengan komponen lain. Komponen tersebut tidak akan berfungsi jika dipasang langsung di tanah.
+TUTORIAL_INTERACTIVE_KEY_TITLE MENGGUNAKAN KOMPONEN INTERAKTIF
 
-TUTORIAL_KNOCKED_OUT_MESSAGE You'll find your items right where you were last knocked out. Just follow the bag icon to reclaim everything. But don’t take too long, the bag icon will vanish in 5 days!
-TUTORIAL_KNOCKED_OUT_TITLE KNOCKED OUT
+TUTORIAL_KNOCKED_OUT_MESSAGE Kamu bisa menemukan barang-barangmu tepat di lokasi terakhir kamu tumbang. Ikuti ikon tas untuk mengambil semuanya kembali. Namun jangan terlalu lama, karena ikon tas akan menghilang dalam 5 hari!
+TUTORIAL_KNOCKED_OUT_TITLE TUMBANG
 
-TUTORIAL_MENU_BUILDING_MESSAGE Did you know that you can personalize your main menu background with blocks and parts! When you’re ready to head back, just press #{action_Cancel}.
-TUTORIAL_MENU_BUILDING_TITLE DECORATE YOUR MENU
+TUTORIAL_MENU_BUILDING_MESSAGE Tahukah kamu bahwa latar belakang menu utama bisa dihias dengan balok dan komponen! Jika ingin kembali, cukup tekan #{action_Cancel}.
+TUTORIAL_MENU_BUILDING_TITLE HIAS MENU-MU
 
-TUTORIAL_PACKING_STATION_MESSAGE This is the spot where you pack up the fruits and vegetables you've harvested. Get started by connecting a chest to a pipe and vacuum system.
-TUTORIAL_PACKING_STATION_TITLE PACKING STATION
+TUTORIAL_PACKING_STATION_MESSAGE Di sinilah kamu mengemas buah dan sayuran hasil panen. Mulailah dengan menghubungkan peti ke pipa dan sistem vakum.
+TUTORIAL_PACKING_STATION_TITLE STASIUN PENGEMASAN
 
-TUTORIAL_PICKUP_ITEM_MESSAGE There’s a lot of items you can pick up in the world. Just hold down #{action_Attack} on an item to grab it. Go ahead and try it with this water bucket!
-TUTORIAL_PICKUP_ITEM_TITLE PICK UP ITEMS
+TUTORIAL_PICKUP_ITEM_MESSAGE Ada banyak barang yang bisa kamu ambil di dunia ini. Tahan #{action_Attack} pada sebuah barang untuk mengambilnya. Coba lakukan pada ember air ini!
+TUTORIAL_PICKUP_ITEM_TITLE MENGAMBIL BARANG
 
-TUTORIAL_PISTON_MESSAGE For pistons to work properly, they need to be attached to something solid—like a block or a surface. So make sure they’re connected before you try using them!
-TUTORIAL_PISTON_TITLE PISTONS
+TUTORIAL_PISTON_MESSAGE Agar piston berfungsi dengan baik, piston harus terpasang pada sesuatu yang kokoh — seperti balok atau permukaan. Jadi, pastikan semuanya terhubung sebelum kamu menggunakannya!
+TUTORIAL_PISTON_TITLE PISTON
 
-TUTORIAL_REFINE_BY_HAND_MESSAGE Hold #{action_Use} on a log to refine it by hand with your multitool. It’s not the quickest method, but it gets the job done, at least until you find something faster!
-TUTORIAL_REFINE_BY_HAND_TITLE REFINE BY HAND
+TUTORIAL_REFINE_BY_HAND_MESSAGE Tahan #{action_Use} pada batang kayu untuk mengolahnya secara manual menggunakan multitool. Cara ini memang tidak paling cepat, tetapi tetap bisa diandalkan sampai kamu menemukan cara yang lebih cepat!
+TUTORIAL_REFINE_BY_HAND_TITLE OLAH SECARA MANUAL
 
-TUTORIAL_REFINERYBOT_MESSAGE Got fresh logs? Drop them straight into the Refinebot, or just place a resource collector full of logs nearby. Once it's done refining, press #{action_Use} to open the storage and grab your blocks.
-TUTORIAL_REFINERYBOT_TITLE REFINE LOGS
+TUTORIAL_REFINERYBOT_MESSAGE Punya batang kayu segar? Masukkan langsung ke Refinebot, atau letakkan pengumpul sumber daya yang penuh kayu di dekatnya. Setelah selesai mengolah, tekan #{action_Use} untuk membuka penyimpanan dan mengambil balok hasil olahan.
+TUTORIAL_REFINERYBOT_TITLE OLAH KAYU
 
-TUTORIAL_SMASH_A_CRATE_MESSAGE You found a cargo crate! These are scattered all over the world and have all kinds of stuff inside. If you’re lucky, you might even score some rare and useful items!
-TUTORIAL_SMASH_A_CRATE_TITLE CARGO CRATES
+TUTORIAL_SMASH_A_CRATE_MESSAGE Kamu menemukan peti kargo! Peti ini tersebar di seluruh dunia dan berisi berbagai macam barang. Jika beruntung, kamu bahkan bisa mendapatkan barang langka dan berguna!
+TUTORIAL_SMASH_A_CRATE_TITLE PETI KARGO
 
-TUTORIAL_SHIP_CRAFTBOT_MESSAGE You’ve reactivated the ship’s Mini Craftbot! The selection of items is a bit limited, but it’s great for crafting the basic stuff you need to start building.
+TUTORIAL_SHIP_CRAFTBOT_MESSAGE Kamu telah mengaktifkan kembali Mini Craftbot milik kapal! Pilihan barangnya memang terbatas, tetapi sangat berguna untuk membuat kebutuhan dasar sebelum mulai membangun.
 TUTORIAL_SHIP_CRAFTBOT_TITLE MINI CRAFTBOT
 
-TUTORIAL_TREE_TOO_LARGE_MESSAGE You can knock down smaller trees with your sledgehammer. But for the big ones, you’ll need a saw blade to cut them down.
-TUTORIAL_TREE_TOO_LARGE_TITLE SAW BLADE
+TUTORIAL_TREE_TOO_LARGE_MESSAGE Kamu bisa menebang pohon kecil menggunakan palu godam. Namun, untuk pohon besar, kamu membutuhkan mata gergaji untuk menebangnya.
+TUTORIAL_TREE_TOO_LARGE_TITLE MATA GERGAJI
 
-TUTORAIL_SCHEMATICBOT_MESSAGE See a blue icon on a part in your inventory? That means you can unlock it for crafting! Just scan it with the Schematicbot, and boom—now you can craft it anytime with the Craftbot.
-TUTORAIL_SCHEMATICBOT_TITLE UNLOCK NEW PARTS
+TUTORAIL_SCHEMATICBOT_MESSAGE Melihat ikon biru pada sebuah komponen di inventarismu? Artinya, komponen itu bisa dibuka untuk dibuat! Pindai saja menggunakan Schematicbot, dan selesai — sekarang kamu bisa membuatnya kapan saja menggunakan Craftbot.
+TUTORAIL_SCHEMATICBOT_TITLE BUKA KOMPONEN BARU
 
-TUTORIAL_WELD_MESSAGE Weld your creations together! Grab the Weld Tool, press #{action_Create} on a loose creation, then press #{action_Create} on another one to stick them together. You can also join parts that are already touching while on the Lift.
-TUTORIAL_WELD_TITLE WELD TOOL
+TUTORIAL_WELD_MESSAGE Satukan kreasi-kreasimu dengan alat las! Ambil Weld Tool, tekan #{action_Create} pada kreasi yang terpisah, lalu tekan #{action_Create} pada kreasi lainnya untuk menyatukannya. Kamu juga bisa menyambungkan komponen yang sudah saling bersentuhan saat berada di atas Lift.
+TUTORIAL_WELD_TITLE ALAT LAS
 
-TUTORIAL_PLASMA_DRILL_MESSAGE In the underground you will find lots of Terra Mass. Some Terra Mass can be removed with the hammer, but the best way to travel is with a Plasma Drill. Add some batteries to it and start digging!
+TUTORIAL_PLASMA_DRILL_MESSAGE Di bawah tanah, kamu akan menemukan banyak Terra Mass. Sebagian Terra Mass bisa dihancurkan dengan palu, tetapi cara terbaik untuk menggali adalah menggunakan Plasma Drill. Pasang beberapa baterai, lalu mulailah menggali!
 TUTORIAL_PLASMA_DRILL_TITLE PLASMA DRILL
 
-TUTORIAL_PLASMA_DRILL_ADVANCED_MESSAGE You have encountered some valuable Terra Mass! A plasma Drill is needed to extract it. When the Drill is full the Collected Ore will be ejected. Take it by hand or pick it up with a Ore Collector and bring it to a Crushbot for processing.
-TUTORIAL_PLASMA_DRILL_ADVANCED_TITLE MINING
+TUTORIAL_PLASMA_DRILL_ADVANCED_MESSAGE Kamu telah menemukan Terra Mass yang berharga! Kamu membutuhkan Plasma Drill untuk menambangnya. Saat bor penuh, bijih yang terkumpul akan dikeluarkan. Ambil dengan tangan atau gunakan Ore Collector, lalu bawa ke Crushbot untuk diproses.
+TUTORIAL_PLASMA_DRILL_ADVANCED_TITLE PERTAMBANGAN
 
-TUTORIAL_PROSPECTOR_MESSAGE Uses water to wash away dirt from Residue Ore, revealing valuable resources. Fill the Prospector with water or connect it to a water container, then insert ore to start processing. Input and output pipe connections on the back allow for automation.
+TUTORIAL_PROSPECTOR_MESSAGE Menggunakan air untuk membersihkan kotoran dari Residue Ore sehingga sumber daya berharga dapat ditemukan. Isi Prospector dengan air atau hubungkan ke wadah air, lalu masukkan bijih untuk memulai pemrosesan. Sambungan pipa masuk dan keluar di bagian belakang memungkinkan proses ini diotomatisasi.
 TUTORIAL_PROSPECTOR_TITLE PROSPECTOR
 
-UGC_AFFECTED_ITEMS Affected items
-UGC_AND_CONTENT and
-UGC_AND_CORE_GAME and core game!
-UGC_CANNOT_FIND Unable to find
-UGC_CANNOT_FIND_FILE_ID Unable to find steam file id
-UGC_ERROR_ID_CONFLICT Id conflict between
-UGC_UNPUBLISHED_DEPENDENCY One of the required items haven't been published by its creator. Local id
+UGC_AFFECTED_ITEMS Item yang terdampak
+UGC_AND_CONTENT dan
+UGC_AND_CORE_GAME dan game utama!
+UGC_CANNOT_FIND Tidak dapat menemukan
+UGC_CANNOT_FIND_FILE_ID Tidak dapat menemukan ID file Steam
+UGC_ERROR_ID_CONFLICT Konflik ID antara
+UGC_UNPUBLISHED_DEPENDENCY Salah satu item yang diperlukan belum diterbitkan oleh pembuatnya. ID lokal
 UNIT_FARMBOT Farmbot
 UNIT_GLOWBUG Glowbug
 UNIT_HAYBOT Haybot
 UNIT_METER_SHORT m
 UNIT_TAPEBOT Tapebot
-UNIT_TAPEBOT_RED Tapebot - Red
-UNIT_TOTEBOT_GREEN Totebot - Green
+UNIT_TAPEBOT_RED Tapebot - Merah
+UNIT_TOTEBOT_GREEN Totebot - Hijau
 UNIT_WOC Woc
 UNIT_BABYWOC_CAPS BABYWOC
-UNKNOWN_MOD <Unknown mod>
-UNLOAD Unload
+UNKNOWN_MOD <Mod tidak dikenal>
+UNLOAD Keluarkan
 
-UNLOCK_GOLDEN_MECHANIC_OUTFIT GOLDEN MECHANIC OUTFIT
+UNLOCK_GOLDEN_MECHANIC_OUTFIT PAKAIAN MEKANIK EMAS
 
-UNLOCK Unlock
-UNLOCKED Unlocked
-UNLOCKED_CAPS UNLOCKED
-UNLOCKQUEST_ITEM_AUDIOLOG1 AUDIO RECORDING
-UNLOCKQUEST_ITEM_AUDIOLOG2 AUDIO RECORDING
-UNLOCKQUEST_ITEM_AUDIOLOG_WAREHOUSE AUDIO RECORDING
-UNLOCKQUEST_ITEM_ACCESSCARD1 ACCESS CARD 1
-UNLOCKQUEST_ITEM_ACCESSCARD2 ACCESS CARD 2
-UNLOCKQUEST_ITEM_ACCESSCARD3 ACCESS CARD 3
-UNLOCKQUEST_ITEM_ACCESSCARD4 ACCESS CARD 4
-UNLOCKQUEST_ITEM_MASTERKEY MASTER KEY
-UNLOCKQUEST_ITEM_MECANICSTATION MECHANIC STATION LOCATION
-UNLOCKQUEST_ITEM_NOTIFICATIONTITLE ACQUIRED
-UNLOCKQUEST_ITEM_PACKINGSTATION2 PACKING STATION LOCATION
-UNLOCKQUEST_ITEM_PHONE PHONE
-UNLOCKQUEST_ITEM_RECORDING RECORDING
-UNLOCKQUEST_ITEM_WAREHOUSEKEY WAREHOUSE KEY
-WARNING WARNING
-WARNING_TUNNELING_LINE1 You're playing the game wrong!
-WARNING_TUNNELING_LINE2 Stop that!
-WARNING_TUNNELING_TITLE Hey!
-WORLD_BUILDER_CLEAR_WORLD CLEAR WORLD
-WORLD_BUILDER_CONTINUE Do you want to continue?
-WORLD_BUILDER_DELETE_WORLD_CONFIRM Are you sure you want to delete this world?
-WORLD_BUILDER_FREE_PLACEMENT Free Placement
-WORLD_BUILDER_INVALID_NAME Invalid file name!
-WORLD_BUILDER_LOAD_WORLD LOAD
-WORLD_BUILDER_MAIN_MENU MAIN MENU
-WORLD_BUILDER_NAME_ALREADY_EXISTS A world with that name already exists
-WORLD_BUILDER_OVERWRITE Do you want to overwrite it?
-WORLD_BUILDER_REMOVE_ALL_TILES This will remove all tiles from the current world!
+UNLOCK Buka
+UNLOCKED Terbuka
+UNLOCKED_CAPS TERBUKA
+UNLOCKQUEST_ITEM_AUDIOLOG1 REKAMAN AUDIO
+UNLOCKQUEST_ITEM_AUDIOLOG2 REKAMAN AUDIO
+UNLOCKQUEST_ITEM_AUDIOLOG_WAREHOUSE REKAMAN AUDIO
+UNLOCKQUEST_ITEM_ACCESSCARD1 KARTU AKSES 1
+UNLOCKQUEST_ITEM_ACCESSCARD2 KARTU AKSES 2
+UNLOCKQUEST_ITEM_ACCESSCARD3 KARTU AKSES 3
+UNLOCKQUEST_ITEM_ACCESSCARD4 KARTU AKSES 4
+UNLOCKQUEST_ITEM_MASTERKEY KUNCI UTAMA
+UNLOCKQUEST_ITEM_MECANICSTATION LOKASI MECHANIC STATION
+UNLOCKQUEST_ITEM_NOTIFICATIONTITLE DIPEROLEH
+UNLOCKQUEST_ITEM_PACKINGSTATION2 LOKASI STASIUN PENGEMASAN
+UNLOCKQUEST_ITEM_PHONE TELEPON
+UNLOCKQUEST_ITEM_RECORDING REKAMAN
+UNLOCKQUEST_ITEM_WAREHOUSEKEY KUNCI GUDANG
+WARNING PERINGATAN
+WARNING_TUNNELING_LINE1 Kamu memainkan game ini dengan cara yang salah!
+WARNING_TUNNELING_LINE2 Hentikan itu!
+WARNING_TUNNELING_TITLE Hei!
+WORLD_BUILDER_CLEAR_WORLD KOSONGKAN DUNIA
+WORLD_BUILDER_CONTINUE Apakah kamu ingin melanjutkan?
+WORLD_BUILDER_DELETE_WORLD_CONFIRM Apakah kamu yakin ingin menghapus dunia ini?
+WORLD_BUILDER_FREE_PLACEMENT Penempatan Bebas
+WORLD_BUILDER_INVALID_NAME Nama file tidak valid!
+WORLD_BUILDER_LOAD_WORLD MUAT
+WORLD_BUILDER_MAIN_MENU MENU UTAMA
+WORLD_BUILDER_NAME_ALREADY_EXISTS Dunia dengan nama tersebut sudah ada
+WORLD_BUILDER_OVERWRITE Apakah kamu ingin menimpanya?
+WORLD_BUILDER_REMOVE_ALL_TILES Ini akan menghapus semua area dari dunia saat ini!
 WORLD_BUILDER_SAVE_WORLD SAVE WORLD
 WORLD_BUILDER_SAVE_WORLD_SUCCESS World successfully saved
 WORLD_BUILDER_TITLE WORLD BUILDER
