@@ -198,118 +198,118 @@ DAMAGE_HUNGER Kelaparan
 DAMAGE_THIRST Dehidrasi
 DATE TANGGAL
 DAY HARI
-DELETE DELETE
-DESCRIPTION Description
-DESCRIPTION_CAPS DESCRIPTION
-DOWNLOAD_GAMES DOWNLOAD GAMES
-DRESSBOT_BOX_COUNT_PART_1 You got
-DRESSBOT_BOX_COUNT_PART_2 garment boxes
-DRESSBOT_INSTRUCTION Drag and drop a garment box here
-DRESSBOT_MAKE MAKE
-DRESSBOT_PICK_UP PICK UP
-DRESSBOT_RECEIVE CONGRATULATIONS!
-DRESSBOT_TIME Time
+DELETE HAPUS
+DESCRIPTION Deskripsi
+DESCRIPTION_CAPS DESKRIPSI
+DOWNLOAD_GAMES UNDUH PERMAINAN
+DRESSBOT_BOX_COUNT_PART_1 Kamu mendapatkan
+DRESSBOT_BOX_COUNT_PART_2 kotak pakaian
+DRESSBOT_INSTRUCTION Seret dan jatuhkan kotak pakaian ke sini
+DRESSBOT_MAKE BUAT
+DRESSBOT_PICK_UP AMBIL
+DRESSBOT_RECEIVE SELAMAT!
+DRESSBOT_TIME Waktu
 DRESSBOT_TITLE DRESSBOT
-DRESSBOT_UNBOX UNBOX
-ERRMSG_BANNED_FROM_SERVER_LINE1 You have been banned
-ERRMSG_BANNED_FROM_SERVER_LINE2 from the host
-ERRMSG_CONNECTION_LOST_LINE1 Connection lost
-ERRMSG_CONNECTION_LOST_LINE2 Please check your Internet connection
-ERRMSG_CONNECTION_TIMEOUT_LINE1 Connection to host timed out
-ERRMSG_CONNECTION_TIMEOUT_LINE2 Please check your Internet connection and try again
-ERRMSG_DATABASE_ISSUE A problem occurred when handling the save file
-ERRMSG_DENIED_FROM_SERVER_LINE1 You are not allowed
-ERRMSG_DENIED_FROM_SERVER_LINE2 in this game
-ERRMSG_INVALID_SAVE_FILE Invalid save file
-ERRMSG_INVALID_SHAPE_ID The world contains an unsupported part
-ERRMSG_KICKED_FROM_SERVER_LINE1 You have been kicked
-ERRMSG_KICKED_FROM_SERVER_LINE2 from the host
-ERRMSG_NO_WORLD_LINE1 No root world has been created for the game mode!
-ERRMSG_NO_WORLD_LINE2 Did you forget to create a world in the game script?
-ERRMSG_OLD_TERRAIN_TEST_LINE_1 Terrain builder saves from previous versions
-ERRMSG_OLD_TERRAIN_TEST_LINE_2 of the test no longer works
-ERRMSG_REQUIRED_MOD Required mod
-ERRMSG_SAVE_ALREADY_EXISTS A save with that name already exists!
-ERRMSG_SERVER_SHUTDOWN_LINE1 Host has shut down
-ERRMSG_TITLE_ALERT Alert
-ERRMSG_TITLE_CONNECTION_FAILED Connection failed
-ERRMSG_TITLE_CONNECTION_LOST Connection lost
-ERRMSG_TITLE_ERROR ERROR
-ERRMSG_TITLE_FAILED_TO_LOAD_WORLD Failed to load world
-ERRMSG_TITLE_SORRY Sorry!
-ERRMSG_TITLE_WARNING Warning
-ERRMSG_UGC_DEPENDENCY_DELETED A piece of content used by this world no longer exists!
-ERRMSG_UGC_UNPUBLISHED_LINE_1 is unpublished.
-ERRMSG_UGC_UNPUBLISHED_LINE_2 Friends will not be able to join
-ERRMSG_UNLOAD_MOD_LINE1 A previously used mod has been removed!
-ERRMSG_UNLOAD_MOD_LINE2 This might cause the world to be unloadable.
-ERRMSG_UNLOAD_MOD_LINE3 Do you want to do this?
-ERRMSG_VERSION_MISMATCH_LINE1 Version mismatch
-ERRMSG_VERSION_MISMATCH_LINE2 Please update your client and try again
-GAME_MODE_MENU_CHALLENGE CHALLENGE
-GAME_MODE_MENU_CREATIVE CREATIVE
-GAME_MODE_MENU_SURVIVAL SURVIVAL
-GAME_MODE_MENU_TITLE CHOOSE GAME MODE
-HANDBOOK_ARROW_KEYS Arrow Keys
+DRESSBOT_UNBOX BUKA KOTAK
+ERRMSG_BANNED_FROM_SERVER_LINE1 Kamu telah diblokir
+ERRMSG_BANNED_FROM_SERVER_LINE2 oleh host
+ERRMSG_CONNECTION_LOST_LINE1 Koneksi terputus
+ERRMSG_CONNECTION_LOST_LINE2 Periksa koneksi internetmu
+ERRMSG_CONNECTION_TIMEOUT_LINE1 Waktu koneksi ke host habis
+ERRMSG_CONNECTION_TIMEOUT_LINE2 Periksa koneksi internetmu lalu coba lagi
+ERRMSG_DATABASE_ISSUE Terjadi masalah saat memproses file penyimpanan
+ERRMSG_DENIED_FROM_SERVER_LINE1 Kamu tidak diizinkan
+ERRMSG_DENIED_FROM_SERVER_LINE2 dalam permainan ini
+ERRMSG_INVALID_SAVE_FILE File penyimpanan tidak valid
+ERRMSG_INVALID_SHAPE_ID Dunia ini berisi komponen yang tidak didukung
+ERRMSG_KICKED_FROM_SERVER_LINE1 Kamu telah dikeluarkan
+ERRMSG_KICKED_FROM_SERVER_LINE2 oleh host
+ERRMSG_NO_WORLD_LINE1 Belum ada dunia utama yang dibuat untuk mode permainan ini!
+ERRMSG_NO_WORLD_LINE2 Apakah kamu lupa membuat dunia di skrip permainan?
+ERRMSG_OLD_TERRAIN_TEST_LINE_1 File penyimpanan Terrain Builder dari versi sebelumnya
+ERRMSG_OLD_TERRAIN_TEST_LINE_2 tidak lagi berfungsi pada versi uji coba ini
+ERRMSG_REQUIRED_MOD Mod yang diperlukan
+ERRMSG_SAVE_ALREADY_EXISTS File penyimpanan dengan nama tersebut sudah ada!
+ERRMSG_SERVER_SHUTDOWN_LINE1 Host telah mematikan permainan
+ERRMSG_TITLE_ALERT Peringatan
+ERRMSG_TITLE_CONNECTION_FAILED Koneksi gagal
+ERRMSG_TITLE_CONNECTION_LOST Koneksi terputus
+ERRMSG_TITLE_ERROR KESALAHAN
+ERRMSG_TITLE_FAILED_TO_LOAD_WORLD Gagal memuat dunia
+ERRMSG_TITLE_SORRY Maaf!
+ERRMSG_TITLE_WARNING Peringatan
+ERRMSG_UGC_DEPENDENCY_DELETED Salah satu konten yang digunakan dunia ini sudah tidak tersedia!
+ERRMSG_UGC_UNPUBLISHED_LINE_1 tidak lagi dipublikasikan.
+ERRMSG_UGC_UNPUBLISHED_LINE_2 Teman-temanmu tidak akan bisa bergabung
+ERRMSG_UNLOAD_MOD_LINE1 Mod yang sebelumnya digunakan telah dihapus!
+ERRMSG_UNLOAD_MOD_LINE2 Hal ini mungkin menyebabkan dunia tidak dapat dimuat.
+ERRMSG_UNLOAD_MOD_LINE3 Apakah kamu ingin melanjutkan?
+ERRMSG_VERSION_MISMATCH_LINE1 Versi tidak cocok
+ERRMSG_VERSION_MISMATCH_LINE2 Perbarui game-mu lalu coba lagi
+GAME_MODE_MENU_CHALLENGE TANTANGAN
+GAME_MODE_MENU_CREATIVE KREATIF
+GAME_MODE_MENU_SURVIVAL BERTAHAN HIDUP
+GAME_MODE_MENU_TITLE PILIH MODE PERMAINAN
+HANDBOOK_ARROW_KEYS Tombol Panah
 
-HANDBOOK_BEARING_MESSAGE Anything you put on a bearing will spin or turn. Try hooking bearings up to gas engines or driver seats with the Connect Tool, or just let them spin any block or part freely. 
-HANDBOOK_BEARING_TITLE BEARINGS
+HANDBOOK_BEARING_MESSAGE Apa pun yang dipasang pada Bearing akan berputar. Coba hubungkan Bearing ke mesin bensin atau Kursi Pengemudi menggunakan Alat Penghubung, atau biarkan Bearing memutar balok maupun komponen apa pun secara bebas.
+HANDBOOK_BEARING_TITLE BEARING
 
-HANDBOOK_CONNECT_TOOL_MESSAGE The Connect Tool allows you to connect interactive parts by dragging from one connect point to another as shown. If you connect an engine to a bearing, you can right click to change its rotation.
-HANDBOOK_CONNECT_TOOL_TITLE CONNECT TOOL
+HANDBOOK_CONNECT_TOOL_MESSAGE Alat Penghubung memungkinkanmu menyambungkan komponen interaktif dengan menyeret dari satu titik koneksi ke titik lainnya seperti yang ditunjukkan. Jika kamu menghubungkan mesin ke Bearing, klik kanan untuk mengubah arah putarannya.
+HANDBOOK_CONNECT_TOOL_TITLE ALAT PENGHUBUNG
 
-HANDBOOK_CONTROLLER_MESSAGE The Controller lets you create transforming, moving machines.\n\n Program your bearings to rotate to set angles in a sequence, then activate them with a trigger. Hold the left mouse button and drag left or right to set the angles on the dials. Connect a trigger to the Controller to activate the door.
+HANDBOOK_CONTROLLER_MESSAGE Controller memungkinkanmu membuat mesin yang dapat berubah bentuk dan bergerak.\n\nAtur Bearing agar berputar ke sudut tertentu secara berurutan, lalu aktifkan dengan pemicu. Tahan tombol kiri mouse dan seret ke kiri atau kanan untuk mengatur sudut pada kenop. Hubungkan pemicu ke Controller untuk mengaktifkan pintu.
 HANDBOOK_CONTROLLER_TITLE CONTROLLER
 
-HANDBOOK_DRIVERS_SEAT_MESSAGE If you connect the Driver’s Seat to a bearing using the Connect Tool, you’ll have direct control of the bearing while seated. The same applies to engines. Connected buttons or switches can also be activated from the seat.
-HANDBOOK_DRIVERS_SEAT_TITLE DRIVER'S SEAT
+HANDBOOK_DRIVERS_SEAT_MESSAGE Jika kamu menghubungkan Kursi Pengemudi ke Bearing menggunakan Alat Penghubung, kamu dapat mengendalikan Bearing secara langsung saat duduk. Hal yang sama berlaku untuk mesin. Tombol atau sakelar yang terhubung juga dapat diaktifkan dari kursi.
+HANDBOOK_DRIVERS_SEAT_TITLE KURSI PENGEMUDI
 
-HANDBOOK_ENGINE_MESSAGE Enables up to ten bearings to rotate when connected. Settings for ignition and speed are accessed by pressing E.\n\n Can be connected to the Driver’s Seat as shown.
-HANDBOOK_ENGINE_TITLE GAS ENGINE
+HANDBOOK_ENGINE_MESSAGE Memungkinkan hingga sepuluh Bearing berputar saat terhubung. Pengaturan pengaktifan dan kecepatan dapat dibuka dengan menekan E.\n\nDapat dihubungkan ke Kursi Pengemudi seperti yang ditunjukkan.
+HANDBOOK_ENGINE_TITLE MESIN BENSIN
 
-HANDBOOK_HOW_TO_BUILD_MESSAGE Building is a fundamental part of Scrap Mechanic.\n\n This is how you place, rotate and remove objects with ease. You can also scale base materials and change the scaling direction, which comes in handy while building your most stunning creations. 
-HANDBOOK_HOW_TO_BUILD_TITLE HOW TO BUILD
+HANDBOOK_HOW_TO_BUILD_MESSAGE Membangun adalah bagian utama dari Scrap Mechanic.\n\nDi sini kamu akan belajar cara memasang, memutar, dan menghapus objek dengan mudah. Kamu juga dapat mengubah skala material dasar serta arah perubahannya. Fitur ini sangat berguna saat membuat kreasi yang mengagumkan.
+HANDBOOK_HOW_TO_BUILD_TITLE CARA MEMBANGUN
 
-HANDBOOK_MOVEMENT_MESSAGE This is how you control your Mechanic with precision and adjust the camera to get a better view of the surroundings.\n\n Another good thing to know is that you can drag parts, tools and blocks from your inventory into the hot bar for fast and easy access.  
-HANDBOOK_MOVEMENT_TITLE ESSENTIALS  
+HANDBOOK_MOVEMENT_MESSAGE Pelajari cara mengendalikan karaktermu dengan tepat dan mengatur kamera agar dapat melihat lingkungan sekitar dengan lebih jelas.\n\nKamu juga dapat menyeret komponen, alat, dan balok dari inventaris ke bilah pintasan agar lebih mudah dan cepat diakses.
+HANDBOOK_MOVEMENT_TITLE DASAR-DASAR
 
-HANDBOOK_LIFT_MESSAGE Build on the Lift to prevent your creation from being anchored to the ground. Bearings will lock in place during construction to make building easier.\n\n Removing the Lift will release your creation, but you can place loose constructions back onto the Lift at any time.
+HANDBOOK_LIFT_MESSAGE Bangun kreasi di atas Lift agar tidak tertambat ke tanah. Bearing akan terkunci selama proses pembangunan agar lebih mudah dirakit.\n\nMelepaskan Lift akan membebaskan kreasimu, tetapi kamu dapat meletakkan kembali rakitan yang terlepas ke atas Lift kapan saja.
 HANDBOOK_LIFT_TITLE LIFT
 
-HANDBOOK_THRUSTER_MESSAGE Thrusters send your creations flying! Activated by connecting any type of trigger to the Driver’s Seat. Make sure that the object you want to send flying is not stuck to the ground.
-HANDBOOK_THRUSTER_TITLE THRUSTER
+HANDBOOK_THRUSTER_MESSAGE Pendorong dapat membuat kreasimu melesat ke udara! Aktifkan dengan menghubungkan pemicu jenis apa pun ke Kursi Pengemudi. Pastikan objek yang ingin kamu terbangkan tidak tertambat ke tanah.
+HANDBOOK_THRUSTER_TITLE PENDORONG
 
-HANDBOOK_TRIGGERS_MESSAGE There are three types of triggers: Switches, Buttons and Sensors.\n\n Switch: Toggles connected ON and OFF.\n\n Button: Activates connected parts for as long as the button is held down.\n\n Sensor: Activates connected creations when something moves within its range. Used to activate other interactive parts like engines, thrusters or the controller and more.
-HANDBOOK_TRIGGERS_TITLE TRIGGERS
+HANDBOOK_TRIGGERS_MESSAGE Ada tiga jenis pemicu: Sakelar, Tombol, dan Sensor.\n\nSakelar: Mengubah komponen yang terhubung menjadi AKTIF atau NONAKTIF.\n\nTombol: Mengaktifkan komponen yang terhubung selama tombol ditekan.\n\nSensor: Mengaktifkan kreasi yang terhubung saat ada sesuatu bergerak dalam jangkauannya. Dapat digunakan untuk mengaktifkan komponen interaktif lain seperti mesin, pendorong, Controller, dan lainnya.
+HANDBOOK_TRIGGERS_TITLE PEMICU
 
-HANDBOOK_TAB_BASICS BASICS
+HANDBOOK_TAB_BASICS DASAR-DASAR
 HANDBOOK_TAB_TIPS TIPS
 
-HIDEOUT_RECEIVE RECEIVE
-HIDEOUT_TITLE HIDEOUT
-HIDEOUT_TRADE TRADE
-HIDEOUT_TRADING TRADING
-HIDEOUT_DEPOSIT DEPOSIT
-HUD_COMPASS_N N
-HUD_COMPASS_NE NE
-HUD_COMPASS_E E
-HUD_COMPASS_SE SE
+HIDEOUT_RECEIVE TERIMA
+HIDEOUT_TITLE TEMPAT PERSEMBUNYIAN
+HIDEOUT_TRADE TUKAR
+HIDEOUT_TRADING PERDAGANGAN
+HIDEOUT_DEPOSIT SIMPAN
+HUD_COMPASS_N U
+HUD_COMPASS_NE TL
+HUD_COMPASS_E T
+HUD_COMPASS_SE TG
 HUD_COMPASS_S S
-HUD_COMPASS_SW SW
-HUD_COMPASS_W W
-HUD_COMPASS_NW NW
-INFO_BUSY Object is busy
-INFO_HOME_CRASH_SITE New respawn point: Crashed ship
-INFO_HOME_MECHANIC_STATION New respawn point: Mechanic Station
-INFO_HOME_MINING_HUB New respawn point: Mining Hub
-INFO_HOME_NOT_STORED It's too dangerous to sleep here
-INFO_HOME_STORED Respawn point saved
-INFO_INVENTORY_FULL Inventory full
-INFO_NO_CORE You don't have a power core!
-INFO_OUT_OF_ENERGY Out of energy
-INFO_OUT_OF_FUEL Out of fuel
-INFO_PANEL_TITLE REQUIRED PARTS
-INFO_PICKED_LOOT Picked up
+HUD_COMPASS_SW BD
+HUD_COMPASS_W B
+HUD_COMPASS_NW BL
+INFO_BUSY Objek sedang digunakan
+INFO_HOME_CRASH_SITE Titik muncul kembali baru: Kapal yang jatuh
+INFO_HOME_MECHANIC_STATION Titik muncul kembali baru: Stasiun Mekanik
+INFO_HOME_MINING_HUB Titik muncul kembali baru: Pusat Pertambangan
+INFO_HOME_NOT_STORED Terlalu berbahaya untuk tidur di sini
+INFO_HOME_STORED Titik muncul kembali berhasil disimpan
+INFO_INVENTORY_FULL Inventaris penuh
+INFO_NO_CORE Kamu tidak memiliki inti daya!
+INFO_OUT_OF_ENERGY Kehabisan energi
+INFO_OUT_OF_FUEL Kehabisan bahan bakar
+INFO_PANEL_TITLE KOMPONEN YANG DIBUTUHKAN
+INFO_PICKED_LOOT Diambil
 INFO_POWER_RESTORED Power has Been Restored!
 INFO_REQUIRES Requires
 INFO_REQUIRES_POWER Requires Power
