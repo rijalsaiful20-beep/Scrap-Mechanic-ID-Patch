@@ -1,167 +1,162 @@
 {
-	"list" : 
-	[
+	"list": [
 		{
-			"entries" : 
-			[
+			"entries": [
 				{
-					"audio" : "Dialog - NpcPhone",
-					"lines" : 
-					[
+					"audio": "Dialog - NpcPhone",
+					"lines": [
 						{
-							"duration" : 3.0,
-							"sound" : "hubert_q05_01_01",
-							"text" : "By golly, I realized I never got to thank you!"
+							"duration": 3,
+							"sound": "hubert_q05_01_01",
+							"text": "Wah, astaga! Aku baru sadar belum sempat berterima kasih kepadamu!"
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "hubert_q05_01_02",
-							"text" : "Yes siree bob if it weren't for you, we’d have probably gone worse’n hungry."
+							"duration": 4,
+							"sound": "hubert_q05_01_02",
+							"text": "Benar sekali! Kalau bukan karena bantuanmu, mungkin keadaan kami bakal jauh lebih buruk daripada sekadar kelaparan."
 						},
 						{
-							"duration" : 5.0,
-							"sound" : "hubert_q05_01_03",
-							"text" : "Now I hate to be buggin' you like this all the time, but there's somethin' I gotta ask you."
+							"duration": 5,
+							"sound": "hubert_q05_01_03",
+							"text": "Aku tidak enak terus merepotkanmu seperti ini, tapi ada sesuatu yang ingin kutanyakan."
 						},
 						{
-							"duration" : 5.0,
-							"sound" : "hubert_q05_01_04",
-							"text" : "It's uh, not the kinda thing I can go over on the phone so, uh, just hop on over when you can."
+							"duration": 5,
+							"sound": "hubert_q05_01_04",
+							"text": "Ehm… ini bukan sesuatu yang bisa kubicarakan lewat telepon. Jadi, mampirlah kalau ada waktu."
 						}
 					],
-					"name" : "Start",
-					"speaker" : "#{DIALOG_NAME_HUBERT}"
+					"name": "Start",
+					"speaker": "#{DIALOG_NAME_HUBERT}"
 				},
 				{
-					"audio" : "Dialog - Npc",
-					"lines" : 
-					[
+					"audio": "Dialog - Npc",
+					"lines": [
 						{
-							"duration" : 3.0,
-							"sound" : "hubert_q05_02_01",
-							"text" : "There's our fav'rite Mechanic!"
+							"duration": 3,
+							"sound": "hubert_q05_02_01",
+							"text": "Nah, ini dia Mekanik kesayangan kita!"
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "hubert_q05_02_02",
-							"text" : "So here's the thing..."
+							"duration": 3,
+							"sound": "hubert_q05_02_02",
+							"text": "Jadi begini…"
 						},
 						{
-							"duration" : 6.0,
-							"sound" : "hubert_q05_02_03",
-							"text" : "Times like these, I miss my little watchtower. Bots tore it apart when they went a-stompin'."
+							"duration": 6,
+							"sound": "hubert_q05_02_03",
+							"text": "Di saat seperti ini, aku jadi merindukan menara pengawas kecilku. Para robot menghancurkannya saat mereka mengamuk."
 						},
 						{
-							"duration" : 5.0,
-							"sound" : "hubert_q05_02_04",
-							"text" : "Sure it was a hunk of junk, but it was my hunk of junk, you know?"
+							"duration": 5,
+							"sound": "hubert_q05_02_04",
+							"text": "Memang cuma tumpukan barang rongsokan, tapi itu rongsokanku sendiri, mengerti?"
 						},
 						{
-							"duration" : 6.0,
-							"sound" : "hubert_q05_02_05",
-							"text" : "Made it outta the Wonk-regulated kit, followed the company instructions an' everythin'."
+							"duration": 6,
+							"sound": "hubert_q05_02_05",
+							"text": "Aku membangunnya dari kit yang diatur oleh Wonk, mengikuti semua petunjuk perusahaan."
 						},
 						{
-							"duration" : 5.0,
-							"sound" : "hubert_q05_02_06",
-							"text" : "It would mean the world to me if I could put it back together…"
+							"duration": 5,
+							"sound": "hubert_q05_02_06",
+							"text": "Akan sangat berarti bagiku kalau aku bisa membangunnya kembali…"
 						},
 						{
-							"duration" : 6.0,
-							"sound" : "hubert_q05_02_07",
-							"text" : "But I’m just a tiller and a gardener. Don’t got me no fancy wrenches or no training, no sir…"
+							"duration": 6,
+							"sound": "hubert_q05_02_07",
+							"text": "Tapi aku cuma petani dan tukang kebun. Aku tidak punya perkakas canggih ataupun pelatihan khusus."
 						},
 						{
-							"duration" : 6.0,
-							"sound" : "hubert_q05_02_08",
-							"text" : "Why if I did, bet I could be done in a jiffy! Say, I bet you could do it in two shakes of a woc’s tail!"
+							"duration": 6,
+							"sound": "hubert_q05_02_08",
+							"text": "Coba saja aku punya semua itu, pasti sudah kuselesaikan dalam sekejap! Kurasa kau bahkan bisa menyelesaikannya secepat kibasan ekor Woc!"
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "hubert_q05_02_09",
-							"text" : "How about it?"
+							"duration": 3,
+							"sound": "hubert_q05_02_09",
+							"text": "Bagaimana, mau membantu?"
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "hubert_q05_02_10",
-							"text" : "You'll do it? Thunderation, you're a life saver!"
+							"duration": 3,
+							"sound": "hubert_q05_02_10",
+							"text": "Kau bersedia? Astaga, kau benar-benar penyelamatku!"
 						},
 						{
-							"duration" : 5.0,
-							"sound" : "hubert_q05_02_11",
-							"text" : "I went ahead and...drew up some plans. Nothin’ too fancy, hint of a hint of a blueprint."
+							"duration": 5,
+							"sound": "hubert_q05_02_11",
+							"text": "Aku sudah menyiapkan beberapa rancangan… Tidak terlalu rumit, anggap saja semacam cetak biru sederhana."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "hubert_q05_02_12",
-							"text" : "Should help you get it done in a flash."
+							"duration": 3,
+							"sound": "hubert_q05_02_12",
+							"text": "Semoga itu bisa membantumu menyelesaikannya dengan cepat."
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "hubert_q05_02_13",
-							"text" : "Come on, I’ll make it worth your while…"
+							"duration": 4,
+							"sound": "hubert_q05_02_13",
+							"text": "Ayo, aku pasti akan membalas jasamu…"
 						}
 					],
-					"name" : "MeetHubert",
-					"speaker" : "#{DIALOG_NAME_HUBERT}"
+					"name": "MeetHubert",
+					"speaker": "#{DIALOG_NAME_HUBERT}"
 				},
 				{
-					"audio" : "Dialog - Npc",
-					"lines" : 
-					[
+					"audio": "Dialog - Npc",
+					"lines": [
 						{
-							"duration" : 4.0,
-							"sound" : "hubert_q05_03_01",
-							"text" : "*Whistles* Whoo-ee! Would you look at that!"
+							"duration": 4,
+							"sound": "hubert_q05_03_01",
+							"text": "*Bersiul* Wuih! Coba lihat itu!"
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "hubert_q05_03_02",
-							"text" : "Yes siree, now that's a place where I can stretch my legs."
+							"duration": 4,
+							"sound": "hubert_q05_03_02",
+							"text": "Nah, sekarang ada tempat yang cocok untuk meregangkan kaki!"
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "hubert_q05_03_03",
-							"text" : "You earned this one and then some."
+							"duration": 3,
+							"sound": "hubert_q05_03_03",
+							"text": "Kau pantas mendapatkan hadiah ini, bahkan lebih dari itu."
 						},
 						{
-							"duration" : 6.0,
-							"sound" : "hubert_q05_03_04",
-							"text" : "See this? New and improved Spud Gun. My own design. Single fire rate, improved range."
+							"duration": 6,
+							"sound": "hubert_q05_03_04",
+							"text": "Lihat ini! Spud Gun versi baru yang sudah ditingkatkan. Rancanganku sendiri. Tembakannya lebih cepat dan jangkauannya lebih jauh."
 						},
 						{
-							"duration" : 6.0,
-							"sound" : "hubert_q05_03_05",
-							"text" : "Zero reload time, too: simply attach the feed to your backpack and watch those potatoes fly!"
+							"duration": 6,
+							"sound": "hubert_q05_03_05",
+							"text": "Waktu isi ulangnya juga nol! Cukup pasang wadah amunisinya ke ranselmu dan lihat kentang-kentang itu melesat!"
 						},
 						{
-							"duration" : 5.0,
-							"sound" : "hubert_q05_03_06",
-							"text" : "As for firepower? Them tubers can shoot through some walls, yes sir."
+							"duration": 5,
+							"sound": "hubert_q05_03_06",
+							"text": "Soal daya tembak? Kentang-kentang itu bahkan bisa menembus beberapa jenis dinding!"
 						},
 						{
-							"duration" : 5.0,
-							"sound" : "hubert_q05_03_07",
-							"text" : "You hit a bot with a couple of these and they're off to the scrap yard!"
+							"duration": 5,
+							"sound": "hubert_q05_03_07",
+							"text": "Tembakkan beberapa butir ke robot, dan mereka akan langsung masuk tempat barang rongsokan!"
 						},
 						{
-							"duration" : 5.0,
-							"sound" : "hubert_q05_03_08",
-							"text" : "But look at me flappin' my gums. Here's the schematic. I know you're gonna need it."
+							"duration": 5,
+							"sound": "hubert_q05_03_08",
+							"text": "Tapi lihat aku malah terus mengoceh. Ini skematiknya. Aku tahu kau pasti membutuhkannya."
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "hubert_q05_03_09",
-							"text" : "Well go on! Show them clankers what for!"
+							"duration": 4,
+							"sound": "hubert_q05_03_09",
+							"text": "Nah, ayo! Tunjukkan kepada para robot itu siapa yang berkuasa!"
 						}
 					],
-					"name" : "Return",
-					"speaker" : "#{DIALOG_NAME_HUBERT}"
+					"name": "Return",
+					"speaker": "#{DIALOG_NAME_HUBERT}"
 				}
 			],
-			"speaker" : "#{DIALOG_NAME_HUBERT}",
-			"title" : "The Watchtower",
-			"uuid" : "90fd350b-9af4-4f29-9c0e-cfcea8233526"
+			"speaker": "#{DIALOG_NAME_HUBERT}",
+			"title": "Menara Pengawas",
+			"uuid": "90fd350b-9af4-4f29-9c0e-cfcea8233526"
 		}
 	]
 }
