@@ -387,67 +387,67 @@
 		"upperCaseTitle": "PATUNG BEBEK KECIL"
 	},
 	"818f4e15-ff51-4fed-b874-723a25d62e1c": {
-		"description": "Add it to your vehicle or use it as a door bell. Honk at your friends to avoid accidents. Set the pitch and connect it to a trigger to activate it.",
-		"title": "Horn",
-		"upperCaseTitle": "HORN"
+		"description": "Pasang pada kendaraan atau gunakan sebagai bel pintu. Bunyikan klakson untuk memberi tahu teman-temanmu agar terhindar dari kecelakaan. Atur tinggi rendah nadanya, lalu hubungkan ke pemicu untuk mengaktifkannya.",
+		"title": "Klakson",
+		"upperCaseTitle": "KLAKSON"
 	},
 	"8336bf8b-cde0-46a0-b995-5000cba4f27f": {
-		"title": "Staircase Short Railing",
-		"upperCaseTitle": "STAIRCASE SHORT RAILING"
+		"title": "Pegangan Tangga Pendek",
+		"upperCaseTitle": "PEGANGAN TANGGA PENDEK"
 	},
 	"85379fe5-da83-4aa2-b9c2-d67476ad6079": {
-		"title": "Staircase Long Railing",
-		"upperCaseTitle": "STAIRCASE LONG RAILING"
+		"title": "Pegangan Tangga Panjang",
+		"upperCaseTitle": "PEGANGAN TANGGA PANJANG"
 	},
 	"862f6857-3050-4a84-8191-6a7cbb50bd1a": {
-		"title": "Large Pipe Short",
-		"upperCaseTitle": "LARGE PIPE SHORT"
+		"title": "Pipa Besar Pendek",
+		"upperCaseTitle": "PIPA BESAR PENDEK"
 	},
 	"87878e83-8170-4796-9401-6baba45ccef2": {
-		"title": "Short I-Beam",
-		"upperCaseTitle": "SHORT I-BEAM"
+		"title": "Balok I Pendek",
+		"upperCaseTitle": "BALOK I PENDEK"
 	},
 	"885ab381-007d-4a60-99e3-c58dec54c880": {
-		"title": "Tubes Join",
-		"upperCaseTitle": "TUBES JOIN"
+		"title": "Sambungan Tabung",
+		"upperCaseTitle": "SAMBUNGAN TABUNG"
 	},
 	"89f6c762-c0ed-44ad-b3f1-a60dbdd889c5": {
-		"title": "Small Potted Plant",
-		"upperCaseTitle": "SMALL POTTED PLANT"
+		"title": "Tanaman Hias Kecil",
+		"upperCaseTitle": "TANAMAN HIAS KECIL"
 	},
 	"8aedf6c2-94e1-4506-89d4-a0227c552f1e": {
-		"title": "Metal Block Level 1",
-		"upperCaseTitle": "METAL BLOCK LEVEL 1"
+		"title": "Balok Logam Tingkat 1",
+		"upperCaseTitle": "BALOK LOGAM TINGKAT 1"
 	},
 	"8b684022-254b-41af-a58c-ec4b14791000": {
-		"title": "Fruit Box",
-		"upperCaseTitle": "FRUIT BOX"
+		"title": "Kotak Buah",
+		"upperCaseTitle": "KOTAK BUAH"
 	},
 	"8bcc5a38-b566-45fe-b47e-45118ee70d2d": {
-		"title": "Orange Box",
-		"upperCaseTitle": "ORANGE BOX"
+		"title": "Kotak Jeruk",
+		"upperCaseTitle": "KOTAK JERUK"
 	},
 	"8c4b9721-3de4-4ae3-a7d1-6f66a16d1368": {
-		"title": "Metal Window",
-		"upperCaseTitle": "METAL WINDOW"
+		"title": "Jendela Logam",
+		"upperCaseTitle": "JENDELA LOGAM"
 	},
 	"8c7efc37-cd7c-4262-976e-39585f8527bf": {
-		"description": "Every mechanic's favorite tool. Connects interactive parts together, for example: a gas engine to bearings or a thruster to a driver's seat.",
-		"title": "Connect Tool",
-		"upperCaseTitle": "CONNECT TOOL"
+		"description": "Alat favorit setiap mekanik! Digunakan untuk menghubungkan bagian-bagian interaktif, misalnya mesin bensin ke bearing atau pendorong ke kursi pengemudi.",
+		"title": "Alat Penyambung",
+		"upperCaseTitle": "ALAT PENYAMBUNG"
 	},
 	"8ca49bff-eeef-4b43-abd0-b527a567f1b7": {
-		"title": "Tile Block",
-		"upperCaseTitle": "TILE BLOCK"
+		"title": "Balok Ubin",
+		"upperCaseTitle": "BALOK UBIN"
 	},
 	"8d3b98de-c981-4f05-abfe-d22ee4781d33": {
-		"description": "Highly explosive canister that can detonate by strong collisions or by Spud Guns. This canister has a small explosion radius.",
-		"title": "Small Explosive Canister",
-		"upperCaseTitle": "SMALL EXPLOSIVE CANISTER"
+		"description": "Tabung yang sangat mudah meledak dan dapat meledak akibat benturan keras atau tembakan Senapan Kentang. Tabung ini memiliki radius ledakan kecil.",
+		"title": "Tabung Peledak Kecil",
+		"upperCaseTitle": "TABUNG PELEDAK KECIL"
 	},
 	"8d7be7bf-37c9-44d6-8adf-fc87b141cadf": {
-		"title": "Shelf Support",
-		"upperCaseTitle": "SHELF SUPPORT"
+		"title": "Penyangga Rak",
+		"upperCaseTitle": "PENYANGGA RAK"
 	},
 	"8f7fd0e7-c46e-4944-a414-7ce2437bb30f": {
 		"description": "The Timer allows you delay the interaction between two interactive parts. For example, between a switch and a controller. It goes great with Logic Gates.",
