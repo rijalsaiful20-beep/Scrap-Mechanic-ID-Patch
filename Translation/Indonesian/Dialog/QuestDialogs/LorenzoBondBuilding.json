@@ -1,412 +1,399 @@
 {
-	"list" : 
-	[
+	"list": [
 		{
-			"entries" : 
-			[
+			"entries": [
 				{
-					"audio" : "Dialog - NpcPhone",
-					"lines" : 
-					[
+					"audio": "Dialog - NpcPhone",
+					"lines": [
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_bb01_01",
-							"text" : "How it hangin’ hotshot? You good?"
+							"duration": 3,
+							"sound": "lorenzo_bb01_01",
+							"text": "Bagaimana kabarmu, jagoan? Baik-baik saja?"
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_bb01_02",
-							"text" : "I know you been runin’ yourself ragged with everything an uh…"
+							"duration": 3,
+							"sound": "lorenzo_bb01_02",
+							"text": "Aku tahu kau sudah memaksakan diri dengan semua pekerjaan ini dan..."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_bb01_03",
-							"text" : "I worry ‘bout you."
+							"duration": 3,
+							"sound": "lorenzo_bb01_03",
+							"text": "Aku mengkhawatirkanmu."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_bb01_04",
-							"text" : "Not like, I worry worry, I just…worry you know?"
+							"duration": 3,
+							"sound": "lorenzo_bb01_04",
+							"text": "Bukan berarti aku terlalu khawatir, aku hanya... ya, khawatir, mengerti?"
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_bb01_05",
-							"text" : "Like, you can do this but like, it’s okay if it’s too much, you know?"
+							"duration": 3,
+							"sound": "lorenzo_bb01_05",
+							"text": "Maksudku, kau memang mampu melakukannya, tapi tidak apa-apa kalau semuanya terasa terlalu berat."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_bb01_06",
-							"text" : "There’s been too much crazy caca happenin’ and you been handlin’ it, sure."
+							"duration": 3,
+							"sound": "lorenzo_bb01_06",
+							"text": "Banyak sekali kejadian gila yang berlangsung, dan kau memang berhasil mengatasinya."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_bb01_07",
-							"text" : "But I didn’t even think to ask you how you doin’."
+							"duration": 3,
+							"sound": "lorenzo_bb01_07",
+							"text": "Tapi aku bahkan belum sempat bertanya bagaimana keadaanmu."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_bb01_08",
-							"text" : "And you know…that don’t sit right with me."
+							"duration": 3,
+							"sound": "lorenzo_bb01_08",
+							"text": "Dan tahu... rasanya itu tidak benar."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_bb01_09",
-							"text" : "Ain’t the kinda thing friends do, you know?"
+							"duration": 3,
+							"sound": "lorenzo_bb01_09",
+							"text": "Bukan begitu caranya seorang teman bersikap, kan?"
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_bb01_10",
-							"text" : "So like, you ever feel it’s all a little bit too much…"
+							"duration": 3,
+							"sound": "lorenzo_bb01_10",
+							"text": "Jadi, kalau suatu saat semuanya terasa terlalu berat..."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_bb01_11",
-							"text" : "You can rest, you get me? You earned it."
+							"duration": 3,
+							"sound": "lorenzo_bb01_11",
+							"text": "Kau boleh beristirahat, paham? Kau pantas mendapatkannya."
 						}
 					],
-					"name" : "lorenzo_bondbuilder1",
-					"speaker" : "#{DIALOG_NAME_LORENZO}"
+					"name": "lorenzo_bondbuilder1",
+					"speaker": "#{DIALOG_NAME_LORENZO}"
 				}
 			],
-			"hideInLogbook" : true,
-			"speaker" : "#{DIALOG_NAME_LORENZO}",
-			"title" : "Lorenzo Bond Builder 1",
-			"uuid" : "47a68999-0a49-43c4-bf2a-9293ceda8e58"
+			"hideInLogbook": true,
+			"speaker": "#{DIALOG_NAME_LORENZO}",
+			"title": "Ikatan Lorenzo 1",
+			"uuid": "47a68999-0a49-43c4-bf2a-9293ceda8e58"
 		},
 		{
-			"entries" : 
-			[
+			"entries": [
 				{
-					"audio" : "Dialog - NpcPhone",
-					"lines" : 
-					[
+					"audio": "Dialog - NpcPhone",
+					"lines": [
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_bb02_01",
-							"text" : "Okay, hotshot, I know you’re busy, okay? You got a lot on your plate"
+							"duration": 3,
+							"sound": "lorenzo_bb02_01",
+							"text": "Baiklah, jagoan. Aku tahu kau sibuk, ya? Banyak sekali yang harus kau urus."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_bb02_02",
-							"text" : "But you gotta do somethin’ about Hubert."
+							"duration": 3,
+							"sound": "lorenzo_bb02_02",
+							"text": "Tapi kau harus melakukan sesuatu soal Hubert."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_bb02_03",
-							"text" : "Man’s too scared to go near a running engine."
+							"duration": 3,
+							"sound": "lorenzo_bb02_03",
+							"text": "Dia terlalu takut untuk mendekati mesin yang sedang menyala."
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "lorenzo_bb02_04",
-							"text" : "He don’t know a wrench from a bench and don’t get me started on his nagging."
+							"duration": 4,
+							"sound": "lorenzo_bb02_04",
+							"text": "Dia bahkan tidak bisa membedakan kunci inggris dengan bangku, belum lagi omelannya yang tidak ada habisnya."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_bb02_05",
-							"text" : "I swear, if he drops another screw in the engine…"
+							"duration": 3,
+							"sound": "lorenzo_bb02_05",
+							"text": "Sumpah, kalau dia menjatuhkan satu baut lagi ke dalam mesin..."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_bb02_06",
-							"text" : "Oh, lugnuts. Guess what Hubert just did."
+							"duration": 3,
+							"sound": "lorenzo_bb02_06",
+							"text": "Astaga! Coba tebak apa yang baru saja dilakukan Hubert."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_bb02_07",
-							"text" : "I’ll call ya later. Okay, hotshot?"
+							"duration": 3,
+							"sound": "lorenzo_bb02_07",
+							"text": "Nanti aku telepon lagi, ya, jagoan?"
 						}
 					],
-					"name" : "lorenzo_bondbuilder2",
-					"speaker" : "#{DIALOG_NAME_LORENZO}"
+					"name": "lorenzo_bondbuilder2",
+					"speaker": "#{DIALOG_NAME_LORENZO}"
 				}
 			],
-			"hideInLogbook" : true,
-			"speaker" : "#{DIALOG_NAME_LORENZO}",
-			"title" : "Lorenzo Bond Builder 2",
-			"uuid" : "14a05039-44cd-4dd7-8f3d-c24fe791dd34"
+			"hideInLogbook": true,
+			"speaker": "#{DIALOG_NAME_LORENZO}",
+			"title": "Ikatan Lorenzo 2",
+			"uuid": "14a05039-44cd-4dd7-8f3d-c24fe791dd34"
 		},
 		{
-			"entries" : 
-			[
+			"entries": [
 				{
-					"audio" : "Dialog - NpcPhone",
-					"lines" : 
-					[
+					"audio": "Dialog - NpcPhone",
+					"lines": [
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_bb03_01",
-							"text" : "You know, hotshot, I been thinkin’. Like…what do you wanna do?"
+							"duration": 3,
+							"sound": "lorenzo_bb03_01",
+							"text": "Kau tahu, jagoan, belakangan ini aku terus berpikir. Sebenarnya... apa yang ingin kau lakukan?"
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_bb03_02",
-							"text" : "I don’t mean like, now. More like…after, you get me?"
+							"duration": 3,
+							"sound": "lorenzo_bb03_02",
+							"text": "Bukan sekarang, maksudku. Lebih seperti... setelah semuanya selesai, paham?"
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_bb03_03",
-							"text" : "Like, you got anyone to go back to when you’re off this rock or…"
+							"duration": 3,
+							"sound": "lorenzo_bb03_03",
+							"text": "Apa ada seseorang yang ingin kau temui saat sudah meninggalkan planet ini, atau..."
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "lorenzo_bb03_04",
-							"text" : "I mean, I got Ma and my brothers and my sister and let me tell ya."
+							"duration": 4,
+							"sound": "lorenzo_bb03_04",
+							"text": "Maksudku, aku punya ibu, saudara laki-laki, dan saudara perempuan. Dan percayalah..."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_bb03_05",
-							"text" : "*whistles*"
+							"duration": 3,
+							"sound": "lorenzo_bb03_05",
+							"text": "*Bersiul*"
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_bb03_06",
-							"text" : "I got twelve siblings and every one o’ them is a handful."
+							"duration": 3,
+							"sound": "lorenzo_bb03_06",
+							"text": "Aku punya dua belas saudara kandung, dan semuanya benar-benar merepotkan."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_bb03_07",
-							"text" : "You got anybody like that back there?"
+							"duration": 3,
+							"sound": "lorenzo_bb03_07",
+							"text": "Apa kau punya keluarga seperti itu di sana?"
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "lorenzo_bb03_08",
-							"text" : "I don’t mean to pry or nothin’ but…it ain’t easy, havin’ nobody."
+							"duration": 4,
+							"sound": "lorenzo_bb03_08",
+							"text": "Aku tidak bermaksud ikut campur, tapi... hidup tanpa siapa pun itu tidak mudah."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_bb03_09",
-							"text" : "Hey, I know what we gotta do!"
+							"duration": 3,
+							"sound": "lorenzo_bb03_09",
+							"text": "Hei, aku tahu apa yang harus kita lakukan!"
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "lorenzo_bb03_10",
-							"text" : "Soon as we get back to civilization, I’m takin’ you to meet the family."
+							"duration": 4,
+							"sound": "lorenzo_bb03_10",
+							"text": "Begitu kembali ke peradaban, aku akan mengajakmu bertemu keluargaku."
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "lorenzo_bb03_11",
-							"text" : "Ma’s gonna make you her signature zozzona, oh hotshot it’s ta die for!"
+							"duration": 4,
+							"sound": "lorenzo_bb03_11",
+							"text": "Ibuku pasti akan membuat zozzona andalannya untukmu. Jagoan, rasanya benar-benar luar biasa!"
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "lorenzo_bb03_12",
-							"text" : "Anyway, I gotta get back to work. Catch you later hotshot!"
+							"duration": 4,
+							"sound": "lorenzo_bb03_12",
+							"text": "Bagaimanapun, aku harus kembali bekerja. Sampai nanti, jagoan!"
 						}
 					],
-					"name" : "lorenzo_bondbuilder3",
-					"speaker" : "#{DIALOG_NAME_LORENZO}"
+					"name": "lorenzo_bondbuilder3",
+					"speaker": "#{DIALOG_NAME_LORENZO}"
 				}
 			],
-			"hideInLogbook" : true,
-			"speaker" : "#{DIALOG_NAME_LORENZO}",
-			"title" : "Lorenzo Bond Builder 3",
-			"uuid" : "e3fac10c-6ae1-4cac-ad56-e26868dee75d"
+			"hideInLogbook": true,
+			"speaker": "#{DIALOG_NAME_LORENZO}",
+			"title": "Ikatan Lorenzo 3",
+			"uuid": "e3fac10c-6ae1-4cac-ad56-e26868dee75d"
 		},
 		{
-			"entries" : 
-			[
+			"entries": [
 				{
-					"audio" : "Dialog - NpcPhone",
-					"lines" : 
-					[
+					"audio": "Dialog - NpcPhone",
+					"lines": [
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_bb04_01",
-							"text" : "*Humming*"
+							"duration": 3,
+							"sound": "lorenzo_bb04_01",
+							"text": "*Bersenandung*"
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_bb04_02",
-							"text" : "Won’t you get me my spanner."
+							"duration": 3,
+							"sound": "lorenzo_bb04_02",
+							"text": "Tolong ambilkan kunci pas untukku."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_bb04_03",
-							"text" : "Come on, hand me a wrench."
+							"duration": 3,
+							"sound": "lorenzo_bb04_03",
+							"text": "Ayo, berikan kunci inggris itu."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_bb04_04",
-							"text" : "Squirt some grease and bring me the jack."
+							"duration": 3,
+							"sound": "lorenzo_bb04_04",
+							"text": "Semprotkan sedikit pelumas dan bawakan dongkraknya."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_bb04_05",
-							"text" : "Whoops, I ain’t gettin’ that crowbar back!"
+							"duration": 3,
+							"sound": "lorenzo_bb04_05",
+							"text": "Ups, sepertinya linggis itu tidak akan kembali!"
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_bb04_06",
-							"text" : "Oh then rev, rev, rev up the engine"
+							"duration": 3,
+							"sound": "lorenzo_bb04_06",
+							"text": "Oh, sekarang pacu, pacu, pacu mesinnya!"
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_bb04_07",
-							"text" : "Give that starter what for."
+							"duration": 3,
+							"sound": "lorenzo_bb04_07",
+							"text": "Beri starter itu sedikit tenaga."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_bb04_08",
-							"text" : "Cause it’s one, two, three tries then whack!"
+							"duration": 3,
+							"sound": "lorenzo_bb04_08",
+							"text": "Karena setelah satu, dua, tiga kali mencoba, tinggal dipukul!"
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_bb04_09",
-							"text" : "And away it goes!"
+							"duration": 3,
+							"sound": "lorenzo_bb04_09",
+							"text": "Dan akhirnya mesin menyala!"
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_bb04_10",
-							"text" : "*Engine starting*"
+							"duration": 3,
+							"sound": "lorenzo_bb04_10",
+							"text": "*Mesin menyala*"
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_bb04_11",
-							"text" : "Wa-hay!"
+							"duration": 3,
+							"sound": "lorenzo_bb04_11",
+							"text": "Wuhuu!"
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "lorenzo_bb04_12",
-							"text" : "Oh, uh, I didn’t notice you there. I was just uh…clearin’ my throat."
+							"duration": 4,
+							"sound": "lorenzo_bb04_12",
+							"text": "Oh, uh, aku tidak menyadari kau ada di sana. Aku hanya... sedang membersihkan tenggorokan."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_bb04_13",
-							"text" : "Anyways, gotta go!"
+							"duration": 3,
+							"sound": "lorenzo_bb04_13",
+							"text": "Bagaimanapun, aku harus pergi!"
 						}
 					],
-					"name" : "lorenzo_bondbuilder4",
-					"speaker" : "#{DIALOG_NAME_LORENZO}"
+					"name": "lorenzo_bondbuilder4",
+					"speaker": "#{DIALOG_NAME_LORENZO}"
 				}
 			],
-			"hideInLogbook" : true,
-			"speaker" : "#{DIALOG_NAME_LORENZO}",
-			"title" : "Lorenzo Bond Builder 4",
-			"uuid" : "df3df1f8-d7ff-4b2f-9dc4-bf4ee064da7c"
+			"hideInLogbook": true,
+			"speaker": "#{DIALOG_NAME_LORENZO}",
+			"title": "Ikatan Lorenzo 4",
+			"uuid": "df3df1f8-d7ff-4b2f-9dc4-bf4ee064da7c"
 		},
 		{
-			"entries" : 
-			[
+			"entries": [
 				{
-					"audio" : "Dialog - NpcPhone",
-					"lines" : 
-					[
+					"audio": "Dialog - NpcPhone",
+					"lines": [
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_bb012_01",
-							"text" : "Hey, hotshot. Ya gotta talk to Hubert."
+							"duration": 3,
+							"sound": "lorenzo_bb012_01",
+							"text": "Hei, jagoan. Kau harus bicara dengan Hubert."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_bb012_02",
-							"text" : "I don’t mind the guy, he’s pullin’ his weight but…"
+							"duration": 3,
+							"sound": "lorenzo_bb012_02",
+							"text": "Aku tidak keberatan dengannya. Dia memang ikut bekerja, tapi..."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_bb012_03",
-							"text" : "He chews like an old woc heifer."
+							"duration": 3,
+							"sound": "lorenzo_bb012_03",
+							"text": "Cara makannya seperti anak woc tua."
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "lorenzo_bb012_04",
-							"text" : "Like, he’ll dig into a sandwich and I can hear it from across the room."
+							"duration": 4,
+							"sound": "lorenzo_bb012_04",
+							"text": "Dia menggigit sandwich saja sampai terdengar dari seberang ruangan."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_bb012_05",
-							"text" : "It’s like a woodchipper but for sandwiches, you know?"
+							"duration": 3,
+							"sound": "lorenzo_bb012_05",
+							"text": "Rasanya seperti mesin penghancur kayu, tapi khusus untuk sandwich. Paham?"
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_bb012_06",
-							"text" : "Sufferin’ sprockets, the way he smacks his lips."
+							"duration": 3,
+							"sound": "lorenzo_bb012_06",
+							"text": "Astaga, bunyi kecapan mulutnya itu!"
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "lorenzo_bb012_07",
-							"text" : "I keep trying to tell him but he chews so loud he can’t even hear me."
+							"duration": 4,
+							"sound": "lorenzo_bb012_07",
+							"text": "Aku terus mencoba memberitahunya, tapi suara kunyahannya terlalu keras sampai dia tidak bisa mendengarku."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_bb012_08",
-							"text" : "And I don’t know how to break it to ‘im."
+							"duration": 3,
+							"sound": "lorenzo_bb012_08",
+							"text": "Dan aku tidak tahu bagaimana menyampaikannya kepadanya."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_bb012_09",
-							"text" : "So like, could you talk to him? For me?"
+							"duration": 3,
+							"sound": "lorenzo_bb012_09",
+							"text": "Jadi, bisakah kau bicara dengannya? Tolong, demi aku."
 						},
 						{
-							"duration" : 2.0,
-							"sound" : "lorenzo_bb012_10",
-							"text" : "Thanks, hotshot. Lorenzo out."
+							"duration": 2,
+							"sound": "lorenzo_bb012_10",
+							"text": "Terima kasih, jagoan. Lorenzo selesai."
 						}
 					],
-					"name" : "lorenzo_bondbuilder5",
-					"speaker" : "#{DIALOG_NAME_LORENZO}"
+					"name": "lorenzo_bondbuilder5",
+					"speaker": "#{DIALOG_NAME_LORENZO}"
 				}
 			],
-			"hideInLogbook" : true,
-			"speaker" : "#{DIALOG_NAME_LORENZO}",
-			"title" : "Lorenzo Bond Builder 5",
-			"uuid" : "1f3eadea-20dc-43e7-b2fd-2d7a27356c32"
+			"hideInLogbook": true,
+			"speaker": "#{DIALOG_NAME_LORENZO}",
+			"title": "Ikatan Lorenzo 5",
+			"uuid": "1f3eadea-20dc-43e7-b2fd-2d7a27356c32"
 		},
 		{
-			"entries" : 
-			[
+			"entries": [
 				{
-					"audio" : "Dialog - NpcPhone",
-					"lines" : 
-					[
+					"audio": "Dialog - NpcPhone",
+					"lines": [
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_bb013_01",
-							"text" : "Hey, hotshot. I know you been doin’ your best. "
+							"duration": 3,
+							"sound": "lorenzo_bb013_01",
+							"text": "Hei, jagoan. Aku tahu kau sudah berusaha sebaik mungkin."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_bb013_02",
-							"text" : "And I bet you’re feelin’ pretty tired by now."
+							"duration": 3,
+							"sound": "lorenzo_bb013_02",
+							"text": "Dan aku yakin sekarang kau pasti merasa sangat lelah."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_bb013_03",
-							"text" : "All this diggin’ goes on forever an’ you don’t know when it’ll end."
+							"duration": 3,
+							"sound": "lorenzo_bb013_03",
+							"text": "Menggali terus-menerus seperti ini rasanya tidak ada habisnya, dan kau bahkan tidak tahu kapan semuanya akan selesai."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_bb013_04",
-							"text" : "We’ll I’m tellin’ you, you’re gettin’ closer by the minute, alright?"
+							"duration": 3,
+							"sound": "lorenzo_bb013_04",
+							"text": "Tapi dengarkan aku, setiap menit kau semakin dekat dengan tujuanmu, mengerti?"
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_bb013_05",
-							"text" : "You’re the one carvin’ and fixin’ and fightin’ us out this mess."
+							"duration": 3,
+							"sound": "lorenzo_bb013_05",
+							"text": "Kaulah yang menggali, memperbaiki, dan bertarung demi mengeluarkan kita dari kekacauan ini."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_bb013_06",
-							"text" : "They say a mountain moves for no one. Well the mountain ain’t met you yet, you get me?"
+							"duration": 3,
+							"sound": "lorenzo_bb013_06",
+							"text": "Katanya gunung tidak akan bergerak untuk siapa pun. Tapi gunung itu belum pernah bertemu denganmu, paham?"
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_bb013_07",
-							"text" : "You’re one mean, lean, diggin’ clanker-fightin’ machine."
+							"duration": 3,
+							"sound": "lorenzo_bb013_07",
+							"text": "Kau benar-benar mesin penggali tangguh yang mampu menghajar robot!"
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_bb013_08",
-							"text" : "You are… the drilling thunder!"
+							"duration": 3,
+							"sound": "lorenzo_bb013_08",
+							"text": "Kaulah... Sang Badai Pengebor!"
 						}
 					],
-					"name" : "lorenzo_bondbuilder6",
-					"speaker" : "#{DIALOG_NAME_LORENZO}"
+					"name": "lorenzo_bondbuilder6",
+					"speaker": "#{DIALOG_NAME_LORENZO}"
 				}
 			],
-			"hideInLogbook" : true,
-			"speaker" : "#{DIALOG_NAME_LORENZO}",
-			"title" : "Lorenzo Bond Builder 6",
-			"uuid" : "b71fec82-0a58-4977-89cf-ba5acb9ad86f"
+			"hideInLogbook": true,
+			"speaker": "#{DIALOG_NAME_LORENZO}",
+			"title": "Ikatan Lorenzo 6",
+			"uuid": "b71fec82-0a58-4977-89cf-ba5acb9ad86f"
 		}
 	]
 }
