@@ -1,40 +1,36 @@
 {
-	"list" : 
-	[
+	"list": [
 		{
-			"entries" : 
-			[
+			"entries": [
 				{
-					"audio" : "Dialog - Npc",
-					"lines" : 
-					[
+					"audio": "Dialog - Npc",
+					"lines": [
 						{
-							"duration" : 4.0,
-							"sound" : "axobot_q13_08_02",
-							"text" : "New quota set. Remember: you are a valuable and appreciated member of WONK SUBSIDIARY."
+							"duration": 4,
+							"sound": "axobot_q13_08_02",
+							"text": "Kuota baru telah ditetapkan. Ingat: kamu adalah anggota WONK SUBSIDIARY yang berharga dan dihargai."
 						}
 					],
-					"name" : "AxobotQuotaStart",
-					"speaker" : "#{DIALOG_NAME_AXOBOT}"
+					"name": "AxobotQuotaStart",
+					"speaker": "#{DIALOG_NAME_AXOBOT}"
 				},
 				{
-					"audio" : "Dialog - Npc",
-					"lines" : 
-					[
+					"audio": "Dialog - Npc",
+					"lines": [
 						{
-							"duration" : 4.0,
-							"sound" : "axobot_q13_08_01",
-							"text" : "Quota reached. Access granted. Good job, EMPLOYEE NAME AND NUMBER!"
+							"duration": 4,
+							"sound": "axobot_q13_08_01",
+							"text": "Kuota terpenuhi. Akses diberikan. Kerja bagus, NAMA DAN NOMOR KARYAWAN!"
 						}
 					],
-					"name" : "AxobotQuotaComplete",
-					"speaker" : "#{DIALOG_NAME_AXOBOT}"
+					"name": "AxobotQuotaComplete",
+					"speaker": "#{DIALOG_NAME_AXOBOT}"
 				}
 			],
-			"hideInLogbook" : true,
-			"speaker" : "#{DIALOG_NAME_AXOBOT}",
-			"title" : "Axobot Quota",
-			"uuid" : "6be53d8e-d225-4da0-84ce-d3d18dbde7cd"
+			"hideInLogbook": true,
+			"speaker": "#{DIALOG_NAME_AXOBOT}",
+			"title": "Kuota Axobot",
+			"uuid": "6be53d8e-d225-4da0-84ce-d3d18dbde7cd"
 		}
 	]
 }
