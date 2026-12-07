@@ -281,157 +281,157 @@ QUEST_SCRAPCAR_ADD_FUEL Isi Mesin Bensin dengan Bensin. Bensin bisa ditemukan di
 --------------------------------------------------------------------------
 
 QUEST_ADVANCED_CAR_TITLE Mobil Kerenmu
-QUEST_ADVANCED_CAR_DESC Build a nice car designed for exploration.
+QUEST_ADVANCED_CAR_DESC Buat mobil keren yang dirancang untuk menjelajah.
 
 --------------------------------------------------------------------------
 
-QUEST_HARVEST_CAR_TITLE Your Work Car
-QUEST_HARVEST_CAR_DESC Follow the instructions to build a vehicle great for breaking rocks and transporting logs.
+QUEST_HARVEST_CAR_TITLE Mobil Kerjamu
+QUEST_HARVEST_CAR_DESC Ikuti petunjuk untuk membuat kendaraan yang cocok untuk menghancurkan batu dan mengangkut kayu gelondongan.
 
 --------------------------------------------------------------------------
 
-QUEST_WOCHOUSE_TITLE Home is Where the Woc Is
-QUEST_WOCHOUSE_DESC This farmer's woc looks cold. Build a woc pen!
-QUEST_WOCHOUSE_CHARACTER WORRIED FARMER
+QUEST_WOCHOUSE_TITLE Rumah Adalah Tempat Woc Berada
+QUEST_WOCHOUSE_DESC Woc milik petani ini terlihat kedinginan. Buatkan kandang untuknya!
+QUEST_WOCHOUSE_CHARACTER PETANI YANG KHAWATIR
 
 --------------------------------------------------------------------------
 
-QUEST_POOP_TITLE Cardboard Munchies
-QUEST_POOP_DESC This Glowbug looks hungry. Get it some cardboard.
-QUEST_POOP_CHARACTER HUNGRY GLOW BUG
+QUEST_POOP_TITLE Camilan Kardus
+QUEST_POOP_DESC Glowbug ini terlihat lapar. Berikan kardus untuknya.
+QUEST_POOP_CHARACTER GLOWBUG LAPAR
 
 --------------------------------------------------------------------------
 
-QUEST_TRADER_TITLE Some Trading
-QUEST_TRADER_DESCRIPTION Complete some more trades.
-QUEST_TRADER_COUNTER Trades fully completed
+QUEST_TRADER_TITLE Sedikit Berdagang
+QUEST_TRADER_DESCRIPTION Selesaikan beberapa transaksi lagi.
+QUEST_TRADER_COUNTER Transaksi yang telah diselesaikan
 
-QUEST_TOTEBOTKEY_TITLE Just a bot in a Cage
-QUEST_TOTEBOTKEY_DESC This Totebot is trapped. You can get it out with a key.
-QUEST_TOTEBOTKEY_CHARACTER CAGED TOTEBOT
-
---------------------------------------------------------------------------
-
-QUEST_CORNHEART_TITLE Heart of Corn
-QUEST_CORNHEART_DESC This Woc looks sad. A heart of corn should cheer him up!
-QUEST_CORNHEART_CHARACTER LONELY WOC
+QUEST_TOTEBOTKEY_TITLE Bot dalam Sangkar
+QUEST_TOTEBOTKEY_DESC Totebot ini terperangkap. Kamu bisa membebaskannya menggunakan kunci.
+QUEST_TOTEBOTKEY_CHARACTER TOTEBOT TERKURUNG
 
 --------------------------------------------------------------------------
 
-QUEST_COZYBED_TITLE Home is Where You go to Bed
-QUEST_COZYBED_DESC This Farmer looks exhausted. He could use a bed.
-QUEST_COZYBED_CHARACTER SLEEPY FARMER
+QUEST_CORNHEART_TITLE Hati dari Jagung
+QUEST_CORNHEART_DESC Woc ini terlihat sedih. Sebongkah jagung berbentuk hati seharusnya bisa menghiburnya!
+QUEST_CORNHEART_CHARACTER WOC KESEPIAN
 
 --------------------------------------------------------------------------
 
-QUEST_XYLOPHONE_TITLE Make Some Noise
-QUEST_XYLOPHONE_DESC This Farmer wants to make some music. A glockenspiel should do it!
-QUEST_XYLOPHONE_CHARACTER INSTRUMENTAL FARMER
+QUEST_COZYBED_TITLE Rumah Adalah Tempatmu Beristirahat
+QUEST_COZYBED_DESC Petani ini terlihat kelelahan. Dia membutuhkan tempat tidur.
+QUEST_COZYBED_CHARACTER PETANI MENGANTUK
 
 --------------------------------------------------------------------------
 
-QUEST_BEESUIT_TITLE Bee Like Me
-QUEST_BEESUIT_DESC This Farmer is trying to harvest some honey. A bee suit should help.
-QUEST_BEESUIT_CHARACTER FORAGING FARMER
+QUEST_XYLOPHONE_TITLE Mari Membuat Musik
+QUEST_XYLOPHONE_DESC Petani ini ingin bermain musik. Alat musik glockenspiel sepertinya cocok!
+QUEST_XYLOPHONE_CHARACTER PETANI MUSIKAL
 
 --------------------------------------------------------------------------
 
-QUEST_BIGFAN_TITLE If You Can't Take the Heat…
-QUEST_BIGFAN_DESC The Scrapper can't stand the heat. He could use a giant fan.
+QUEST_BEESUIT_TITLE Jadilah Seperti Lebah
+QUEST_BEESUIT_DESC Petani ini sedang berusaha memanen madu. Dia membutuhkan pakaian pelindung lebah.
+QUEST_BEESUIT_CHARACTER PETANI PENCARI MADU
 
 --------------------------------------------------------------------------
 
-QUEST_CAROUSEL_TITLE Round She Goes
-QUEST_CAROUSEL_DESC The Scrapper is bored. He could use a carousel.
+QUEST_BIGFAN_TITLE Jika Tak Tahan Panas…
+QUEST_BIGFAN_DESC Pengumpul Rongsokan ini tidak tahan panas. Dia membutuhkan kipas raksasa.
 
 --------------------------------------------------------------------------
 
-QUEST_CATAPULT_TITLE Onwards and Upwards
-QUEST_CATAPULT_DESC The Scrapper wants to find a way out. A catapult will get him airborne.
+QUEST_CAROUSEL_TITLE Berputar Tanpa Henti
+QUEST_CAROUSEL_DESC Pengumpul Rongsokan ini bosan. Dia membutuhkan komidi putar.
 
 --------------------------------------------------------------------------
 
-QUEST_CROWBAR_TITLE Cageball Rock
-QUEST_CROWBAR_DESC This Farmer wants to escape. A crowbar should do it.
-QUEST_CROWBAR_CHARACTER TRAPPED FARMER
---------------------------------------------------------------------------
-
-QUEST_COMPASS_TITLE Any Which Way but Home
-QUEST_COMPASS_DESC This Farmer can't get back to the hideout. A compass should help him!
-QUEST_COMPASS_CHARACTER LOST FARMER
---------------------------------------------------------------------------
-
-QUEST_GARDEN_TITLE Now the Flowers Will Grow
-QUEST_GARDEN_DESC This Farmer wants to plant things. He needs a garden.
-QUEST_GARDEN_CHARACTER GARDENER FARMER
+QUEST_CATAPULT_TITLE Melaju Lebih Tinggi
+QUEST_CATAPULT_DESC Pengumpul Rongsokan ini ingin mencari jalan keluar. Katapel bisa melontarkannya ke udara.
 
 --------------------------------------------------------------------------
 
-QUEST_SAWBLADEARM_TITLE Timber!
-QUEST_SAWBLADEARM_DESC The Scrapper wants to cut down some trees. You should get him a saw blade!
+QUEST_CROWBAR_TITLE Sang Jagoan Linggis
+QUEST_CROWBAR_DESC Petani ini ingin melarikan diri. Linggis seharusnya bisa membantunya.
+QUEST_CROWBAR_CHARACTER PETANI TERJEBAK
+--------------------------------------------------------------------------
+
+QUEST_COMPASS_TITLE Ke Mana Pun Selain Pulang
+QUEST_COMPASS_DESC Petani ini tidak bisa kembali ke persembunyian. Kompas seharusnya bisa membantunya!
+QUEST_COMPASS_CHARACTER PETANI TERSESAT
+--------------------------------------------------------------------------
+
+QUEST_GARDEN_TITLE Kini Bunga-Bunga Akan Tumbuh
+QUEST_GARDEN_DESC Petani ini ingin bercocok tanam. Dia membutuhkan kebun.
+QUEST_GARDEN_CHARACTER PETANI BERKEBUN
 
 --------------------------------------------------------------------------
 
-QUEST_POPCORN_TITLE The Pop Don't Stop
-QUEST_POPCORN_DESC This Farmer wants a snack. A popcorn maker should do it.
-QUEST_POPCORN_CHARACTER GRUMPY FARMER
+QUEST_SAWBLADEARM_TITLE Kayu Tumbang!
+QUEST_SAWBLADEARM_DESC Pengumpul Rongsokan ini ingin menebang pohon. Kamu harus memberinya mata gergaji!
 
 --------------------------------------------------------------------------
 
-QUEST_MUSICBOX_TITLE Itty Bitty Ditty
-QUEST_MUSICBOX_DESC The Scrapper has a weird idea. He needs 7 Tote bot heads.
+QUEST_POPCORN_TITLE Jagung Meletup Tiada Henti
+QUEST_POPCORN_DESC Petani ini ingin camilan. Mesin pembuat berondong jagung sepertinya cocok.
+QUEST_POPCORN_CHARACTER PETANI PEMARAH
 
 --------------------------------------------------------------------------
 
-QUEST_NICEHOUSE_TITLE A Place to Dump Your Scrap
-QUEST_NICEHOUSE_DESC This Farmer wants a place to rest. You should build him a house.
-QUEST_NICEHOUSE_CHARACTER HOMELESS FARMER
+QUEST_MUSICBOX_TITLE Melodi Kecil
+QUEST_MUSICBOX_DESC Pengumpul Rongsokan ini punya ide aneh. Dia membutuhkan 7 kepala Totebot.
 
 --------------------------------------------------------------------------
 
-QUEST_SLEDGEHAMMER_TITLE Every Bot Looks Like a Nail
-QUEST_SLEDGEHAMMER_DESC This Farmer wants a sledgehammer to get rid of some bots.
-QUEST_SLEDGEHAMMER_CHARACTER ANGRY FARMER
+QUEST_NICEHOUSE_TITLE Tempat Menyimpan Rongsokanmu
+QUEST_NICEHOUSE_DESC Petani ini membutuhkan tempat untuk beristirahat. Bangunkan sebuah rumah untuknya.
+QUEST_NICEHOUSE_CHARACTER PETANI TUNAWISMA
 
 --------------------------------------------------------------------------
 
-QUEST_STEELBRIDGE_TITLE Building Bridges
-QUEST_STEELBRIDGE_DESC This Farmer can't cross the river. You should build him a bridge.
-QUEST_STEELBRIDGE_CHARACTER OBSTRUCTED FARMER
+QUEST_SLEDGEHAMMER_TITLE Semua Bot Tampak Seperti Paku
+QUEST_SLEDGEHAMMER_DESC Petani ini membutuhkan palu godam untuk menyingkirkan beberapa bot.
+QUEST_SLEDGEHAMMER_CHARACTER PETANI PEMARAH
 
 --------------------------------------------------------------------------
 
-QUEST_BAGUETTE_TITLE The Important Meal
-QUEST_BAGUETTE_DESC This Farmer is knocked out. You should get him a revival baguette.
-QUEST_BAGUETTE_CHARACTER KNOCKED OUT FARMER
+QUEST_STEELBRIDGE_TITLE Membangun Jembatan
+QUEST_STEELBRIDGE_DESC Petani ini tidak bisa menyeberangi sungai. Kamu harus membangunkan jembatan untuknya.
+QUEST_STEELBRIDGE_CHARACTER PETANI TERHALANG
+
+--------------------------------------------------------------------------
+
+QUEST_BAGUETTE_TITLE Hidangan Penyelamat
+QUEST_BAGUETTE_DESC Petani ini pingsan. Kamu harus memberinya baguette pemulih.
+QUEST_BAGUETTE_CHARACTER PETANI PINGSAN
 
 --------------------------------------------------------------------------
 
 -------------  Should be in game ??? -----------------------------------------
 
-QUEST_BUILDPLATFORM_TITLE Build the Platform
+QUEST_BUILDPLATFORM_TITLE Bangun Landasan
 
-QUEST_BUILDERGUIDE_REQUEST Listen to the request
-QUEST_BUILDERGUIDE_BUILD Build the requested creation
-QUEST_BUILDERGUIDE_TALK Talk with the requester
-QUEST_BUILDERGUIDE_FINISH_FARMER Talk with the Farmer
-QUEST_BUILDERGUIDE_FINISH_SCRAPPER Talk with the Scrapper
-QUEST_BUILDERGUIDE_FINISH_WOC Talk with the Woc
-QUEST_BUILDERGUIDE_FINISH_TOTEBOT Talk with the Totebot
-QUEST_BUILDERGUIDE_FINISH_GLOWBUG Talk with the Glowbug
-QUEST_BUILDERGUIDE_REWARD Receive your reward
+QUEST_BUILDERGUIDE_REQUEST Dengarkan permintaannya
+QUEST_BUILDERGUIDE_BUILD Bangun kreasi yang diminta
+QUEST_BUILDERGUIDE_TALK Bicaralah dengan peminta
+QUEST_BUILDERGUIDE_FINISH_FARMER Bicaralah dengan Petani
+QUEST_BUILDERGUIDE_FINISH_SCRAPPER Bicaralah dengan Pengumpul Rongsokan
+QUEST_BUILDERGUIDE_FINISH_WOC Bicaralah dengan Woc
+QUEST_BUILDERGUIDE_FINISH_TOTEBOT Bicaralah dengan Totebot
+QUEST_BUILDERGUIDE_FINISH_GLOWBUG Bicaralah dengan Glowbug
+QUEST_BUILDERGUIDE_REWARD Terima hadiahmu
 
 --------------------------------------------------------------------------------
 
-QUEST_TRADER_TRACKING_TITLE Supplying the Farmers
-QUEST_TRADER_TRACKING_TOMATOES_DESC Complete the Farmers' Supply request.
-QUEST_TRADER_TRACKING_CARROTS_DESC The Totebots have emptied the #FFFFC0Growlab's #FFFFFFcarrot seed reserves. Find them and start farming!
-QUEST_TRADER_TRACKING_DELIVERIES Completed deliveries
-QUEST_TRADER_TRACKING_DEPOSITS Completed deposits
-QUEST_TRADER_TRACKING_NEW_SEEDS_DESC The seed reserves you need are in another #FFFFC0Growlab.#FFFFFF Get the #FFFFC0key#FFFFFF and clear it out!
-QUEST_TRADER_TRACKING_KEY Find a #FFFFC0Growlab key
-QUEST_TRADER_TRACKING_CLEAR_GROWLAB Clear the #FFFFC0Growlab#FFFFFF
-QUEST_TRADER_TRACKING_FINISH_DESC Complete the Farmers' Supply request.
+QUEST_TRADER_TRACKING_TITLE Memasok Kebutuhan Petani
+QUEST_TRADER_TRACKING_TOMATOES_DESC Selesaikan permintaan pasokan dari para Petani.
+QUEST_TRADER_TRACKING_CARROTS_DESC Totebot telah menghabiskan persediaan benih wortel di #FFFFC0Growlab#FFFFFF. Temukan benihnya dan mulailah bercocok tanam!
+QUEST_TRADER_TRACKING_DELIVERIES Pengiriman yang diselesaikan
+QUEST_TRADER_TRACKING_DEPOSITS Setoran yang diselesaikan
+QUEST_TRADER_TRACKING_NEW_SEEDS_DESC Persediaan benih yang kamu butuhkan berada di #FFFFC0Growlab#FFFFFF lain. Ambil #FFFFC0kuncinya#FFFFFF dan bersihkan tempat itu!
+QUEST_TRADER_TRACKING_KEY Temukan kunci #FFFFC0Growlab
+QUEST_TRADER_TRACKING_CLEAR_GROWLAB Bersihkan #FFFFC0Growlab#FFFFFF
+QUEST_TRADER_TRACKING_FINISH_DESC Selesaikan permintaan pasokan dari para Petani.
 
 
 --------------------------------------------------------------------------------
