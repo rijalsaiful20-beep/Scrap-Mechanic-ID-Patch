@@ -1,122 +1,118 @@
 {
-	"list" : 
-	[
+	"list": [
 		{
-			"entries" : 
-			[
+			"entries": [
 				{
-					"audio" : "Dialog - NpcPhone",
-					"lines" : 
-					[
+					"audio": "Dialog - NpcPhone",
+					"lines": [
 						{
-							"duration" : 3.0,
-							"sound" : "hubert_q03_01_01",
-							"text" : "I gotta tell ya, Wonk man, those tomatoes were a breath of fresh air."
+							"duration": 3,
+							"sound": "hubert_q03_01_01",
+							"text": "Harus kubilang, kawan, tomat-tomat itu benar-benar menyegarkan!"
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "hubert_q03_01_02",
-							"text" : "Yes sireee, all red and juicey and big as a woc's head. Should last us a while."
+							"duration": 4,
+							"sound": "hubert_q03_01_02",
+							"text": "Betul sekali! Semuanya merah, berair, dan sebesar kepala Woc. Persediaan kita pasti cukup untuk sementara waktu."
 						},
 						{
-							"duration" : 5.0,
-							"sound" : "hubert_q03_01_03",
-							"text" : "By the way! That scrap gun you just received. I gotta warn ya… The crosshair’s bent and the launcher can barely send them spuds flyin’ but hey: it’s that or nothin'!"
+							"duration": 5,
+							"sound": "hubert_q03_01_03",
+							"text": "Ngomong-ngomong! Scrap Gun yang baru saja kau terima. Aku harus memperingatkanmu… bidikannya agak bengkok dan pelontarnya hampir tidak mampu melontarkan kentang. Tapi ya, lebih baik daripada tidak punya sama sekali!"
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "hubert_q03_01_04",
-							"text" : "Now, I hate ta ask you for another thing after everythin' you done for everybody."
+							"duration": 4,
+							"sound": "hubert_q03_01_04",
+							"text": "Aku sebenarnya tidak enak meminta bantuanmu lagi setelah semua yang sudah kau lakukan untuk kami."
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "hubert_q03_01_05",
-							"text" : "But it's sort of a...personal request, you understand. Not the kinda thing I could tell you over the phone."
+							"duration": 4,
+							"sound": "hubert_q03_01_05",
+							"text": "Tapi ini semacam… permintaan pribadi, kau mengerti. Bukan sesuatu yang bisa kuceritakan lewat telepon."
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "hubert_q03_01_06",
-							"text" : "If you could hop on by, I can fill you in. No pressure. You coming yet?"
+							"duration": 4,
+							"sound": "hubert_q03_01_06",
+							"text": "Kalau kau bisa mampir, akan kuceritakan semuanya. Tidak perlu merasa terpaksa. Jadi, kapan kau datang?"
 						},
 						{
-							"duration" : 8.0,
-							"sound" : "hubert_q03_01_07",
-							"text" : "No pressure of course. See you soon!"
+							"duration": 8,
+							"sound": "hubert_q03_01_07",
+							"text": "Tentu saja tidak perlu terburu-buru. Sampai jumpa nanti!"
 						}
 					],
-					"name" : "Delivery"
+					"name": "Delivery"
 				},
 				{
-					"audio" : "Dialog - Npc",
-					"lines" : 
-					[
+					"audio": "Dialog - Npc",
+					"lines": [
 						{
-							"duration" : 4.0,
-							"sound" : "hubert_q03_02_01",
-							"text" : "There you are! So, there’s this one thing I gotta tell ya…"
+							"duration": 4,
+							"sound": "hubert_q03_02_01",
+							"text": "Nah, akhirnya kau datang! Jadi, ada sesuatu yang perlu kuceritakan…"
 						},
 						{
-							"duration" : 6.0,
-							"sound" : "hubert_q03_02_02",
-							"text" : "See, I used to have this little um, personal retreat I’d use for… side stuff."
+							"duration": 6,
+							"sound": "hubert_q03_02_02",
+							"text": "Begini, dulu aku punya tempat persembunyian kecil pribadi yang biasa kugunakan untuk… urusan sampingan."
 						},
 						{
-							"duration" : 6.0,
-							"sound" : "hubert_q03_02_03",
-							"text" : "And by side stuff I mean growin’ non-Wonk regulated produce. For sellin’."
+							"duration": 6,
+							"sound": "hubert_q03_02_03",
+							"text": "Maksudku, menanam hasil bumi yang tidak diatur oleh Wonk. Untuk dijual."
 						},
 						{
-							"duration" : 6.0,
-							"sound" : "hubert_q03_02_04",
-							"text" : "I know, I know. That's a user policy violation but it ain't like I was hurtin' anybody."
+							"duration": 6,
+							"sound": "hubert_q03_02_04",
+							"text": "Aku tahu, aku tahu. Itu melanggar kebijakan perusahaan, tapi bukan berarti aku merugikan siapa pun."
 						},
 						{
-							"duration" : 6.0,
-							"sound" : "hubert_q03_02_05",
-							"text" : "Thing is, I had to scramble outta there when the bots went cuckoo. Haven't been able to get to it since."
+							"duration": 6,
+							"sound": "hubert_q03_02_05",
+							"text": "Masalahnya, aku harus buru-buru kabur dari sana saat para robot mulai mengamuk. Sejak itu aku belum bisa kembali."
 						},
 						{
-							"duration" : 6.0,
-							"sound" : "hubert_q03_02_06",
-							"text" : "It should have gone on lockdown but some bots might've gotten trapped inside…"
+							"duration": 6,
+							"sound": "hubert_q03_02_06",
+							"text": "Seharusnya tempat itu sudah terkunci otomatis, tapi mungkin ada beberapa robot yang terjebak di dalam…"
 						},
 						{
-							"duration" : 6.0,
-							"sound" : "hubert_q03_02_07",
-							"text" : "If’n you could clear it out though, we could have some extra space for crops."
+							"duration": 6,
+							"sound": "hubert_q03_02_07",
+							"text": "Kalau kau bisa membersihkan tempat itu, kita bisa mendapatkan ruang tambahan untuk bercocok tanam."
 						},
 						{
-							"duration" : 5.0,
-							"sound" : "hubert_q03_02_08",
-							"text" : "We could keep outta your hair that way. No more packin' tomatoes or nothin'."
+							"duration": 5,
+							"sound": "hubert_q03_02_08",
+							"text": "Dengan begitu, kami tidak akan merepotkanmu lagi. Tidak perlu lagi mengemas tomat atau semacamnya."
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "hubert_q03_02_09",
-							"text" : "An’ who knows? Maybe you’ll find some new things to grow, too!"
+							"duration": 4,
+							"sound": "hubert_q03_02_09",
+							"text": "Dan siapa tahu? Mungkin kau juga akan menemukan tanaman baru untuk dibudidayakan!"
 						},
 						{
-							"duration" : 5.0,
-							"sound" : "hubert_q03_02_10",
-							"text" : "What's that? You'll do it? Thunderation, I knew we could count on ya!"
+							"duration": 5,
+							"sound": "hubert_q03_02_10",
+							"text": "Apa? Kau bersedia melakukannya? Astaga, aku tahu kita bisa mengandalkanmu!"
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "hubert_q03_02_11",
-							"text" : "Now here's the key. I only got the one, so don't lose it."
+							"duration": 4,
+							"sound": "hubert_q03_02_11",
+							"text": "Nah, ini kuncinya. Aku hanya punya satu, jadi jangan sampai hilang."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "hubert_q03_02_12",
-							"text" : "Be careful out there, you hear?"
+							"duration": 3,
+							"sound": "hubert_q03_02_12",
+							"text": "Hati-hati di luar sana, ya!"
 						}
 					],
-					"name" : "ClearMinidungeonRequestA"
+					"name": "ClearMinidungeonRequestA"
 				}
 			],
-			"speaker" : "#{DIALOG_NAME_HUBERT}",
-			"title" : "Delving Deep",
-			"uuid" : "f485c36f-7e33-49fd-a4fb-5b6ddc0c3e8d"
+			"speaker": "#{DIALOG_NAME_HUBERT}",
+			"title": "Menyelami Kedalaman",
+			"uuid": "f485c36f-7e33-49fd-a4fb-5b6ddc0c3e8d"
 		}
 	]
 }
