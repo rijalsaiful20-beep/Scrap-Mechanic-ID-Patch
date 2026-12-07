@@ -6,9 +6,9 @@
 
 Menerjemahkan antarmuka, deskripsi item, panduan editor, dan dialog agar lebih nyaman dimainkan oleh pemain Indonesia.
 
-[![Translation Progress](https://img.shields.io/badge/Translation%20Progress-38.6%25-orange?style=for-the-badge)](https://github.com/rijalsaiful20-beep/Scrap-Mechanic-ID-Patch)
-[![Completed Files](https://img.shields.io/badge/Files%20Completed-22%2F57-2ea44f?style=for-the-badge)](https://github.com/rijalsaiful20-beep/Scrap-Mechanic-ID-Patch)
-[![Remaining Files](https://img.shields.io/badge/Files%20Remaining-35-blue?style=for-the-badge)](https://github.com/rijalsaiful20-beep/Scrap-Mechanic-ID-Patch)
+[![Translation Progress](https://img.shields.io/badge/Translation%20Progress-42.1%25-orange?style=for-the-badge)](https://github.com/rijalsaiful20-beep/Scrap-Mechanic-ID-Patch)
+[![Completed Files](https://img.shields.io/badge/Files%20Completed-24%2F57-2ea44f?style=for-the-badge)](https://github.com/rijalsaiful20-beep/Scrap-Mechanic-ID-Patch)
+[![Remaining Files](https://img.shields.io/badge/Files%20Remaining-33-blue?style=for-the-badge)](https://github.com/rijalsaiful20-beep/Scrap-Mechanic-ID-Patch)
 
 </div>
 
