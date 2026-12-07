@@ -25,7 +25,7 @@ Menerjemahkan antarmuka, deskripsi item, panduan editor, dan dialog agar lebih n
 
 **Progress keseluruhan: 52,6%**
 
-`███████████░░░░░░░░░░` **49,1%**
+`███████████░░░░░░░░░░` **52,6%**
 
 > Persentase dihitung berdasarkan jumlah file terjemahan yang sudah selesai, bukan jumlah kata atau baris yang sudah diterjemahkan. File yang masih dikerjakan belum dihitung sebagai selesai.
 
@@ -49,7 +49,7 @@ Menerjemahkan antarmuka, deskripsi item, panduan editor, dan dialog agar lebih n
 
 | Kategori | Jumlah | Status |
 |:--|--:|:--:|
-| Dialog misi (`Dialog/QuestDialogs/`) | 29 file | 🕓 |
+| Dialog misi (`Dialog/QuestDialogs/`) | 27 file | 🕓 |
 | **Total tersisa** | **29 file** | |
 
 ### 🚫 Tidak termasuk target terjemahan
