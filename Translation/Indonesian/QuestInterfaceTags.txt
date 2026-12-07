@@ -138,149 +138,149 @@ QUEST_ACTIVATE_MININGHUB_TITLE Pusat Pertambangan
 QUEST_ACTIVATE_MININGHUB_POWER_DESC Temukan #FFFFC0Baterai Daya#FFFFFF dan pasang pada stasiun-stasiun yang tersedia.
 QUEST_ACTIVATE_MININGHUB_POWER_DISPENSER #FFFFC0Dispenser#FFFFFF Diaktifkan
 QUEST_ACTIVATE_MININGHUB_POWER_SMELTER #FFFFC0Smelter#FFFFFF Diaktifkan
-QUEST_ACTIVATE_MININGHUB_POWER_CASTER #FFFFC0Caster#FFFFFF Activated
-QUEST_ACTIVATE_MININGHUB_POWER_POWERRAILS #FFFFC0Power Rails#FFFFFF Activated
-QUEST_ACTIVATE_MININGHUB_ACTIVATE_PYLON_MAIN The #FFFFC0Mining Hub#FFFFFF is ready to be activated.
-QUEST_ACTIVATE_MININGHUB_ACTIVATE_PYLON Pull the #FFFFC0Lever
-QUEST_ACTIVATE_MININGHUB_VAULT_DESC The #FFFFC0Mining Hub#FFFFFF has been fully activated and the #FFFFC0Vault#FFFFFF has opened.
-QUEST_ACTIVATE_MININGHUB_ENTER_VAULT Investigate the #FFFFC0Vault
-QUEST_ACTIVATE_MININGHUB_INTERACT_SHOP_WAKE Wake the sleeping bot
-QUEST_ACTIVATE_MININGHUB_INTERACT_SHOP Interact with the bot
-QUEST_ACTIVATE_MININGHUB_PLACE_VALUABLE_DESC The #FFFFC0Mining Hub#FFFFFF has been fully activated and the #FFFFC0Vault#FFFFFF has opened.
-QUEST_ACTIVATE_MININGHUB_PICKUP_VALUABLE Pick up a #FFFFC0Valuable#FFFFFF
-QUEST_ACTIVATE_MININGHUB_PLACE_VALUABLE Place the #FFFFC0Valuable#FFFFFF in the #FFFFC0Vault
-QUEST_ACTIVATE_MININGHUB_GET_CARD Get the #FFFFC0Access Card#FFFFFF from Wonky
-QUEST_ACTIVATE_MININGHUB_GET_CARD_VERSION_2 Get the #FFFFC0Access Card#FFFFFF from Axobot
+QUEST_ACTIVATE_MININGHUB_POWER_CASTER #FFFFC0Caster#FFFFFF Diaktifkan
+QUEST_ACTIVATE_MININGHUB_POWER_POWERRAILS #FFFFC0Rel Listrik#FFFFFF Diaktifkan
+QUEST_ACTIVATE_MININGHUB_ACTIVATE_PYLON_MAIN  #FFFFC0Pusat Pertambangan#FFFFFF siap diaktifkan.
+QUEST_ACTIVATE_MININGHUB_ACTIVATE_PYLON Tarik #FFFFC0Tuas
+QUEST_ACTIVATE_MININGHUB_VAULT_DESC #FFFFC0Pusat Pertambangan#FFFFFF telah sepenuhnya diaktifkan dan #FFFFC0Brankas#FFFFFF telah terbuka.
+QUEST_ACTIVATE_MININGHUB_ENTER_VAULT Selidiki #FFFFC0Brankas
+QUEST_ACTIVATE_MININGHUB_INTERACT_SHOP_WAKE Bangunkan bot yang sedang tidur
+QUEST_ACTIVATE_MININGHUB_INTERACT_SHOP Berinteraksi dengan bot
+QUEST_ACTIVATE_MININGHUB_PLACE_VALUABLE_DESC #FFFFC0Pusat Pertambangan#FFFFFF telah sepenuhnya diaktifkan dan #FFFFC0Brankas#FFFFFF telah terbuka.
+QUEST_ACTIVATE_MININGHUB_PICKUP_VALUABLE Ambil barang #FFFFC0berharga#FFFFFF
+QUEST_ACTIVATE_MININGHUB_PLACE_VALUABLE Letakkan barang #FFFFC0berharga#FFFFFF ke dalam #FFFFC0Brankas
+QUEST_ACTIVATE_MININGHUB_GET_CARD Ambil #FFFFC0Kartu Akses#FFFFFF dari Wonky
+QUEST_ACTIVATE_MININGHUB_GET_CARD_VERSION_2 Ambil #FFFFC0Kartu Akses#FFFFFF dari Axobot
 
 --------------------------------------------------------------------------
 
-QUEST_VAULT_1_TITLE The Vault
-QUEST_VAULT_1_DESC Take the #FFFFC0Elevator#FFFFFF deeper in search of valuables for the #FFFFC0Vault.
-QUEST_VAULT_STEP_1 Quota progress
+QUEST_VAULT_1_TITLE Brankas
+QUEST_VAULT_1_DESC Turun lebih dalam menggunakan #FFFFC0Lift#FFFFFF untuk mencari barang berharga bagi #FFFFC0Brankas.
+QUEST_VAULT_STEP_1 Progres kuota
 
 --------------------------------------------------------------------------
 
-QUEST_MYSTERIOUS_SIGNAL_TITLE Mysterious Signal
-QUEST_MYSTERIOUS_SIGNAL_GO_TO_STATION_DESC Lorenzo mentioned a signal coming from the floor below.
-QUEST_MYSTERIOUS_SIGNAL_GO_TO_STATION Take the #FFFFC0Elevator#FFFFFF to #FFFFC0Level 3
-QUEST_MYSTERIOUS_SIGNAL_STATION_EXPLORE_AREA Investigate the area
-QUEST_MYSTERIOUS_SIGNAL_EXPLORE_STATION_DESC Lorenzo mentioned a signal coming from the floor below.
-QUEST_MYSTERIOUS_SIGNAL_EXPLORE_STATION Explore the #FFFFC0Station
-QUEST_MYSTERIOUS_SIGNAL_REACH_CONTROL_ROOM_DESC Lorenzo mentioned a signal coming from the floor below.
-QUEST_MYSTERIOUS_SIGNAL_REACH_CONTROL_ROOM Reach the #FFFFC0Control Room
+QUEST_MYSTERIOUS_SIGNAL_TITLE Sinyal Misterius
+QUEST_MYSTERIOUS_SIGNAL_GO_TO_STATION_DESC Lorenzo menyebutkan adanya sinyal yang berasal dari lantai di bawah.
+QUEST_MYSTERIOUS_SIGNAL_GO_TO_STATION Gunakan #FFFFC0Lift#FFFFFF untuk menuju #FFFFC0Level 3
+QUEST_MYSTERIOUS_SIGNAL_STATION_EXPLORE_AREA Selidiki area tersebut
+QUEST_MYSTERIOUS_SIGNAL_EXPLORE_STATION_DESC Lorenzo menyebutkan adanya sinyal yang berasal dari lantai di bawah.
+QUEST_MYSTERIOUS_SIGNAL_EXPLORE_STATION Jelajahi #FFFFC0Stasiun
+QUEST_MYSTERIOUS_SIGNAL_REACH_CONTROL_ROOM_DESC Lorenzo menyebutkan adanya sinyal yang berasal dari lantai di bawah.
+QUEST_MYSTERIOUS_SIGNAL_REACH_CONTROL_ROOM Capai #FFFFC0Ruang Kendali
 
 --------------------------------------------------------------------------
 
-QUEST_VAULT_2_TITLE Deep Pockets
-QUEST_VAULT_2_SPEAK_LORENZO Talk with Lorenzo
-QUEST_VAULT_2_SPEAK_LORENZO_DESC Find Lorenzo in the #FFFFC0Mining Hub#FFFFFF to discuss what to do next. 
-QUEST_VAULT_2_DESC Deposit more valuables in the #FFFFC0Vault#FFFFFF and reach the next quota.
-QUEST_VAULT_STEP_2 Quota progress
+QUEST_VAULT_2_TITLE Kantong Tebal
+QUEST_VAULT_2_SPEAK_LORENZO Bicaralah dengan Lorenzo
+QUEST_VAULT_2_SPEAK_LORENZO_DESC Temui Lorenzo di #FFFFC0Pusat Pertambangan#FFFFFF untuk membahas langkah selanjutnya.
+QUEST_VAULT_2_DESC Setorkan lebih banyak barang berharga ke #FFFFC0Brankas#FFFFFF dan capai kuota berikutnya.
+QUEST_VAULT_STEP_2 Progres kuota
 
 --------------------------------------------------------------------------
 
-QUEST_SCRAPYARD_TITLE The Stench
-QUEST_SCRAPYARD_DESC The #FFFFC0Elevator#FFFFFF is stuck, something is clogging up the machinery. 
-QUEST_SCRAPYARD_DEFEAT Unclog the #FFFFC0Elevator
+QUEST_SCRAPYARD_TITLE Bau Menyengat
+QUEST_SCRAPYARD_DESC #FFFFC0Lift#FFFFFF macet. Ada sesuatu yang menyumbat mesinnya.
+QUEST_SCRAPYARD_DEFEAT Bersihkan sumbatan pada #FFFFC0Lift
 
 --------------------------------------------------------------------------
 
-QUEST_VAULT_3_TITLE Rock and Loaded
-QUEST_VAULT_3_DESC Take the #FFFFC0Elevator#FFFFFF deeper in search of valuables for the #FFFFC0Vault.
-QUEST_VAULT_STEP_3 Vault value deposited
+QUEST_VAULT_3_TITLE Batu dan Peluru
+QUEST_VAULT_3_DESC Turun lebih dalam menggunakan #FFFFC0Lift#FFFFFF untuk mencari barang berharga bagi #FFFFC0Brankas.
+QUEST_VAULT_STEP_3 Nilai barang yang disetorkan ke brankas
 
 --------------------------------------------------------------------------
 
-QUEST_STATION_2_TITLE Explosive Truth
-QUEST_STATION_2_GO_TO_STATION_DESC Seems like the next level contains another #FFFFC0Station.#FFFFFF Prepare for a fight.
-QUEST_STATION_2_GO_TO_STATION Take the #FFFFC0Elevator#FFFFFF to #FFFFC0Level 6
-QUEST_STATION_2_GO_TO_STATION_ALTERNATE Reach the #FFFFC0Station
-QUEST_STATION_2_REACH_CONTROL_ROOM Reach the #FFFFC0Control Room
+QUEST_STATION_2_TITLE Kebenaran yang Meledak
+QUEST_STATION_2_GO_TO_STATION_DESC Sepertinya level berikutnya memiliki #FFFFC0Stasiun#FFFFFF lain. Bersiaplah untuk bertarung.
+QUEST_STATION_2_GO_TO_STATION Gunakan #FFFFC0Lift#FFFFFF untuk menuju #FFFFC0Level 6
+QUEST_STATION_2_GO_TO_STATION_ALTERNATE Capai #FFFFC0Stasiun
+QUEST_STATION_2_REACH_CONTROL_ROOM Capai #FFFFC0Ruang Kendali
 
 --------------------------------------------------------------------------
 
-QUEST_DRILLBOT_FIGHT_TITLE The Gyro-Core
-QUEST_BOSSTRAIN_DESCEND_DESC Wonk's secrets have been revealed. Meet the others at the bottom of the mine.
-QUEST_BOSSTRAIN_ENTER_ELEVATOR Get to the #FFFFC0Elevator
-QUEST_BOSSTRAIN_TAKE_ELEVATOR Take the #FFFFC0Elevator#FFFFFF all the way down
-QUEST_BOSSTRAIN_REACH_LORENZO Reach Lorenzo
-QUEST_BOSSTRAIN_BOSS_DESC The #FFFFC0Gyro-Core#FFFFFF is somewhere close. Take the #FFFFC0Train#FFFFFF and retrieve it.
-QUEST_BOSSTRAIN_SPEAK_LORENZO Speak with Lorenzo to depart
-QUEST_BOSSTRAIN_CORE_DESC The Drillbot has been defeated.
-QUEST_BOSSTRAIN_INSPECT_WRECK Inspect the wreck
-QUEST_BOSSTRAIN_GET_CORE Get the #FFFFC0Gyro-Core#FFFFFF
-QUEST_BOSSTRAIN_CORE_RETRIVED The core has been retrieved. The ship can finally be repaired!
-QUEST_BOSSTRAIN_CORE_RETRIVED_ALTERNATE The #FFFFC0Gyro-Core#FFFFFF has been retrieved. The ship can finally be repaired!
-QUEST_BOSSTRAIN_INSERT_CORE Place the #FFFFC0Gyro-Core#FFFFFF into the #FFFFC0Ship#FFFFFF
+QUEST_DRILLBOT_FIGHT_TITLE Inti Giroskop
+QUEST_BOSSTRAIN_DESCEND_DESC Rahasia Wonk telah terungkap. Temui yang lainnya di dasar tambang.
+QUEST_BOSSTRAIN_ENTER_ELEVATOR Pergi ke #FFFFC0Lift
+QUEST_BOSSTRAIN_TAKE_ELEVATOR Gunakan #FFFFC0Lift#FFFFFF untuk turun sampai ke dasar
+QUEST_BOSSTRAIN_REACH_LORENZO Temui Lorenzo
+QUEST_BOSSTRAIN_BOSS_DESC #FFFFC0Gyro-Core#FFFFFF berada tidak jauh dari sini. Naiki #FFFFC0Kereta#FFFFFF dan ambil benda itu.
+QUEST_BOSSTRAIN_SPEAK_LORENZO Bicaralah dengan Lorenzo sebelum berangkat
+QUEST_BOSSTRAIN_CORE_DESC Drillbot telah dikalahkan.
+QUEST_BOSSTRAIN_INSPECT_WRECK Periksa bangkai kendaraan
+QUEST_BOSSTRAIN_GET_CORE Ambil #FFFFC0Gyro-Core#FFFFFF
+QUEST_BOSSTRAIN_CORE_RETRIVED Inti berhasil ditemukan. Kapal akhirnya bisa diperbaiki!
+QUEST_BOSSTRAIN_CORE_RETRIVED_ALTERNATE #FFFFC0Gyro-Core#FFFFFF berhasil ditemukan. Kapal akhirnya bisa diperbaiki!
+QUEST_BOSSTRAIN_INSERT_CORE Pasang #FFFFC0Gyro-Core#FFFFFF ke dalam #FFFFC0Kapal
 
 --------------------------------------------------------------------------
 
-QUEST_ENDGAME_TITLE One Last Ride
+QUEST_ENDGAME_TITLE Satu Perjalanan Terakhir
 
-QUEST_ENDGAME_SHIP_DESC Do Lorenzo a small favour while he handles the repairs.
-QUEST_ENDGAME_GOTO_SHIP Retrieve the #FFFFC0Critical Object#FFFFFF
-QUEST_ENDGAME_PICKUP_PHOTO Bring the #FFFFC0Photo#FFFFFF back to Lorenzo
+QUEST_ENDGAME_SHIP_DESC Bantu Lorenzo melakukan sedikit pekerjaan sementara dia menangani perbaikan.
+QUEST_ENDGAME_GOTO_SHIP Ambil #FFFFC0Benda Penting
+QUEST_ENDGAME_PICKUP_PHOTO Bawa kembali #FFFFC0Foto#FFFFFF kepada Lorenzo
 
-QUEST_ENGAME_GOODBYE_DESC The #FFFFC0Ship#FFFFFF is looking brand new and is ready to depart. Take some time to say goodbye.
-QUEST_ENGAME_GOODBYE_HUBERT Speak with Hubert
-QUEST_ENGAME_GOODBYE_PHAE Speak with Phae
+QUEST_ENGAME_GOODBYE_DESC #FFFFC0Kapal#FFFFFF kini tampak seperti baru dan siap berangkat. Luangkan waktu untuk berpamitan.
+QUEST_ENGAME_GOODBYE_HUBERT Bicaralah dengan Hubert
+QUEST_ENGAME_GOODBYE_PHAE Bicaralah dengan Phae
 
-QUEST_ENGAME_FINAL_DESC Lorenzo is ready when you are.
-QUEST_ENGAME_FINAL_DEPART Talk with Lorenzo to #FFFFC0Depart#FFFFFF
+QUEST_ENGAME_FINAL_DESC Lorenzo siap berangkat kapan pun kamu siap.
+QUEST_ENGAME_FINAL_DEPART Bicaralah dengan Lorenzo untuk #FFFFC0Berangkat#FFFFFF
 
 --------------------------------------------------------------------------
 
-QUEST_BUILDPLATFORM_DESC Placeholder Description For:
+QUEST_BUILDPLATFORM_DESC Deskripsi Sementara Untuk:
 
-QUEST_FARMER_MEET Meet Hubert at the entrance to the #FFFFC0Hideout.
-QUEST_FARMER_TALK Talk to Hubert
-QUEST_FARMER_LISTEN Listen to Hubert
-QUEST_LORENZO_TALK Talk to Lorenzo
-QUEST_LORENZO_LISTEN Listen to Lorenzo
-QUEST_TAKE_ITEM Take the item
-QUEST_STRANGER_TALK Talk to the stranger
-QUEST_STRANGER_LISTEN Listen to the stranger
+QUEST_FARMER_MEET Temui Hubert di pintu masuk #FFFFC0Persembunyian.
+QUEST_FARMER_TALK Bicaralah dengan Hubert
+QUEST_FARMER_LISTEN Dengarkan Hubert
+QUEST_LORENZO_TALK Bicaralah dengan Lorenzo
+QUEST_LORENZO_LISTEN Dengarkan Lorenzo
+QUEST_TAKE_ITEM Ambil barang
+QUEST_STRANGER_TALK Bicaralah dengan orang asing
+QUEST_STRANGER_LISTEN Dengarkan orang asing
 
-QUEST_FIND_LOCATION Find the location
+QUEST_FIND_LOCATION Temukan lokasi
 
-QUEST_PLAY_AUDIO_LOG Play the audio log
+QUEST_PLAY_AUDIO_LOG Putar rekaman audio
 
-QUEST_SHARED_DEFEAT_BOTS Defeat the bots
+QUEST_SHARED_DEFEAT_BOTS Kalahkan para bot
 
-DIALOG_NAME_FARMER GRUMPY FARMER
+DIALOG_NAME_FARMER PETANI PEMARAH
 DIALOG_NAME_LORENZO LORENZO
 DIALOG_NAME_MYSTERIOUS ????
 DIALOG_NAME_HUBERT HUBERT
 DIALOG_NAME_PHAE PHAE
-DIALOG_NAME_RECORDING RECORDING
-DIALOG_NAME_BUILDERQUEST_FARMER GRUMPY FARMER
-DIALOG_NAME_BUILDERQUEST_SCRAPPER SCRAP COLLECTOR
-DIALOG_NAME_MAINFRAME MAINFRAME
+DIALOG_NAME_RECORDING REKAMAN
+DIALOG_NAME_BUILDERQUEST_FARMER PETANI PEMARAH
+DIALOG_NAME_BUILDERQUEST_SCRAPPER PENGUMPUL RONGSOKAN
+DIALOG_NAME_MAINFRAME KOMPUTER UTAMA
 DIALOG_NAME_AXOBOT AXOBOT
 
 
 ---- Builder Quests in (order) -----
 --------------------------------------------------------------------------
 
-QUEST_SCRAPCAR_TITLE Your First Car
-QUEST_SCRAPCAR_DESC A car is every Mechanics most important mode of transportation. Stay a while and build your first one! 
-QUEST_SCRAPCAR_PLACE_ON_LIFT Place the Builder Guide on the Lift.
-QUEST_BUILDERGUIDE_LIFT Place your lift in the highlighted area.
-QUEST_SCRAPCAR_BUILD_00 Place blocks in the highlighted area. You can rotate blocks and parts by using %s.
-QUEST_SCRAPCAR_BUILD_01 Place blocks in the highlighted area. Hold and drag to place more blocks.
-QUEST_SCRAPCAR_BUILD_02 Place blocks in the highlighted area. Use %s and %s to move the lift up and down.
-QUEST_SCRAPCAR_BUILD_03 Place Bearings to make parts and blocks spin. The Mini Craftbot in the ship can help you craft Bearings.
-QUEST_SCRAPCAR_BUILD_04 Place blocks in the highlighted area.
-QUEST_SCRAPCAR_BUILD_05 Place Bearings so the wheels can spin.
-QUEST_SCRAPCAR_BUILD_06 Place Wheels on the Bearings.
-QUEST_SCRAPCAR_BUILD_07A Add a Driver's Seat. Rotate by pressing %s.
-QUEST_SCRAPCAR_BUILD_07B Connect the Driver's Seat to the Bearings using the Connect Tool. Change rotational direction on the Bearings with the Connect Tool.
-QUEST_SCRAPCAR_BUILD_08 Place and connect a Gas Engine to the Wheels and the Driver's Seat. Change the rotational direction on the left wheels using the Connect Tool.
-QUEST_SCRAPCAR_ADD_FUEL Add Gasoline to the Gas Engine. Gasoline can be found in ruins and later also be crafted from Crude Oil.
+QUEST_SCRAPCAR_TITLE Mobil Pertamamu
+QUEST_SCRAPCAR_DESC Mobil adalah sarana transportasi terpenting bagi setiap Mekanik. Luangkan waktu dan buat mobil pertamamu!
+QUEST_SCRAPCAR_PLACE_ON_LIFT Letakkan Panduan Pembangun di atas Lift.
+QUEST_BUILDERGUIDE_LIFT Letakkan Lift-mu di area yang disorot.
+QUEST_SCRAPCAR_BUILD_00 Letakkan balok di area yang disorot. Kamu bisa memutar balok dan komponen menggunakan %s.
+QUEST_SCRAPCAR_BUILD_01 Letakkan balok di area yang disorot. Tahan dan seret untuk meletakkan lebih banyak balok.
+QUEST_SCRAPCAR_BUILD_02 Letakkan balok di area yang disorot. Gunakan %s dan %s untuk menaikkan dan menurunkan Lift.
+QUEST_SCRAPCAR_BUILD_03 Pasang Bearing agar komponen dan balok bisa berputar. Mini Craftbot di dalam kapal bisa membantumu membuat Bearing.
+QUEST_SCRAPCAR_BUILD_04 Letakkan balok di area yang disorot.
+QUEST_SCRAPCAR_BUILD_05 Pasang Bearing agar roda bisa berputar.
+QUEST_SCRAPCAR_BUILD_06 Pasang Roda pada Bearing.
+QUEST_SCRAPCAR_BUILD_07A Tambahkan Kursi Pengemudi. Putar dengan menekan %s.
+QUEST_SCRAPCAR_BUILD_07B Hubungkan Kursi Pengemudi ke Bearing menggunakan Alat Penyambung. Ubah arah putaran Bearing menggunakan Alat Penyambung.
+QUEST_SCRAPCAR_BUILD_08 Pasang dan hubungkan Mesin Bensin ke Roda dan Kursi Pengemudi. Ubah arah putaran roda kiri menggunakan Alat Penyambung.
+QUEST_SCRAPCAR_ADD_FUEL Isi Mesin Bensin dengan Bensin. Bensin bisa ditemukan di reruntuhan dan nantinya juga bisa dibuat dari Minyak Mentah.
 
 --------------------------------------------------------------------------
 
-QUEST_ADVANCED_CAR_TITLE Your Nice Car
+QUEST_ADVANCED_CAR_TITLE Mobil Kerenmu
 QUEST_ADVANCED_CAR_DESC Build a nice car designed for exploration.
 
 --------------------------------------------------------------------------
