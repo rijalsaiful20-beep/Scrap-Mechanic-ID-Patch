@@ -1,104 +1,100 @@
 {
-	"list" : 
-	[
+	"list": [
 		{
-			"entries" : 
-			[
+			"entries": [
 				{
-					"audio" : "Dialog - NpcPhone",
-					"lines" : 
-					[
+					"audio": "Dialog - NpcPhone",
+					"lines": [
 						{
-							"duration" : 5.0,
-							"sound" : "hubert_q07_01_01",
-							"text" : "Howdy! Didja figure out them recorders? You did? What was on them?"
+							"duration": 5,
+							"sound": "hubert_q07_01_01",
+							"text": "Halo! Apa kau sudah berhasil memeriksa alat perekam itu? Sudah? Apa isi rekamannya?"
 						},
 						{
-							"duration" : 6.0,
-							"sound" : "hubert_q07_01_02",
-							"text" : "Uh-huh. Uh-huuuh. You don' say. Thunderation! You're tellin' me there's another Mechanic on this planet?"
+							"duration": 6,
+							"sound": "hubert_q07_01_02",
+							"text": "Hmm. Begitu rupanya. Kau tidak bilang begitu! Astaga! Jadi, kau bilang ada Mekanik lain di planet ini?"
 						},
 						{
-							"duration" : 7.0,
-							"sound" : "hubert_q07_01_03",
-							"text" : "If'n he's got through all that, he must be tougher than a week-old biscuit. I think I know where he might‘ve gone."
+							"duration": 7,
+							"sound": "hubert_q07_01_03",
+							"text": "Kalau dia berhasil melewati semua itu, berarti dia lebih tangguh daripada biskuit yang sudah seminggu! Sepertinya aku tahu ke mana dia mungkin pergi."
 						},
 						{
-							"duration" : 6.0,
-							"sound" : "hubert_q07_01_04",
-							"text" : "But I gotta warn you: if he’s gone where I reckon he has, then it’s someplace real dangerous."
+							"duration": 6,
+							"sound": "hubert_q07_01_04",
+							"text": "Tapi aku harus memperingatkanmu: kalau dia pergi ke tempat yang kuduga, tempat itu benar-benar berbahaya."
 						},
 						{
-							"duration" : 7.0,
-							"sound" : "hubert_q07_01_05",
-							"text" : "I'm talkin' about the ol’ Wonk Warehouse. But it's jus’ full of Tapebots and who knows what else."
+							"duration": 7,
+							"sound": "hubert_q07_01_05",
+							"text": "Maksudku Gudang Wonk lama. Tapi tempat itu dipenuhi Tapebot dan entah apa lagi."
 						},
 						{
-							"duration" : 6.0,
-							"sound" : "hubert_q07_01_06",
-							"text" : "They've been swarming in and out of it for days now. Whatever's in there is mighty important."
+							"duration": 6,
+							"sound": "hubert_q07_01_06",
+							"text": "Mereka sudah keluar-masuk tempat itu selama berhari-hari. Apa pun yang ada di dalam sana pasti sangat penting."
 						},
 						{
-							"duration" : 6.0,
-							"sound" : "hubert_q07_01_07",
-							"text" : "But also real dangerous. I wouldn't go anywhere near it, if I were you."
+							"duration": 6,
+							"sound": "hubert_q07_01_07",
+							"text": "Tapi juga sangat berbahaya. Kalau aku jadi kau, aku tidak akan mendekatinya."
 						},
 						{
-							"duration" : 6.0,
-							"sound" : "hubert_q07_01_08",
-							"text" : "If’n you’re going in there, that Sledgehammer and Spud Gun isn't gonna cut the mustard."
+							"duration": 6,
+							"sound": "hubert_q07_01_08",
+							"text": "Kalau kau mau masuk ke sana, Palu Godam dan Spud Gun saja tidak akan cukup."
 						},
 						{
-							"duration" : 7.0,
-							"sound" : "hubert_q07_01_09",
-							"text" : "You have to stock up on food an' a whole lotta spuds. You're gonna have to make it in there, too."
+							"duration": 7,
+							"sound": "hubert_q07_01_09",
+							"text": "Kau harus menimbun makanan dan banyak sekali kentang. Kau juga harus membuat persediaan sendiri di dalam sana."
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "hubert_q07_01_10",
-							"text" : "I might've somethin' to help with that. Hop on over, will you?"
+							"duration": 4,
+							"sound": "hubert_q07_01_10",
+							"text": "Sepertinya aku punya sesuatu yang bisa membantu. Mampirlah ke sini, ya?"
 						}
 					],
-					"name" : "Start",
-					"speaker" : "#{DIALOG_NAME_HUBERT}"
+					"name": "Start",
+					"speaker": "#{DIALOG_NAME_HUBERT}"
 				},
 				{
-					"audio" : "Dialog - Npc",
-					"lines" : 
-					[
+					"audio": "Dialog - Npc",
+					"lines": [
 						{
-							"duration" : 7.0,
-							"sound" : "hubert_q07_02_01",
-							"text" : "You sure I can't talk ya outta tryin' that Warehouse? Thunderation, Mechanic, that's crazy."
+							"duration": 7,
+							"sound": "hubert_q07_02_01",
+							"text": "Apa kau benar-benar tidak bisa kubujuk untuk membatalkan rencana masuk ke Gudang itu? Astaga, Mekanik, itu gila!"
 						},
 						{
-							"duration" : 5.0,
-							"sound" : "hubert_q07_02_02",
-							"text" : "Maybe the guy isn't even in there. You think about that? Maybe he's..."
+							"duration": 5,
+							"sound": "hubert_q07_02_02",
+							"text": "Bisa saja orang itu bahkan tidak ada di sana. Pernah terpikir begitu? Mungkin dia…"
 						},
 						{
-							"duration" : 7.0,
-							"sound" : "hubert_q07_02_03",
-							"text" : "Hey, don't look at me like that. I'm just tryin' ta keep ya safe. Least I can do after all you done for us."
+							"duration": 7,
+							"sound": "hubert_q07_02_03",
+							"text": "Hei, jangan menatapku seperti itu. Aku hanya berusaha menjagamu tetap aman. Itu setidaknya yang bisa kulakukan setelah semua bantuanmu kepada kami."
 						},
 						{
-							"duration" : 6.0,
-							"sound" : "hubert_q07_02_04",
-							"text" : "Here. One of the guys had a spare key to the Warehouse. That should get you in real easy."
+							"duration": 6,
+							"sound": "hubert_q07_02_04",
+							"text": "Ini. Salah satu orang di sini punya kunci cadangan Gudang. Dengan itu, kau bisa masuk dengan mudah."
 						},
 						{
-							"duration" : 5.0,
-							"sound" : "hubert_q07_02_05",
-							"text" : "Just…take care of yourself out there, you hear? We can’t afford to lose you."
+							"duration": 5,
+							"sound": "hubert_q07_02_05",
+							"text": "Pokoknya… jaga dirimu baik-baik di luar sana, ya? Kami tidak sanggup kehilanganmu."
 						}
 					],
-					"name" : "GetKey",
-					"speaker" : "#{DIALOG_NAME_HUBERT}"
+					"name": "GetKey",
+					"speaker": "#{DIALOG_NAME_HUBERT}"
 				}
 			],
-			"speaker" : "#{DIALOG_NAME_HUBERT}",
-			"title" : "The Warehouse",
-			"uuid" : "4753c0b3-dd4e-44a6-b5e6-5d4b8a511da9"
+			"speaker": "#{DIALOG_NAME_HUBERT}",
+			"title": "Gudang Wonk",
+			"uuid": "4753c0b3-dd4e-44a6-b5e6-5d4b8a511da9"
 		}
 	]
 }
