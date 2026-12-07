@@ -1,184 +1,176 @@
 {
-	"list" : 
-	[
+	"list": [
 		{
-			"entries" : 
-			[
+			"entries": [
 				{
-					"audio" : "Dialog - NpcPhone",
-					"lines" : 
-					[
+					"audio": "Dialog - NpcPhone",
+					"lines": [
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_q16_01_01",
-							"text" : "Well I’ll be a dolly’s uncle. The elevator’s stuck."
+							"duration": 3,
+							"sound": "lorenzo_q16_01_01",
+							"text": "Astaga, tak kusangka. Lift-nya macet."
 						},
 						{
-							"duration" : 5.0,
-							"sound" : "lorenzo_q16_01_02",
-							"text" : "There’s somethin’ in the shaft. It’s HUGE and sufferin’ sprocket, it stinks!"
+							"duration": 5,
+							"sound": "lorenzo_q16_01_02",
+							"text": "Ada sesuatu di dalam lubang lift. BESAR sekali dan, demi roda gigi, baunya busuk!"
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "lorenzo_q16_01_03",
-							"text" : "You gotta get outta there, hotshot. I’ll force the doors."
+							"duration": 4,
+							"sound": "lorenzo_q16_01_03",
+							"text": "Kamu harus segera keluar dari sana, jagoan. Akan kubuka paksa pintunya."
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "lorenzo_q16_01_04",
-							"text" : "Looks like you’re on an interim floor. Looks like maintenance or somethin’."
+							"duration": 4,
+							"sound": "lorenzo_q16_01_04",
+							"text": "Sepertinya kamu berada di lantai perantara. Mungkin area pemeliharaan atau semacamnya."
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "lorenzo_q16_01_05",
-							"text" : "Get out there, unclog the shaft, okay? We can’t go down otherwise."
+							"duration": 4,
+							"sound": "lorenzo_q16_01_05",
+							"text": "Keluar dan singkirkan penyumbat di lubang lift itu, oke? Kalau tidak, kita tak bisa turun."
 						}
 					],
-					"name" : "ElevatorStuck",
-					"speaker" : "#{DIALOG_NAME_LORENZO}"
+					"name": "ElevatorStuck",
+					"speaker": "#{DIALOG_NAME_LORENZO}"
 				},
 				{
-					"audio" : "Dialog - NpcPhone",
-					"lines" : 
-					[
+					"audio": "Dialog - NpcPhone",
+					"lines": [
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_q16_02_01",
-							"text" : "Lob my lugnuts, it’s that Trashbot again!"
+							"duration": 3,
+							"sound": "lorenzo_q16_02_01",
+							"text": "Demi baut-bautku, itu Trashbot lagi!"
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_q16_02_02",
-							"text" : "I’d recognize that stench anywhere!"
+							"duration": 3,
+							"sound": "lorenzo_q16_02_02",
+							"text": "Aku bisa mengenali bau busuk itu di mana saja!"
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "lorenzo_q16_02_03",
-							"text" : "Scrap’im up, hotshot! You show that clanker what for, Lorenzo style!"
+							"duration": 4,
+							"sound": "lorenzo_q16_02_03",
+							"text": "Hajar dia, jagoan! Tunjukkan siapa yang berkuasa pada Clanker itu, gaya Lorenzo!"
 						}
 					],
-					"name" : "LorenzoTrashbotReaction",
-					"speaker" : "#{DIALOG_NAME_LORENZO}"
+					"name": "LorenzoTrashbotReaction",
+					"speaker": "#{DIALOG_NAME_LORENZO}"
 				},
 				{
-					"audio" : "Dialog - NpcPhone",
-					"lines" : 
-					[
+					"audio": "Dialog - NpcPhone",
+					"lines": [
 						{
-							"duration" : 5.0,
-							"sound" : "lorenzo_q16_03_01",
-							"text" : "Suffering sprockets, hotshot, is it done? I could hear the fight all the way up here."
+							"duration": 5,
+							"sound": "lorenzo_q16_03_01",
+							"text": "Demi roda gigi, jagoan, sudah selesai? Aku bisa mendengar pertarungan itu sampai ke sini."
 						},
 						{
-							"duration" : 2.0,
-							"sound" : "lorenzo_q16_03_02",
-							"text" : "It’s gone? Mother o’ mallets, it’s gone!"
+							"duration": 2,
+							"sound": "lorenzo_q16_03_02",
+							"text": "Sudah lenyap? Astaga, palu-palu, benar-benar lenyap!"
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "lorenzo_q16_03_03",
-							"text" : "Wonder how it ended up here. Last we saw it, it was on top of the Warehouse."
+							"duration": 4,
+							"sound": "lorenzo_q16_03_03",
+							"text": "Penasaran bagaimana dia bisa sampai di sini. Terakhir kali kita melihatnya, dia berada di atas Warehouse."
 						},
 						{
-							"duration" : 2.0,
-							"sound" : "lorenzo_q16_03_04",
-							"text" : "Now that’s a headscratcher, hotshot."
+							"duration": 2,
+							"sound": "lorenzo_q16_03_04",
+							"text": "Itu benar-benar bikin penasaran, jagoan."
 						},
 						{
-							"duration" : 6.0,
-							"sound" : "lorenzo_q16_03_05",
-							"text" : "But hey, look at the bright side: all that fightin’ musta knocked the piled trash loose. We can take the elevator again."
+							"duration": 6,
+							"sound": "lorenzo_q16_03_05",
+							"text": "Tapi lihat sisi baiknya: pertarungan tadi pasti membuat tumpukan sampahnya berantakan. Sekarang kita bisa memakai lift lagi."
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "lorenzo_q16_03_06",
-							"text" : "Don’t stop, hotshot. We’re close. I can feel it in my guts. Keep goin’!"
+							"duration": 4,
+							"sound": "lorenzo_q16_03_06",
+							"text": "Jangan berhenti, jagoan. Kita sudah dekat. Aku bisa merasakannya sampai ke dalam perutku. Teruskan!"
 						}
-
 					],
-					"name" : "LorenzoTrashbotDefeated",
-					"speaker" : "#{DIALOG_NAME_LORENZO}"
+					"name": "LorenzoTrashbotDefeated",
+					"speaker": "#{DIALOG_NAME_LORENZO}"
 				}
 			],
-			"speaker" : "#{DIALOG_NAME_LORENZO}",
-			"title" : "The Stench",
-			"uuid" : "92dc1cc9-4f97-4e51-b57c-6cdb87f3495e"
+			"speaker": "#{DIALOG_NAME_LORENZO}",
+			"title": "Bau Busuk",
+			"uuid": "92dc1cc9-4f97-4e51-b57c-6cdb87f3495e"
 		},
 		{
-		"entries" : 
-			[
+			"entries": [
 				{
-					"audio" : "Dialog - NpcPhone",
-					"lines" : 
-					[
+					"audio": "Dialog - NpcPhone",
+					"lines": [
 						{
-							"duration" : 3.0,
-							"sound" : "hubert_q17_01_01",
-							"text" : "I been thinkin’. About how that trashbot ended up there."
+							"duration": 3,
+							"sound": "hubert_q17_01_01",
+							"text": "Aku sedang memikirkan bagaimana Trashbot itu bisa sampai di sana."
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "hubert_q17_01_02",
-							"text" : "Could be it dragged itself to a repair station, where rogue clankers put it back together."
+							"duration": 4,
+							"sound": "hubert_q17_01_02",
+							"text": "Mungkin dia menyeret dirinya ke stasiun perbaikan, tempat para Clanker liar memperbaikinya."
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "hubert_q17_01_03",
-							"text" : "Was probably fixin’ to get its revenge, until you blew up the Warehouse."
+							"duration": 4,
+							"sound": "hubert_q17_01_03",
+							"text": "Mungkin dia sedang bersiap membalas dendam, sampai kamu meledakkan Warehouse."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "hubert_q17_01_04",
-							"text" : "Which caused a minor earthquake that trapped it down here."
+							"duration": 3,
+							"sound": "hubert_q17_01_04",
+							"text": "Ledakan itu menyebabkan gempa kecil yang membuatnya terjebak di bawah sini."
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "hubert_q17_01_05",
-							"text" : "Stuck with no power, left to stew in its hate, plottin’ its revenge."
+							"duration": 4,
+							"sound": "hubert_q17_01_05",
+							"text": "Terjebak tanpa daya, membusuk bersama kebenciannya sambil merencanakan balas dendam."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "hubert_q17_01_06",
-							"text" : "Then, of course, you came in and that was that."
+							"duration": 3,
+							"sound": "hubert_q17_01_06",
+							"text": "Lalu, tentu saja, kamu datang dan semuanya berakhir."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "hubert_q17_01_07",
-							"text" : "Then again, I’m jes’ guessin’. Coulda been anythin’ really."
+							"duration": 3,
+							"sound": "hubert_q17_01_07",
+							"text": "Tapi sekali lagi, aku cuma menebak. Bisa saja kejadiannya berbeda."
 						},
 						{
-							"duration" : 2.0,
-							"sound" : "hubert_q17_01_08",
-							"text" : "Unless it wasn’t…"
+							"duration": 2,
+							"sound": "hubert_q17_01_08",
+							"text": "Kecuali kalau ternyata bukan begitu..."
 						},
 						{
-							"duration" : 2.0,
-							"sound" : "hubert_q17_01_09",
-							"text" : "Shucks, I’m just kiddin"
+							"duration": 2,
+							"sound": "hubert_q17_01_09",
+							"text": "Ah, aku cuma bercanda."
 						},
 						{
-							"duration" : 2.0,
-							"sound" : "hubert_q17_01_10",
-							"text" : "Or am I?"
+							"duration": 2,
+							"sound": "hubert_q17_01_10",
+							"text": "Atau jangan-jangan tidak?"
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "hubert_q17_01_11",
-							"text" : "Anyway, no reason mullin’ over rotten beets."
+							"duration": 3,
+							"sound": "hubert_q17_01_11",
+							"text": "Sudahlah, tak ada gunanya memikirkan bit busuk."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "hubert_q17_01_12",
-							"text" : "Let's keep filling that vault so we can go deeper in to the mine!"
+							"duration": 3,
+							"sound": "hubert_q17_01_12",
+							"text": "Ayo terus isi brankas itu supaya kita bisa turun lebih dalam ke tambang!"
 						}
 					],
-					"name" : "HubertScrapyardComplete",
-					"speaker" : "#{DIALOG_NAME_LORENZO}"
+					"name": "HubertScrapyardComplete",
+					"speaker": "#{DIALOG_NAME_LORENZO}"
 				}
 			],
-			"speaker" : "#{DIALOG_NAME_HUBERT}",
-			"title" : "The Stench",
-			"uuid" : "1b39d99b-e9ab-4311-9c6a-279e30bb1b87"
+			"speaker": "#{DIALOG_NAME_HUBERT}",
+			"title": "Bau Busuk",
+			"uuid": "1b39d99b-e9ab-4311-9c6a-279e30bb1b87"
 		}
 	]
 }
