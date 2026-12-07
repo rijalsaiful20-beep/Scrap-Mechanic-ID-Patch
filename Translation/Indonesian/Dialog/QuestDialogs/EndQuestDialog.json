@@ -1,167 +1,162 @@
 {
-	"list" : 
-	[
+	"list": [
 		{
-			"entries" : 
-			[
+			"entries": [
 				{
-					"audio" : "Dialog - Npc",
-					"lines" : 
-					[
+					"audio": "Dialog - Npc",
+					"lines": [
 						{
-							"duration" : 4.0,
-							"sound" : "lorenzo_q20_01_01",
-							"text" : "Whoa, look at this baby. That’s a class-S gyro-core right there, hotshot."
+							"duration": 4,
+							"sound": "lorenzo_q20_01_01",
+							"text": "Wah, lihat benda ini! Ini gyro-core kelas S, jagoan."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_q20_01_02",
-							"text" : "Soon as I install it on the ship, that baby’s gonna take us places."
+							"duration": 3,
+							"sound": "lorenzo_q20_01_02",
+							"text": "Begitu kupasang di kapal, benda ini akan membawa kita menjelajahi berbagai tempat."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_q20_01_03",
-							"text" : "I’m just uh, missing a uh…critical piece."
+							"duration": 3,
+							"sound": "lorenzo_q20_01_03",
+							"text": "Hanya saja, aku masih kekurangan satu… komponen penting."
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "lorenzo_q20_01_04",
-							"text" : "Not like, engine critical or systems critical but like…to me, you get me?"
+							"duration": 4,
+							"sound": "lorenzo_q20_01_04",
+							"text": "Bukan komponen penting untuk mesin atau sistem kapal, tapi… penting buatku, kau paham?"
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_q20_01_05",
-							"text" : "I know it’s a tall ask, what with everything you did already."
+							"duration": 3,
+							"sound": "lorenzo_q20_01_05",
+							"text": "Aku tahu permintaan ini cukup berat, apalagi setelah semua yang sudah kau lakukan."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_q20_01_06",
-							"text" : "But I swear: you do this one thing and we’re golden, okay?"
+							"duration": 3,
+							"sound": "lorenzo_q20_01_06",
+							"text": "Tapi aku janji, kalau kau melakukan satu hal ini, semuanya akan beres."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_q20_01_07",
-							"text" : "Ain’t never askin’ you for nuthin’ again, swear on my wrench."
+							"duration": 3,
+							"sound": "lorenzo_q20_01_07",
+							"text": "Aku bersumpah demi kunci pasku, setelah ini aku tidak akan meminta apa-apa lagi darimu."
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "lorenzo_q20_01_08",
-							"text" : "You’ll do it! Aw man, hotshot, I knew I could count on you paisan!"
+							"duration": 4,
+							"sound": "lorenzo_q20_01_08",
+							"text": "Kau bersedia! Wah, jagoan, aku tahu aku bisa mengandalkanmu, kawan!"
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_q20_01_09",
-							"text" : "Okay, so, back on my ship, I got this uh…"
+							"duration": 3,
+							"sound": "lorenzo_q20_01_09",
+							"text": "Jadi begini, di kapalku ada benda…"
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "lorenzo_q20_01_10",
-							"text" : "You know what? I’ll jes’ mark on your map. You’ll know it when you see it."
+							"duration": 4,
+							"sound": "lorenzo_q20_01_10",
+							"text": "Ah, begini saja. Akan kutandai di petamu. Kau pasti tahu saat melihatnya."
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "lorenzo_q20_01_11",
-							"text" : "I’ll handle all the repairs here and the core, alright? You just get the thing."
+							"duration": 4,
+							"sound": "lorenzo_q20_01_11",
+							"text": "Biar aku yang mengurus semua perbaikan dan memasang inti ini, ya? Kau cukup ambil benda itu."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_q20_01_12",
-							"text" : "So go on, I’m countin’ on ya!"
+							"duration": 3,
+							"sound": "lorenzo_q20_01_12",
+							"text": "Ayo, aku mengandalkanmu!"
 						}
 					],
-					"name" : "GyroCoreInstall",
-					"speaker" : "#{DIALOG_NAME_LORENZO}"
+					"name": "GyroCoreInstall",
+					"speaker": "#{DIALOG_NAME_LORENZO}"
 				},
 				{
-					"audio" : "Dialog - Npc",
-					"lines" : 
-					[
+					"audio": "Dialog - Npc",
+					"lines": [
 						{
-							"duration" : 4.0,
-							"sound" : "lorenzo_q20_02_01",
-							"text" : "Whoa! You got it already? Talk about lightning fast, huh?"
+							"duration": 4,
+							"sound": "lorenzo_q20_02_01",
+							"text": "Wah! Kau sudah mendapatkannya? Cepat sekali, ya!"
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "lorenzo_q20_02_02",
-							"text" : "Thanks for the picture. I mislaid all my backups a while ago."
+							"duration": 4,
+							"sound": "lorenzo_q20_02_02",
+							"text": "Terima kasih atas gambarnya. Aku sudah lama kehilangan semua salinan cadanganku."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_q20_02_03",
-							"text" : "If I’d lost it, Ma’d tan my hide, you get me?"
+							"duration": 3,
+							"sound": "lorenzo_q20_02_03",
+							"text": "Kalau sampai hilang, ibuku pasti akan menghajarku. Kau mengerti, kan?"
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_q20_02_04",
-							"text" : "Okay, I got everything I need."
+							"duration": 3,
+							"sound": "lorenzo_q20_02_04",
+							"text": "Oke, sekarang aku sudah punya semua yang kubutuhkan."
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "lorenzo_q20_02_05",
-							"text" : "This baby’s now good and spaceworthy. We can blast off whenever you want."
+							"duration": 4,
+							"sound": "lorenzo_q20_02_05",
+							"text": "Kapal ini sekarang sudah siap menjelajah luar angkasa. Kita bisa berangkat kapan pun kau mau."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_q20_02_06",
-							"text" : "Why don’t you take a breather? You deserve it."
+							"duration": 3,
+							"sound": "lorenzo_q20_02_06",
+							"text": "Bagaimana kalau kau beristirahat sebentar? Kau pantas mendapatkannya."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_q20_02_07",
-							"text" : "We’ll go when you’re ready, huh?"
+							"duration": 3,
+							"sound": "lorenzo_q20_02_07",
+							"text": "Kita berangkat saat kau sudah siap, ya?"
 						}
 					],
-					"name" : "LorenzosPhoto",
-					"speaker" : "#{DIALOG_NAME_LORENZO}"
+					"name": "LorenzosPhoto",
+					"speaker": "#{DIALOG_NAME_LORENZO}"
 				},
 				{
-					"audio" : "Dialog - Npc",
-					"lines" : 
-					[
+					"audio": "Dialog - Npc",
+					"lines": [
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_q20_05_01",
-							"text" : "I was thinking about all that: blastin’ off from here, takin’ on the galaxy."
+							"duration": 3,
+							"sound": "lorenzo_q20_05_01",
+							"text": "Aku memikirkan semua ini: meninggalkan tempat ini dan menjelajahi galaksi."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_q20_05_02",
-							"text" : "An’ I thought ‘ain’t that a load of busted springs."
+							"duration": 3,
+							"sound": "lorenzo_q20_05_02",
+							"text": "Lalu aku berpikir, bukankah itu terdengar seperti mimpi yang mustahil?"
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_q20_05_03",
-							"text" : "Fugged about the galaxy, hotshot. You can take on the universe."
+							"duration": 3,
+							"sound": "lorenzo_q20_05_03",
+							"text": "Lupakan soal galaksi, jagoan. Kau bahkan bisa menaklukkan seluruh alam semesta."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_q20_05_04",
-							"text" : "I mean, if they’d told me about you and what you could do?"
+							"duration": 3,
+							"sound": "lorenzo_q20_05_04",
+							"text": "Maksudku, kalau ada yang memberitahuku tentang dirimu dan kemampuanmu…"
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_q20_05_05",
-							"text" : "Man, I wouldn’t believe them. But here we are, eh? Wild and free."
+							"duration": 3,
+							"sound": "lorenzo_q20_05_05",
+							"text": "Wah, aku pasti tidak akan percaya. Tapi lihatlah kita sekarang, bebas tanpa batas!"
 						},
 						{
-							"duration" : 2.0,
-							"sound" : "lorenzo_q20_05_06",
-							"text" : "And we owe it all to you."
+							"duration": 2,
+							"sound": "lorenzo_q20_05_06",
+							"text": "Dan semua ini berkat dirimu."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_q20_05_07",
-							"text" : "So how ‘bout it, hotshot? You ready to blow this joint?"
+							"duration": 3,
+							"sound": "lorenzo_q20_05_07",
+							"text": "Jadi bagaimana, jagoan? Siap meninggalkan tempat ini?"
 						}
 					],
-					"name" : "LorenzoBlastoff",
-					"speaker" : "#{DIALOG_NAME_LORENZO}"
+					"name": "LorenzoBlastoff",
+					"speaker": "#{DIALOG_NAME_LORENZO}"
 				}
 			],
-			"speaker" : "#{DIALOG_NAME_LORENZO}",
-			"title" : "Blast off",
-			"uuid" : "ade05e9a-2460-4a0a-8d1e-5835bd16537f"
+			"speaker": "#{DIALOG_NAME_LORENZO}",
+			"title": "Lepas Landas",
+			"uuid": "ade05e9a-2460-4a0a-8d1e-5835bd16537f"
 		}
 	]
 }
