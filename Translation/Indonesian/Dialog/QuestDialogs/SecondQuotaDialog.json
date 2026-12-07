@@ -1,357 +1,347 @@
 {
-	"list" : 
-	[
+	"list": [
 		{
-			"entries" : 
-			[
+			"entries": [
 				{
-					"audio" : "Dialog - Npc",
-					"lines" : 
-					[
+					"audio": "Dialog - Npc",
+					"lines": [
 						{
-							"duration" : 5.0,
-							"sound" : "lorenzo_q15_02_01",
-							"text" : "Alright, hotshot, if those floor plans we found are right, you should be past the bedrock."
+							"duration": 5,
+							"sound": "lorenzo_q15_02_01",
+							"text": "Baiklah, jagoan. Kalau denah lantai yang kita temukan benar, seharusnya kamu sudah melewati lapisan batuan dasar."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_q15_02_02",
-							"text" : "So I got good news and bad news. Which’d you want first?"
+							"duration": 3,
+							"sound": "lorenzo_q15_02_02",
+							"text": "Jadi, ada kabar baik dan kabar buruk. Kamu mau dengar yang mana dulu?"
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_q15_02_03",
-							"text" : "You know what? I’ll give you both at the same time."
+							"duration": 3,
+							"sound": "lorenzo_q15_02_03",
+							"text": "Tahu tidak? Akan kuberikan keduanya sekaligus."
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "lorenzo_q15_02_04",
-							"text" : "So the gyro-core signature’s gotten deeper, somehow. Not sure how that’s happening."
+							"duration": 4,
+							"sound": "lorenzo_q15_02_04",
+							"text": "Entah bagaimana, sinyal gyro-core ternyata berada lebih dalam. Aku juga tidak tahu bagaimana itu bisa terjadi."
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "lorenzo_q15_02_05",
-							"text" : "Could be detector’s on the fritz. They don’t make that stuff like they used to."
+							"duration": 4,
+							"sound": "lorenzo_q15_02_05",
+							"text": "Mungkin detektornya rusak. Barang-barang seperti itu sudah tidak dibuat sebagus dulu."
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "lorenzo_q15_02_06",
-							"text" : "That means you gotta keep going down. But the entire strata is waaaay softer."
+							"duration": 4,
+							"sound": "lorenzo_q15_02_06",
+							"text": "Artinya kamu harus terus turun. Tapi seluruh lapisan tanahnya jauh lebih lunak."
 						},
 						{
-							"duration" : 5.0,
-							"sound" : "lorenzo_q15_02_07",
-							"text" : "It’s still pretty rough in places, but you ought to get through it with some elbow grease."
+							"duration": 5,
+							"sound": "lorenzo_q15_02_07",
+							"text": "Di beberapa tempat memang masih cukup keras, tapi seharusnya bisa kamu tembus dengan sedikit usaha."
 						},
 						{
-							"duration" : 2.0,
-							"sound" : "lorenzo_q15_02_08",
-							"text" : "Or waaaay more drills!"
+							"duration": 2,
+							"sound": "lorenzo_q15_02_08",
+							"text": "Atau dengan jauh lebih banyak bor!"
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_q15_02_09",
-							"text" : "Just make sure to hit that quota. It's our only ticket down."
+							"duration": 3,
+							"sound": "lorenzo_q15_02_09",
+							"text": "Pastikan saja kuotanya tercapai. Itu satu-satunya jalan kita untuk turun."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_q15_02_10",
-							"text" : "You can do it, hotshot. We’re all countin’ on ya."
+							"duration": 3,
+							"sound": "lorenzo_q15_02_10",
+							"text": "Kamu pasti bisa, jagoan. Kami semua mengandalkanmu."
 						},
 						{
-							"duration" : 2.0,
-							"sound" : "lorenzo_q15_02_11",
-							"text" : "Lorenzo out."
+							"duration": 2,
+							"sound": "lorenzo_q15_02_11",
+							"text": "Lorenzo selesai."
 						}
 					],
-					"name" : "LorenzoSecondQuotaStart",
-					"speaker" : "#{DIALOG_NAME_LORENZO}"
+					"name": "LorenzoSecondQuotaStart",
+					"speaker": "#{DIALOG_NAME_LORENZO}"
 				},
 				{
-					"audio" : "Dialog - NpcPhone",
-					"lines" : 
-					[
+					"audio": "Dialog - NpcPhone",
+					"lines": [
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_q15_04_01",
-							"text" : "Hey, hotshot, listen, I-"
+							"duration": 3,
+							"sound": "lorenzo_q15_04_01",
+							"text": "Hei, jagoan, dengar, aku—"
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_q15_04_02",
-							"text" : "*Retches*"
+							"duration": 3,
+							"sound": "lorenzo_q15_04_02",
+							"text": "*Muntah*"
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_q15_04_03",
-							"text" : "I think you hit a sulfur pocket or sumthin’."
+							"duration": 3,
+							"sound": "lorenzo_q15_04_03",
+							"text": "Kurasa kamu menemukan kantong belerang atau semacamnya."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_q15_04_04",
-							"text" : "Vents are bringing up this awful smell and-"
+							"duration": 3,
+							"sound": "lorenzo_q15_04_04",
+							"text": "Ventilasi membawa bau busuk ini ke atas dan—"
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "lorenzo_q15_04_05",
-							"text" : "I tried to breathe through my mouth alone but then I’m tastin’ it!"
+							"duration": 4,
+							"sound": "lorenzo_q15_04_05",
+							"text": "Aku mencoba bernapas lewat mulut saja, tapi malah bisa merasakannya!"
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "lorenzo_q15_04_06",
-							"text" : "Loose my lugnuts, I don’t know what’s down there hotshot, but it reeks."
+							"duration": 4,
+							"sound": "lorenzo_q15_04_06",
+							"text": "Demi baut-bautku, aku tidak tahu apa yang ada di bawah sana, jagoan, tapi baunya luar biasa busuk."
 						},
 						{
-							"duration" : 5.0,
-							"sound" : "lorenzo_q15_04_07",
-							"text" : "Like a tanker of rotten woc’s milk dropped on a pile of rotten pizza burgers."
+							"duration": 5,
+							"sound": "lorenzo_q15_04_07",
+							"text": "Seperti satu tangki susu Woc basi yang ditumpahkan ke atas tumpukan burger pizza busuk."
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "lorenzo_q15_04_08",
-							"text" : "Then left inna sun by some rotten broccoli and pineapple peels."
+							"duration": 4,
+							"sound": "lorenzo_q15_04_08",
+							"text": "Lalu dibiarkan di bawah matahari bersama brokoli busuk dan kulit nanas."
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "lorenzo_q15_04_09",
-							"text" : "Before dropping a mountain of outta date pizza burgers on top!"
+							"duration": 4,
+							"sound": "lorenzo_q15_04_09",
+							"text": "Sebelum ditimpa segunung burger pizza kedaluwarsa!"
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_q15_04_10",
-							"text" : "But the worst part is…I think I know this smell."
+							"duration": 3,
+							"sound": "lorenzo_q15_04_10",
+							"text": "Tapi yang paling parah... sepertinya aku mengenali bau ini."
 						},
 						{
-							"duration" : 2.0,
-							"sound" : "lorenzo_q15_04_11",
-							"text" : "*Retches*"
+							"duration": 2,
+							"sound": "lorenzo_q15_04_11",
+							"text": "*Muntah*"
 						},
 						{
-							"duration" : 2.0,
-							"sound" : "lorenzo_q15_04_12",
-							"text" : "Sorry, hotshot. I gotta go."
+							"duration": 2,
+							"sound": "lorenzo_q15_04_12",
+							"text": "Maaf, jagoan. Aku harus pergi."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_q15_04_13",
-							"text" : "*Retches and gags*"
+							"duration": 3,
+							"sound": "lorenzo_q15_04_13",
+							"text": "*Muntah dan tersedak*"
 						}
 					],
-					"name" : "LorenzoSecondQuotaHalfway",
-					"speaker" : "#{DIALOG_NAME_LORENZO}"
+					"name": "LorenzoSecondQuotaHalfway",
+					"speaker": "#{DIALOG_NAME_LORENZO}"
 				},
 				{
-					"audio" : "Dialog - NpcPhone",
-					"lines" : 
-					[
+					"audio": "Dialog - NpcPhone",
+					"lines": [
 						{
-							"duration" : 4.0,
-							"sound" : "lorenzo_q18_01_01",
-							"text" : "Grease my gear, hotshot, you got the quota already? Color me impressed!"
+							"duration": 4,
+							"sound": "lorenzo_q18_01_01",
+							"text": "Demi roda gigiku, jagoan, kuotanya sudah selesai? Aku benar-benar kagum!"
 						},
 						{
-							"duration" : 6.0,
-							"sound" : "lorenzo_q18_01_02",
-							"text" : "I'm getting a pretty big reading from the floor below. There's somethin' big running down there..."
+							"duration": 6,
+							"sound": "lorenzo_q18_01_02",
+							"text": "Aku mendapat pembacaan sinyal yang cukup besar dari lantai di bawahmu. Ada sesuatu yang besar beroperasi di sana..."
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "lorenzo_q18_01_03",
-							"text" : "It's gotta be that whatchacallit Wonk station Phae was talkin' about."
+							"duration": 4,
+							"sound": "lorenzo_q18_01_03",
+							"text": "Pasti itu stasiun Wonk yang dibicarakan Phae."
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "lorenzo_q18_01_04",
-							"text" : "I say we check it out. But keep your eyes peeled. If it's anythin' like the last one..."
+							"duration": 4,
+							"sound": "lorenzo_q18_01_04",
+							"text": "Menurutku kita harus memeriksanya. Tapi tetap waspada. Kalau tempat itu seperti yang sebelumnya..."
 						},
 						{
-							"duration" : 2.0,
-							"sound" : "lorenzo_q18_01_05",
-							"text" : "Just be careful hotshot."
+							"duration": 2,
+							"sound": "lorenzo_q18_01_05",
+							"text": "Hati-hati, jagoan."
 						}
 					],
-					"name" : "LorenzoStartStation2",
-					"speaker" : "#{DIALOG_NAME_LORENZO}"
+					"name": "LorenzoStartStation2",
+					"speaker": "#{DIALOG_NAME_LORENZO}"
 				}
 			],
-			"speaker" : "#{DIALOG_NAME_LORENZO}",
-			"title" : "The Quota 2",
-			"uuid" : "6eae4965-fc9d-4fcd-beba-5dd0af7eec68"
+			"speaker": "#{DIALOG_NAME_LORENZO}",
+			"title": "Kuota Kedua",
+			"uuid": "6eae4965-fc9d-4fcd-beba-5dd0af7eec68"
 		},
 		{
-			"entries" : 
-			[
+			"entries": [
 				{
-					"audio" : "Dialog - NpcPhone",
-					"lines" : 
-					[
+					"audio": "Dialog - NpcPhone",
+					"lines": [
 						{
-							"duration" : 2.0,
-							"sound" : "hubert_q14_03_01",
-							"text" : "Hello? Mechanic? You there?"
+							"duration": 2,
+							"sound": "hubert_q14_03_01",
+							"text": "Halo? Mekanik? Kamu di sana?"
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "hubert_q14_03_02",
-							"text" : "Lorenzo’s been bellyachin’ about a stink coming up from down there."
+							"duration": 4,
+							"sound": "hubert_q14_03_02",
+							"text": "Lorenzo terus mengeluh soal bau busuk yang muncul dari bawah sana."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "hubert_q14_03_03",
-							"text" : "Bet he ain’t never had to stir a compost heap, yes sir."
+							"duration": 3,
+							"sound": "hubert_q14_03_03",
+							"text": "Kurasa dia belum pernah mengaduk tumpukan kompos, ya."
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "hubert_q14_03_04",
-							"text" : "I was thinkin’ about how Lorenzo said there’s a long way to go, but…"
+							"duration": 4,
+							"sound": "hubert_q14_03_04",
+							"text": "Aku sedang memikirkan ucapan Lorenzo bahwa perjalanan kita masih panjang, tapi..."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "hubert_q14_03_05",
-							"text" : "We’re getting out soon, right? This is just the end of the beginnin’?"
+							"duration": 3,
+							"sound": "hubert_q14_03_05",
+							"text": "Kita akan segera keluar, kan? Ini baru akhir dari permulaan?"
 						},
 						{
-							"duration" : 2.0,
-							"sound" : "hubert_q14_03_06",
-							"text" : "But you gotta dig for it so…"
+							"duration": 2,
+							"sound": "hubert_q14_03_06",
+							"text": "Tapi kamu harus menggali untuk mencapainya, jadi..."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "hubert_q14_03_07",
-							"text" : "Mechanic! This.. is.. the.. diginning!"
+							"duration": 3,
+							"sound": "hubert_q14_03_07",
+							"text": "Mekanik! Inilah... permulaan... penggalian!"
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "hubert_q14_03_08",
-							"text" : "You get it? Beginning and digging in one… *laughs*"
+							"duration": 3,
+							"sound": "hubert_q14_03_08",
+							"text": "Mengerti? Gabungan dari permulaan dan menggali... *tertawa*"
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "hubert_q14_03_09",
-							"text" : "Maybe it’ll sound better with some music behind it."
+							"duration": 3,
+							"sound": "hubert_q14_03_09",
+							"text": "Mungkin akan terdengar lebih bagus kalau diiringi musik."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "hubert_q14_03_10",
-							"text" : "Alright, Lorenzo’s retchin’. I’ll call you back."
+							"duration": 3,
+							"sound": "hubert_q14_03_10",
+							"text": "Baiklah, Lorenzo sedang muntah-muntah. Nanti kutelepon lagi."
 						}
 					],
-					"name" : "HubertSecondQuotaDigging",
-					"speaker" : "#{DIALOG_NAME_HUBERT}"
+					"name": "HubertSecondQuotaDigging",
+					"speaker": "#{DIALOG_NAME_HUBERT}"
 				}
 			],
-			"speaker" : "#{DIALOG_NAME_HUBERT}",
-			"title" : "The Quota 2",
-			"uuid" : "babada4b-6652-41c9-9aaa-8bf25e319273"
+			"speaker": "#{DIALOG_NAME_HUBERT}",
+			"title": "Kuota Kedua",
+			"uuid": "babada4b-6652-41c9-9aaa-8bf25e319273"
 		},
 		{
-			"entries" : 
-			[
+			"entries": [
 				{
-					"audio" : "Dialog - NpcPhone",
-					"lines" : 
-					[
+					"audio": "Dialog - NpcPhone",
+					"lines": [
 						{
-							"duration" : 2.0,
-							"sound" : "phae_q15_05_01",
-							"text" : "Woah!"
+							"duration": 2,
+							"sound": "phae_q15_05_01",
+							"text": "Wow!"
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "phae_q15_05_02",
-							"text" : "You got that elevator runnin’ already?"
+							"duration": 3,
+							"sound": "phae_q15_05_02",
+							"text": "Kamu sudah berhasil menjalankan lift itu?"
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "phae_q15_05_03",
-							"text" : "Good golly, dynamo, is there nothin’ you can’t do?"
+							"duration": 3,
+							"sound": "phae_q15_05_03",
+							"text": "Astaga, Dynamo, apa ada hal yang tidak bisa kamu lakukan?"
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "phae_q15_05_04",
-							"text" : "I’ve been manning the detector while Lorenzo’s been…indisposed."
+							"duration": 4,
+							"sound": "phae_q15_05_04",
+							"text": "Aku yang menjaga detektor sementara Lorenzo sedang... tidak bisa bertugas."
 						},
 						{
-							"duration" : 5.0,
-							"sound" : "phae_q15_05_05",
-							"text" : "That core signature’s been actin’ weird. Gotta be connected to ‘Grabber’, for sure."
+							"duration": 5,
+							"sound": "phae_q15_05_05",
+							"text": "Sinyal inti itu bertingkah aneh. Pasti ada hubungannya dengan 'Grabber'."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "phae_q15_05_06",
-							"text" : "I guess there’s only one way to find out, isn’t there?"
+							"duration": 3,
+							"sound": "phae_q15_05_06",
+							"text": "Kurasa hanya ada satu cara untuk mengetahuinya, bukan?"
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "phae_q15_05_07",
-							"text" : "Go get ‘em, dynamo, we’re right behind you!"
+							"duration": 3,
+							"sound": "phae_q15_05_07",
+							"text": "Habisi mereka, Dynamo! Kami akan menyusul di belakangmu!"
 						}
 					],
-					"name" : "PhaeQuotaComplete",
-					"speaker" : "#{DIALOG_NAME_PHAE}"
+					"name": "PhaeQuotaComplete",
+					"speaker": "#{DIALOG_NAME_PHAE}"
 				},
 				{
-					"audio" : "Dialog - NpcPhone",
-					"lines" : 
-					[
+					"audio": "Dialog - NpcPhone",
+					"lines": [
 						{
-							"duration" : 2.0,
-							"sound" : "phae_q17_02_01",
-							"text" : "Dynamo, there you are!"
+							"duration": 2,
+							"sound": "phae_q17_02_01",
+							"text": "Dynamo, akhirnya kamu datang!"
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "phae_q17_02_02",
-							"text" : "Listen, me and my crew were going through Lorenzo’s plans."
+							"duration": 3,
+							"sound": "phae_q17_02_02",
+							"text": "Dengar, aku dan kruku sedang memeriksa rencana Lorenzo."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "phae_q17_02_03",
-							"text" : "We checked them against the maps we salvaged from ‘Grabber’."
+							"duration": 3,
+							"sound": "phae_q17_02_03",
+							"text": "Kami mencocokkannya dengan peta yang berhasil kami selamatkan dari 'Grabber'."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "phae_q17_02_04",
-							"text" : "Turns out, the mining station we found was the first…of two."
+							"duration": 3,
+							"sound": "phae_q17_02_04",
+							"text": "Ternyata, stasiun tambang yang kita temukan adalah yang pertama... dari dua stasiun."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "phae_q17_02_05",
-							"text" : "Guess it was just a secondary hub, labelled as 'Staging'."
+							"duration": 3,
+							"sound": "phae_q17_02_05",
+							"text": "Sepertinya itu hanya pusat penghubung kedua yang diberi label 'Staging'."
 						},
 						{
-							"duration" : 5.0,
-							"sound" : "phae_q17_02_06",
-							"text" : "Whatever that means. But the important thing is: it’s bigger and it’s better equipped."
+							"duration": 5,
+							"sound": "phae_q17_02_06",
+							"text": "Entah apa maksudnya. Tapi yang penting, tempat itu lebih besar dan perlengkapannya lebih lengkap."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "phae_q17_02_07",
-							"text" : "Gyro-core could be in there. Or some Wonk mainframe."
+							"duration": 3,
+							"sound": "phae_q17_02_07",
+							"text": "Gyro-core mungkin ada di sana. Atau mungkin ada mainframe Wonk."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "phae_q17_02_08",
-							"text" : "In any case, we think you oughta take a look."
+							"duration": 3,
+							"sound": "phae_q17_02_08",
+							"text": "Bagaimanapun juga, menurut kami kamu harus memeriksanya."
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "phae_q17_02_09",
-							"text" : "Worst case scenario, we just take whatever ain’t nailed down then keep digging."
+							"duration": 4,
+							"sound": "phae_q17_02_09",
+							"text": "Kalau keadaan memburuk, kita ambil saja apa pun yang tidak dipaku, lalu lanjut menggali."
 						},
 						{
-							"duration" : 2.0,
-							"sound" : "phae_q17_02_10",
-							"text" : "Good luck, dynamo!"
+							"duration": 2,
+							"sound": "phae_q17_02_10",
+							"text": "Semoga berhasil, Dynamo!"
 						}
 					],
-					"name" : "PhaeUndergroundStation2Hint",
-					"speaker" : "#{DIALOG_NAME_PHAE}"
+					"name": "PhaeUndergroundStation2Hint",
+					"speaker": "#{DIALOG_NAME_PHAE}"
 				}
 			],
-			"speaker" : "#{DIALOG_NAME_PHAE}",
-			"title" : "The Quota 2",
-			"uuid" : "81a9bc77-37d3-419e-9dc7-dd66e6b3c242"
+			"speaker": "#{DIALOG_NAME_PHAE}",
+			"title": "Kuota Kedua",
+			"uuid": "81a9bc77-37d3-419e-9dc7-dd66e6b3c242"
 		}
 	]
 }
