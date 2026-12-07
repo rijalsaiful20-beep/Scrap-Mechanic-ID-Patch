@@ -450,111 +450,111 @@
 		"upperCaseTitle": "PENYANGGA RAK"
 	},
 	"8f7fd0e7-c46e-4944-a414-7ce2437bb30f": {
-		"description": "The Timer allows you delay the interaction between two interactive parts. For example, between a switch and a controller. It goes great with Logic Gates.",
-		"title": "Timer",
-		"upperCaseTitle": "TIMER"
+		"description": "Pengatur Waktu memungkinkanmu menunda interaksi antara dua bagian interaktif. Contohnya, antara sakelar dan pengontrol. Sangat cocok digunakan bersama Gerbang Logika.",
+		"title": "Pengatur Waktu",
+		"upperCaseTitle": "PENGATUR WAKTU"
 	},
 	"903b0823-4ce1-48e6-9702-aeaa7598c347": {
-		"title": "Tubes Corner",
-		"upperCaseTitle": "TUBES CORNER"
+		"title": "Sudut Tabung",
+		"upperCaseTitle": "SUDUT TABUNG"
 	},
 	"927d80d8-84ee-44f0-9d8b-cb7a688e0b6c": {
-		"title": "Small Pipe Long",
-		"upperCaseTitle": "SMALL PIPE LONG"
+		"title": "Pipa Kecil Panjang",
+		"upperCaseTitle": "PIPA KECIL PANJANG"
 	},
 	"99b7fd1d-7126-4928-bfc2-f82befcbd905": {
-		"title": "Caution Sign",
-		"upperCaseTitle": "CAUTION SIGN"
+		"title": "Rambu Peringatan",
+		"upperCaseTitle": "RAMBU PERINGATAN"
 	},
 	"9c1f1f76-7391-4661-ae32-e96250030229": {
-		"description": "Shot or hit capsule to release a very angry bot. Paint bots in different colors, so they turn on each other instead of coming after you.",
-		"title": "Farmbot Capsule",
-		"upperCaseTitle": "FARMBOT CAPSULE"
+		"description": "Tembak atau pukul kapsul ini untuk melepaskan robot yang sangat ganas. Warnai robot dengan warna berbeda agar mereka saling menyerang, bukan mengejarmu.",
+		"title": "Kapsul Farmbot",
+		"upperCaseTitle": "KAPSUL FARMBOT"
 	},
 	"9c6d8dba-1783-4c42-8a02-6af1c5d63ec6": {
-		"title": "Small Pipe Six Way",
-		"upperCaseTitle": "SMALL PIPE SIX WAY"
+		"title": "Sambungan Pipa Kecil Enam Arah",
+		"upperCaseTitle": "SAMBUNGAN PIPA KECIL ENAM ARAH"
 	},
 	"9d7e182f-c5d6-45e9-af21-1c24977b30c9": {
-		"title": "Duct Short",
-		"upperCaseTitle": "DUCT SHORT"
+		"title": "Saluran Pendek",
+		"upperCaseTitle": "SALURAN PENDEK"
 	},
 	"9eead4cf-4743-486e-99be-a553c4c10740": {
-		"title": "Mattress",
-		"upperCaseTitle": "MATTRESS"
+		"title": "Kasur",
+		"upperCaseTitle": "KASUR"
 	},
 	"9f0f56e8-2c31-4d83-996c-d00a9b296c3f": {
-		"description": "The Logic Gate is a powerful block that allows you to build basic logical functions. By pressing E on the block, the mechanic can choose between different logic gate types. The logic gate can be connected to other logic gates, triggers, timers and more. Great for making advanced creations.",
-		"title": "Logic Gate",
-		"upperCaseTitle": "LOGIC GATE"
+		"description": "Gerbang Logika adalah blok serbaguna yang memungkinkanmu membuat fungsi logika dasar. Tekan E pada blok untuk memilih jenis gerbang logika. Gerbang ini dapat dihubungkan ke gerbang logika lain, pemicu, pengatur waktu, dan lainnya. Cocok untuk membuat kreasi yang lebih canggih.",
+		"title": "Gerbang Logika",
+		"upperCaseTitle": "GERBANG LOGIKA"
 	},
 	"9f37d9e9-be8d-49c8-a7ac-e59c67786083": {
-		"title": "Pipe Join",
-		"upperCaseTitle": "PIPE JOIN"
+		"title": "Sambungan Pipa",
+		"upperCaseTitle": "SAMBUNGAN PIPA"
 	},
 	"a052e116-f273-4d73-872c-924a97b86720": {
-		"description": "This robot head is broken. But the sound generator inside seems to still be working. Creative mechanics can probably find a way to make music with this.",
-		"title": "Totebot Head: Synth Voice",
-		"upperCaseTitle": "TOTEBOT HEAD: SYNTH VOICE"
+		"description": "Kepala robot ini sudah rusak, tetapi generator suaranya tampaknya masih berfungsi. Mekanik kreatif mungkin bisa menemukan cara untuk membuat musik dengannya.",
+		"title": "Kepala Totebot: Suara Synth",
+		"upperCaseTitle": "KEPALA TOTEBOT: SUARA SYNTH"
 	},
 	"a481138b-fae9-47c9-9bc2-91b6d2e2bf52": {
-		"description": "Adds bounce and stability. Great for vehicles to prevent them from easily tipping over. This suspension has a lot of bounce, making it ideal for off-road vehicles.",
-		"title": "Off-Road Suspension",
-		"upperCaseTitle": "OFF-ROAD SUSPENSION"
+		"description": "Menambah daya pantul dan kestabilan. Cocok untuk kendaraan agar tidak mudah terguling. Suspensi ini memiliki daya pantul tinggi sehingga ideal untuk kendaraan off-road.",
+		"title": "Suspensi Off-Road",
+		"upperCaseTitle": "SUSPENSI OFF-ROAD"
 	},
 	"a4c1590f-c491-4e7f-974a-f1cd09503c18": {
-		"title": "obj_interactive_cornade_explosive",
-		"upperCaseTitle": "OBJ_INTERACTIVE_CORNADE_EXPLOSIVE"
+		"title": "Granat Peledak",
+		"upperCaseTitle": "GRANAT PELEDAK"
 	},
 	"a5198434-2639-4cb0-8e01-865bc4d9b791": {
-		"title": "Danger Sign",
-		"upperCaseTitle": "DANGER SIGN"
+		"title": "Rambu Bahaya",
+		"upperCaseTitle": "RAMBU BAHAYA"
 	},
 	"a6c6ce30-dd47-4587-b475-085d55c6a3b4": {
-		"title": "Concrete Block Level 1",
-		"upperCaseTitle": "CONCRETE BLOCK LEVEL 1"
+		"title": "Balok Beton Tingkat 1",
+		"upperCaseTitle": "BALOK BETON TINGKAT 1"
 	},
 	"a6ec1dcc-07e9-418a-819e-904e28a32f63": {
-		"title": "Mug",
-		"upperCaseTitle": "MUG"
+		"title": "Cangkir",
+		"upperCaseTitle": "CANGKIR"
 	},
 	"a8164438-65fa-4840-8bc2-766fad543841": {
-		"title": "Wires Concave Bend",
-		"upperCaseTitle": "WIRES CONCAVE BEND"
+		"title": "Tekukan Kabel Cekung",
+		"upperCaseTitle": "TEKUKAN KABEL CEKUNG"
 	},
 	"aa5325da-03f9-46cc-9655-983ee7ac2ab2": {
-		"title": "Support Pillar",
-		"upperCaseTitle": "SUPPORT PILLAR"
+		"title": "Pilar Penyangga",
+		"upperCaseTitle": "PILAR PENYANGGA"
 	},
 	"aa8d89eb-919b-42f4-8b58-af6f0d5856bc": {
-		"description": "Adds bounce and stability. Great for vehicles to prevent them from easily tipping over. This suspension is small, but has a firmer bounce.",
-		"title": "Sport Suspension",
-		"upperCaseTitle": "SPORT SUSPENSION"
+		"description": "Menambah daya pantul dan kestabilan. Cocok untuk kendaraan agar tidak mudah terguling. Suspensi ini berukuran kecil, tetapi memiliki daya pantul yang lebih kaku.",
+		"title": "Suspensi Sport",
+		"upperCaseTitle": "SUSPENSI SPORT"
 	},
 	"add3acc6-a6fd-44e8-a384-a7a16ce13c81": {
-		"description": "It detects, it activates! The sensor activates when detecting any kind of surface that comes into its view, and has a reach of ten blocks. It can activate an engine, a thruster, the controller and more.",
+		"description": "Mendeteksi, lalu mengaktifkan! Sensor akan aktif saat mendeteksi permukaan apa pun yang terlihat olehnya, dengan jangkauan hingga 10 blok. Sensor dapat mengaktifkan mesin, pendorong, pengontrol, dan lainnya.",
 		"title": "Sensor",
 		"upperCaseTitle": "SENSOR"
 	},
 	"b050533f-200b-4253-9532-c2cfa273f982": {
-		"title": "Duct Holder",
-		"upperCaseTitle": "DUCT HOLDER"
+		"title": "Penahan Saluran",
+		"upperCaseTitle": "PENAHAN SALURAN"
 	},
 	"b1dd7967-da2a-4ff5-a90f-bbd7e9bae4d7": {
-		"title": "Mannequin Hand",
-		"upperCaseTitle": "MANNEQUIN HAND"
+		"title": "Tangan Manekin",
+		"upperCaseTitle": "TANGAN MANEKIN"
 	},
 	"b4498227-6650-4e52-b5a6-6db7a7b34d14": {
-		"title": "Do Not Enter Sign",
-		"upperCaseTitle": "DO NOT ENTER SIGN"
+		"title": "Rambu Dilarang Masuk",
+		"upperCaseTitle": "RAMBU DILARANG MASUK"
 	},
 	"b50a014c-0785-4b1b-b63e-51cfdb7e49ad": {
-		"title": "Staircase Banister",
-		"upperCaseTitle": "STAIRCASE BANISTER"
+		"title": "Pegangan Tangga",
+		"upperCaseTitle": "PEGANGAN TANGGA"
 	},
 	"b9775316-7272-4a66-a8a9-179108d76f18": {
-		"title": "I-Beam End",
-		"upperCaseTitle": "I-BEAM END"
+		"title": "Ujung Balok I",
+		"upperCaseTitle": "UJUNG BALOK I"
 	},
 	"bb443a05-b5b9-4fad-90fc-5e04aa90fd8f": {
 		"title": "Potted Blue Flower",
