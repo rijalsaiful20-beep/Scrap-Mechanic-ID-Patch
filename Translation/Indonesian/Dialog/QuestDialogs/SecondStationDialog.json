@@ -1,205 +1,200 @@
 {
-	"list" : 
-	[
-		{
-			"entries" : 
-			[
-				{
-					"audio" : "Dialog - NpcPhone",
-					"lines" : 
-					[
-						{
-							"duration" : 3.0,
-							"sound" : "phae_q18_02_01",
-							"text" : "Grousin’ Glitterin’ Grus, dynamo, it's another station."
-						},
-						{
-							"duration" : 5.0,
-							"sound" : "phae_q18_02_02",
-							"text" : "Looks bigger than the last one too. But if they put another one here, that means..."
-						},
-						{
-							"duration" : 5.0,
-							"sound" : "phae_q18_02_03",
-							"text" : "It's gotta be the Grabber’s staging station. Whatever Wonk's hiding, it's in there."
-						},
-						{
-							"duration" : 4.0,
-							"sound" : "phae_q18_02_04",
-							"text" : "They've probably armed this place top to bottom, so you better watch out."
-						},
-						{
-							"duration" : 2.0,
-							"sound" : "phae_q18_02_05",
-							"text" : "Good luck, dynamo!"
-						}
-					],
-					"name" : "PhaeExploreStation",
-					"speaker" : "#{DIALOG_NAME_PHAE}"
-				},
-				{
-					"audio" : "Dialog - NpcPhone",
-					"lines" : 
-					[
-						{
-							"duration" : 3.0,
-							"sound" : "phae_q18_03_01",
-							"text" : "What’s up, dynamo?"
-						},
-						{
-							"duration" : 3.0,
-							"sound" : "phae_q18_03_02",
-							"text" : "Sure, I can take a look at that station for you. Link me up."
-						},
-						{
-							"duration" : 5.0,
-							"sound" : "phae_q18_03_03",
-							"text" : "*Gasps*"
-						},
-						{
-							"duration" : 3.0,
-							"sound" : "phae_q18_03_04",
-							"text" : "Shivering Sirius, dynamo, you found the motherload!"
-						},
-						{
-							"duration" : 3.0,
-							"sound" : "phae_q18_03_05",
-							"text" : "The full files to operation Grabber. No ifs or butts about it!"
-						},
-						{
-							"duration" : 3.0,
-							"sound" : "phae_q18_03_06",
-							"text" : "Some Wonk fool musta forgot to scrub ‘em before skipping the planet."
-						},
-						{
-							"duration" : 3.0,
-							"sound" : "phae_q18_03_07",
-							"text" : "Says here Wonk bought the planet from under the farmers and shipped 'em off."
-						},
-						{
-							"duration" : 3.0,
-							"sound" : "phae_q18_03_08",
-							"text" : "I knew it didn't make sense. Wonk makes produce."
-						},
-						{
-							"duration" : 3.0,
-							"sound" : "phae_q18_03_09",
-							"text" : "Why would they waste the acreage?"
-						},
-						{
-							"duration" : 3.0,
-							"sound" : "phae_q18_03_10",
-							"text" : "It don’t make sense…unless you’re getting into real estate."
-						},
-						{
-							"duration" : 3.0,
-							"sound" : "phae_q18_03_11",
-							"text" : "Specifically, making real estate."
-						},
-						{
-							"duration" : 3.0,
-							"sound" : "phae_q18_03_12",
-							"text" : "You can’t make it from scratch…but you can move it around."
-						},
-						{
-							"duration" : 4.0,
-							"sound" : "phae_q18_03_13",
-							"text" : "See, that’s what ‘Grabber’ is: Wonk’s big deal real-estate repurposing plan."
-						},
-						{
-							"duration" : 3.0,
-							"sound" : "phae_q18_03_14",
-							"text" : "First, Wonk picks an underperforming homestead planet."
-						},
-						{
-							"duration" : 3.0,
-							"sound" : "phae_q18_03_16",
-							"text" : "Then, you get rid of the population by causing a clanker uprising."
-						},
-						{
-							"duration" : 5.0,
-							"sound" : "phae_q18_03_17",
-							"text" : "Finally, you sell it off. Piece by piece. A piece of land here, a stretch of ocean there."
-						},
-						{
-							"duration" : 4.0,
-							"sound" : "phae_q18_03_18",
-							"text" : "A continent somewhere else. The soil and water’s used for terraforming."
-						},
-						{
-							"duration" : 3.0,
-							"sound" : "phae_q18_03_19",
-							"text" : "The ore is sold for stellar strip mining. and what’s left…"
-						},
-						{
-							"duration" : 5.0,
-							"sound" : "phae_q18_03_20",
-							"text" : "I bet you could make a moon out of that. Or use the bedrock to reinforce a mining station."
-						},
-						{
-							"duration" : 4.0,
-							"sound" : "phae_q18_03_21",
-							"text" : "Sure you'd need some real powerful ordnance. Lasers so strong you can dice up a planet."
-						},
-						{
-							"duration" : 3.0,
-							"sound" : "phae_q18_03_22",
-							"text" : "Drills so powerful you can carve it into cubes for easy shipping."
-						},
-						{
-							"duration" : 3.0,
-							"sound" : "phae_q18_03_23",
-							"text" : "And we ain't seen anything like that."
-						},
-						{
-							"duration" : 3.0,
-							"sound" : "phae_q18_03_24",
-							"text" : "But you don't need to make it on the surface."
-						},
-						{
-							"duration" : 3.0,
-							"sound" : "phae_q18_03_25",
-							"text" : "Work like this, you start from the bottom…"
-						},
-						{
-							"duration" : 2.0,
-							"sound" : "phae_q18_03_26",
-							"text" : "*Shaking and rumbling*"
-						},
-						{
-							"duration" : 3.0,
-							"sound" : "phae_q18_03_27",
-							"text" : "And you work your way up. Bit by bit by bit."
-						},
-						{
-							"duration" : 3.0,
-							"sound" : "phae_q18_03_28",
-							"text" : "All you need is time…and a big enough energy source."
-						},
-						{
-							"duration" : 3.0,
-							"sound" : "phae_q18_03_29",
-							"text" : "Like a gyro-core. For one really big device."
-						},
-						{
-							"duration" : 3.0,
-							"sound" : "phae_q18_03_30",
-							"text" : "We can take this to the universe, bring Wonk to justice."
-						},
-						{
-							"duration" : 3.0,
-							"sound" : "phae_q18_03_31",
-							"text" : "Way to go, dynamo. You done good."
-						}
-
-					],
-					"name" : "PhaeControlRoomLore",
-					"speaker" : "#{DIALOG_NAME_PHAE}"
-				}
-			],
-			"speaker" : "#{DIALOG_NAME_PHAE}",
-			"title" : "Station 2",
-			"uuid" : "5c096b5b-988c-4602-add0-9acf03d04151"
-		}
-	]
+  "list": [
+    {
+      "entries": [
+        {
+          "audio": "Dialog - NpcPhone",
+          "lines": [
+            {
+              "duration": 3,
+              "sound": "phae_q18_02_01",
+              "text": "Astaga, demi Grus yang berkilauan, Dynamo, ada stasiun lain."
+            },
+            {
+              "duration": 5,
+              "sound": "phae_q18_02_02",
+              "text": "Kelihatannya juga lebih besar dari yang sebelumnya. Tapi kalau mereka membangun satu lagi di sini, berarti..."
+            },
+            {
+              "duration": 5,
+              "sound": "phae_q18_02_03",
+              "text": "Ini pasti stasiun persiapan Grabber. Apa pun yang disembunyikan Wonk, semuanya ada di dalam sana."
+            },
+            {
+              "duration": 4,
+              "sound": "phae_q18_02_04",
+              "text": "Mereka mungkin sudah mempersenjatai seluruh tempat ini, jadi kamu harus berhati-hati."
+            },
+            {
+              "duration": 2,
+              "sound": "phae_q18_02_05",
+              "text": "Semoga berhasil, Dynamo!"
+            }
+          ],
+          "name": "PhaeExploreStation",
+          "speaker": "#{DIALOG_NAME_PHAE}"
+        },
+        {
+          "audio": "Dialog - NpcPhone",
+          "lines": [
+            {
+              "duration": 3,
+              "sound": "phae_q18_03_01",
+              "text": "Ada apa, Dynamo?"
+            },
+            {
+              "duration": 3,
+              "sound": "phae_q18_03_02",
+              "text": "Tentu, aku bisa memeriksa stasiun itu untukmu. Hubungkan aku."
+            },
+            {
+              "duration": 5,
+              "sound": "phae_q18_03_03",
+              "text": "*Terkesiap*"
+            },
+            {
+              "duration": 3,
+              "sound": "phae_q18_03_04",
+              "text": "Demi Sirius yang menggigil, Dynamo, kamu menemukan harta karun terbesar!"
+            },
+            {
+              "duration": 3,
+              "sound": "phae_q18_03_05",
+              "text": "Seluruh berkas operasi Grabber. Tidak diragukan lagi!"
+            },
+            {
+              "duration": 3,
+              "sound": "phae_q18_03_06",
+              "text": "Pasti ada orang bodoh dari Wonk yang lupa menghapusnya sebelum meninggalkan planet ini."
+            },
+            {
+              "duration": 3,
+              "sound": "phae_q18_03_07",
+              "text": "Di sini tertulis Wonk membeli planet ini dari tangan para petani, lalu mengirim mereka pergi."
+            },
+            {
+              "duration": 3,
+              "sound": "phae_q18_03_08",
+              "text": "Aku sudah tahu ada yang tidak beres. Wonk itu perusahaan penghasil bahan pangan."
+            },
+            {
+              "duration": 3,
+              "sound": "phae_q18_03_09",
+              "text": "Untuk apa mereka menyia-nyiakan lahan seluas itu?"
+            },
+            {
+              "duration": 3,
+              "sound": "phae_q18_03_10",
+              "text": "Itu tidak masuk akal... kecuali kalau mereka sedang terjun ke bisnis properti."
+            },
+            {
+              "duration": 3,
+              "sound": "phae_q18_03_11",
+              "text": "Lebih tepatnya, menciptakan lahan properti."
+            },
+            {
+              "duration": 3,
+              "sound": "phae_q18_03_12",
+              "text": "Kamu memang tidak bisa menciptakannya dari nol... tapi kamu bisa memindah-mindahkannya."
+            },
+            {
+              "duration": 4,
+              "sound": "phae_q18_03_13",
+              "text": "Nah, itulah sebenarnya 'Grabber': rencana besar Wonk untuk mengalihfungsikan lahan menjadi properti."
+            },
+            {
+              "duration": 3,
+              "sound": "phae_q18_03_14",
+              "text": "Pertama, Wonk memilih planet permukiman yang dianggap kurang menguntungkan."
+            },
+            {
+              "duration": 3,
+              "sound": "phae_q18_03_16",
+              "text": "Lalu, mereka menyingkirkan penduduknya dengan memicu pemberontakan Clanker."
+            },
+            {
+              "duration": 5,
+              "sound": "phae_q18_03_17",
+              "text": "Terakhir, mereka menjualnya sedikit demi sedikit. Sebidang tanah di sini, hamparan lautan di sana."
+            },
+            {
+              "duration": 4,
+              "sound": "phae_q18_03_18",
+              "text": "Sebuah benua di tempat lain. Tanah dan airnya digunakan untuk proses terraforming."
+            },
+            {
+              "duration": 3,
+              "sound": "phae_q18_03_19",
+              "text": "Bijih mineralnya dijual untuk penambangan terbuka antarbintang. Lalu sisanya..."
+            },
+            {
+              "duration": 5,
+              "sound": "phae_q18_03_20",
+              "text": "Aku yakin sisanya bisa dijadikan bulan. Atau batuan dasarnya digunakan untuk memperkuat stasiun tambang."
+            },
+            {
+              "duration": 4,
+              "sound": "phae_q18_03_21",
+              "text": "Tentu saja, mereka membutuhkan persenjataan yang sangat kuat. Laser yang sanggup mencacah sebuah planet."
+            },
+            {
+              "duration": 3,
+              "sound": "phae_q18_03_22",
+              "text": "Bor yang begitu kuat hingga bisa memotongnya menjadi kubus agar mudah dikirim."
+            },
+            {
+              "duration": 3,
+              "sound": "phae_q18_03_23",
+              "text": "Dan kita belum pernah melihat sesuatu seperti itu."
+            },
+            {
+              "duration": 3,
+              "sound": "phae_q18_03_24",
+              "text": "Tapi mereka tidak perlu membuatnya di permukaan."
+            },
+            {
+              "duration": 3,
+              "sound": "phae_q18_03_25",
+              "text": "Untuk pekerjaan seperti ini, semuanya dimulai dari bawah..."
+            },
+            {
+              "duration": 2,
+              "sound": "phae_q18_03_26",
+              "text": "*Guncangan dan gemuruh*"
+            },
+            {
+              "duration": 3,
+              "sound": "phae_q18_03_27",
+              "text": "Lalu kamu bergerak naik. Sedikit demi sedikit."
+            },
+            {
+              "duration": 3,
+              "sound": "phae_q18_03_28",
+              "text": "Yang kamu butuhkan hanyalah waktu... dan sumber energi yang cukup besar."
+            },
+            {
+              "duration": 3,
+              "sound": "phae_q18_03_29",
+              "text": "Seperti gyro-core. Untuk menggerakkan satu perangkat yang sangat besar."
+            },
+            {
+              "duration": 3,
+              "sound": "phae_q18_03_30",
+              "text": "Kita bisa membawa semua bukti ini ke hadapan seluruh alam semesta dan menyeret Wonk ke pengadilan."
+            },
+            {
+              "duration": 3,
+              "sound": "phae_q18_03_31",
+              "text": "Kerja bagus, Dynamo. Kamu sudah melakukan hal yang hebat."
+            }
+          ],
+          "name": "PhaeControlRoomLore",
+          "speaker": "#{DIALOG_NAME_PHAE}"
+        }
+      ],
+      "speaker": "#{DIALOG_NAME_PHAE}",
+      "title": "Stasiun 2",
+      "uuid": "5c096b5b-988c-4602-add0-9acf03d04151"
+    }
+  ]
 }
