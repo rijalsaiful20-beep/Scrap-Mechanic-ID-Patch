@@ -1,141 +1,138 @@
 {
-	"list" : 
-	[
+	"list": [
 		{
-			"entries" : 
-			[
+			"entries": [
 				{
-					"audio" : "Dialog - Recording",
-					"lines" : 
-					[
+					"audio": "Dialog - Recording",
+					"lines": [
 						{
-							"duration" : 5.0,
-							"sound" : "lorenzo_q07_03_01",
-							"text" : "Been...a while since I got here. No idea how I pulled through all this time."
+							"duration": 5,
+							"sound": "lorenzo_q07_03_01",
+							"text": "Sudah... cukup lama sejak aku tiba di sini. Entah bagaimana aku bisa bertahan selama ini."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_q07_03_02",
-							"text" : "But I gotta record this. Someone's gotta know."
+							"duration": 3,
+							"sound": "lorenzo_q07_03_02",
+							"text": "Tapi aku harus merekam ini. Harus ada yang tahu."
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "lorenzo_q07_03_03",
-							"text" : "There’s some real kooky stuff going on. Real funny stuff."
+							"duration": 4,
+							"sound": "lorenzo_q07_03_03",
+							"text": "Ada banyak hal aneh yang terjadi. Benar-benar aneh."
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "lorenzo_q07_03_04",
-							"text" : "But not like, haha funny. Like kookoo bananas funny."
+							"duration": 4,
+							"sound": "lorenzo_q07_03_04",
+							"text": "Tapi bukan aneh yang lucu, ya. Ini aneh yang benar-benar gila!"
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "lorenzo_q07_03_05",
-							"text" : "The clankers out in the fields...they fought like hell."
+							"duration": 4,
+							"sound": "lorenzo_q07_03_05",
+							"text": "Robot-robot di ladang itu... mereka bertarung mati-matian."
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "lorenzo_q07_03_06",
-							"text" : "But I gave back worse than I got. It was bad for a while."
+							"duration": 4,
+							"sound": "lorenzo_q07_03_06",
+							"text": "Tapi aku membalas lebih keras dari serangan mereka. Sempat kacau untuk beberapa waktu."
 						},
 						{
-							"duration" : 6.0,
-							"sound" : "lorenzo_q07_03_07",
-							"text" : "Thankfully, I found this hole. I guess they never finished this section of the building."
+							"duration": 6,
+							"sound": "lorenzo_q07_03_07",
+							"text": "Untungnya, aku menemukan tempat persembunyian ini. Sepertinya bagian gedung ini memang belum pernah selesai dibangun."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_q07_03_08",
-							"text" : "Hid away for a while."
+							"duration": 3,
+							"sound": "lorenzo_q07_03_08",
+							"text": "Aku bersembunyi di sini untuk sementara waktu."
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "lorenzo_q07_03_09",
-							"text" : "Been hiding in this room, stealing from the shelves."
+							"duration": 4,
+							"sound": "lorenzo_q07_03_09",
+							"text": "Aku bersembunyi di ruangan ini dan mengambil barang-barang dari rak."
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "lorenzo_q07_03_10",
-							"text" : "It's dark and it's lousy with clankers but it beats starvin’."
+							"duration": 4,
+							"sound": "lorenzo_q07_03_10",
+							"text": "Tempat ini gelap dan dipenuhi robot, tapi setidaknya lebih baik daripada kelaparan."
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "lorenzo_q07_03_11",
-							"text" : "Then things got real weird when those Tapebots rolled out…"
+							"duration": 4,
+							"sound": "lorenzo_q07_03_11",
+							"text": "Lalu keadaan semakin aneh ketika para Tapebot muncul..."
 						},
 						{
-							"duration" : 6.0,
-							"sound" : "lorenzo_q07_03_12",
-							"text" : "Filled the place with sticky tape from floor to ceiling. Made a real mess of things."
+							"duration": 6,
+							"sound": "lorenzo_q07_03_12",
+							"text": "Mereka memenuhi tempat ini dengan selotip lengket dari lantai sampai langit-langit. Benar-benar berantakan."
 						},
 						{
-							"duration" : 6.0,
-							"sound" : "lorenzo_q07_03_13",
-							"text" : "Real gasket-brain thing to do. Whatever happened musta scrambled their brains."
+							"duration": 6,
+							"sound": "lorenzo_q07_03_13",
+							"text": "Benar-benar tindakan yang bodoh. Apa pun yang terjadi pasti sudah mengacaukan otak mereka."
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "lorenzo_q07_03_14",
-							"text" : "And then there's the thing that flies by outside every now and then."
+							"duration": 4,
+							"sound": "lorenzo_q07_03_14",
+							"text": "Lalu ada sesuatu yang sesekali terbang melintas di luar sana."
 						},
 						{
-							"duration" : 6.0,
-							"sound" : "lorenzo_q07_03_15",
-							"text" : "Real strange thing that one. Ain’t seen a thing like it up close before, but I know what it is."
+							"duration": 6,
+							"sound": "lorenzo_q07_03_15",
+							"text": "Benda itu benar-benar aneh. Aku belum pernah melihatnya dari dekat, tapi aku tahu benda apa itu."
 						},
 						{
-							"duration" : 5.0,
-							"sound" : "lorenzo_q07_03_16",
-							"text" : "It’s been patrolling near the surface looking for…who knows what."
+							"duration": 5,
+							"sound": "lorenzo_q07_03_16",
+							"text": "Benda itu berpatroli dekat permukaan, mencari... entah apa."
 						},
 						{
-							"duration" : 6.0,
-							"sound" : "lorenzo_q07_03_17",
-							"text" : "If I can climb on it and hold on for a while, it will go back for maintenance in orbit eventually."
+							"duration": 6,
+							"sound": "lorenzo_q07_03_17",
+							"text": "Kalau aku bisa naik ke atasnya dan bertahan cukup lama, pada akhirnya benda itu akan kembali ke orbit untuk menjalani perawatan."
 						},
 						{
-							"duration" : 5.0,
-							"sound" : "lorenzo_q07_03_18",
-							"text" : "It's a crazy plan. If Ma were here, she'd tan my hide for thinkin’ it."
+							"duration": 5,
+							"sound": "lorenzo_q07_03_18",
+							"text": "Rencana gila. Kalau Ibu ada di sini, pasti habis aku dimarahi karena memikirkannya."
 						},
 						{
-							"duration" : 5.0,
-							"sound" : "lorenzo_q07_03_19",
-							"text" : "But a man's gotta do what a man's gotta do. And a man's gotta be free."
+							"duration": 5,
+							"sound": "lorenzo_q07_03_19",
+							"text": "Tapi seseorang harus melakukan apa yang memang harus dilakukan. Dan seseorang harus bebas."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_q07_03_20",
-							"text" : "I've planned out the Tapebot routes, the works."
+							"duration": 3,
+							"sound": "lorenzo_q07_03_20",
+							"text": "Aku sudah mempelajari rute para Tapebot dan semuanya."
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "lorenzo_q07_03_21",
-							"text" : "Gonna ride the elevator all the way to the top and then…"
+							"duration": 4,
+							"sound": "lorenzo_q07_03_21",
+							"text": "Aku akan naik lift sampai ke puncak, lalu..."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_q07_03_22",
-							"text" : "Hold on for dear life."
+							"duration": 3,
+							"sound": "lorenzo_q07_03_22",
+							"text": "Berpegangan erat-erat agar tidak jatuh."
 						},
 						{
-							"duration" : 5.0,
-							"sound" : "lorenzo_q07_03_23",
-							"text" : "Alright. It’s been good. Next time you see me, I’ll be in the news."
+							"duration": 5,
+							"sound": "lorenzo_q07_03_23",
+							"text": "Baiklah. Sampai di sini dulu. Lain kali kau melihatku, aku pasti sudah masuk berita."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_q07_03_24",
-							"text" : "Lorenzo out."
+							"duration": 3,
+							"sound": "lorenzo_q07_03_24",
+							"text": "Lorenzo selesai."
 						}
 					],
-					"name" : "FindRecordingThird",
-					"speaker" : "#{DIALOG_NAME_RECORDING}"
+					"name": "FindRecordingThird",
+					"speaker": "#{DIALOG_NAME_RECORDING}"
 				}
 			],
-			"speaker" : "#{DIALOG_NAME_RECORDING}",
-			"title" : "Recording 3",
-			"uuid" : "1788c9bc-3862-4cac-a0ed-59601eb1484e"
+			"speaker": "#{DIALOG_NAME_RECORDING}",
+			"title": "Rekaman 3",
+			"uuid": "1788c9bc-3862-4cac-a0ed-59601eb1484e"
 		}
 	]
 }
