@@ -6,9 +6,9 @@
 
 Menerjemahkan antarmuka, deskripsi item, panduan editor, dan dialog agar lebih nyaman dimainkan oleh pemain Indonesia.
 
-[![Translation Progress](https://img.shields.io/badge/Translation%20Progress-52.6%25-orange?style=for-the-badge)](https://github.com/rijalsaiful20-beep/Scrap-Mechanic-ID-Patch)
-[![Completed Files](https://img.shields.io/badge/Files%20Completed-30%2F57-2ea44f?style=for-the-badge)](https://github.com/rijalsaiful20-beep/Scrap-Mechanic-ID-Patch)
-[![Remaining Files](https://img.shields.io/badge/Files%20Remaining-27-blue?style=for-the-badge)](https://github.com/rijalsaiful20-beep/Scrap-Mechanic-ID-Patch)
+[![Translation Progress](https://img.shields.io/badge/Translation%20Progress-57.9%25-orange?style=for-the-badge)](https://github.com/rijalsaiful20-beep/Scrap-Mechanic-ID-Patch)
+[![Completed Files](https://img.shields.io/badge/Files%20Completed-33%2F57-2ea44f?style=for-the-badge)](https://github.com/rijalsaiful20-beep/Scrap-Mechanic-ID-Patch)
+[![Remaining Files](https://img.shields.io/badge/Files%20Remaining-24-blue?style=for-the-badge)](https://github.com/rijalsaiful20-beep/Scrap-Mechanic-ID-Patch)
 
 </div>
 
@@ -18,14 +18,14 @@ Menerjemahkan antarmuka, deskripsi item, panduan editor, dan dialog agar lebih n
 
 | Status | Jumlah |
 |:--|--:|
-| ✅ Selesai diterjemahkan | **30 file** |
-| 🕓 Belum diterjemahkan | **27 file** |
+| ✅ Selesai diterjemahkan | **33 file** |
+| 🕓 Belum diterjemahkan | **24 file** |
 | 📁 Total file yang diterjemahkan | **57 file** |
 | 🚫 File konfigurasi (tidak memerlukan terjemahan) | **2 file** |
 
-**Progress keseluruhan: 52,6%**
+**Progress keseluruhan: 57,9%**
 
-`███████████░░░░░░░░░░` **52,6%**
+`████████████░░░░░░░░` **57,9%**
 
 > Persentase dihitung berdasarkan jumlah file terjemahan yang sudah selesai, bukan jumlah kata atau baris yang sudah diterjemahkan. File yang masih dikerjakan belum dihitung sebagai selesai.
 
@@ -43,14 +43,14 @@ Menerjemahkan antarmuka, deskripsi item, panduan editor, dan dialog agar lebih n
 | Catatan / log | `LogEntryDescriptions.json` | ✅ |
 | Antarmuka log item | `LogItemInterfaceTags.txt` | ✅ |
 | Antarmuka misi | `QuestInterfaceTags.txt` | ✅ |
-| Dialog misi | `AxobotBarkDialog.json`, `AxobotDialog.json`, `BosstrainQuestDialog.json`, `BuildWatchtowerQuestDialog.json`, `BuilderQuestDialog.json`, `ClearMinidungeonQuest.json`, `ClearWarehouseQuest.json`, `DestroyWarehouseQuestDialog.json`, `DrillbotFightDialog.json`, `DrillbotIntroCutsceneDialog.json`, `DrillbotOutsideCutsceneDialog.json`, `EndQuestDialog.json`, `FeedFarmersQuestDialog.json`, `FindExcavationQuestDialog.json`, `FindRecordingQuestDialog.json` | ✅ |
+| Dialog misi | `AxobotBarkDialog.json`, `AxobotDialog.json`, `BosstrainQuestDialog.json`, `BuildWatchtowerQuestDialog.json`, `BuilderQuestDialog.json`, `ClearMinidungeonQuest.json`, `ClearWarehouseQuest.json`, `DestroyWarehouseQuestDialog.json`, `DrillbotFightDialog.json`, `DrillbotIntroCutsceneDialog.json`, `DrillbotOutsideCutsceneDialog.json`, `EndQuestDialog.json`, `FeedFarmersQuestDialog.json`, `FindExcavationQuestDialog.json`, `FindRecordingQuestDialog.json`, `FirstQuotaDialog.json`, `HubertBarkDialog.json`, `HubertBondBuilding.json` | ✅ |
 
 ### 🕓 Dalam antrean
 
 | Kategori | Jumlah | Status |
 |:--|--:|:--:|
 | Dialog misi (`Dialog/QuestDialogs/`) | 27 file | 🕓 |
-| **Total tersisa** | **29 file** | |
+| **Total tersisa** | **26 file** | |
 
 ### 🚫 Tidak termasuk target terjemahan
 
