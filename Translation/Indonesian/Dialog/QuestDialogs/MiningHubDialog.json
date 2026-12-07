@@ -1,232 +1,227 @@
 {
-	"list" : 
-	[
+	"list": [
 		{
-			"entries" : 
-			[
+			"entries": [
 				{
-					"audio" : "Dialog - NpcPhone",
-					"lines" : 
-					[
+					"audio": "Dialog - NpcPhone",
+					"lines": [
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_q12_01_01",
-							"text" : "Ey, hotshot! It’s Lorenzo."
+							"duration": 3,
+							"sound": "lorenzo_q12_01_01",
+							"text": "Hei, jagoan! Ini Lorenzo."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_q12_01_02",
-							"text" : "Listen, I was thinkin’ about that gyro-core."
+							"duration": 3,
+							"sound": "lorenzo_q12_01_02",
+							"text": "Dengarkan, aku sedang memikirkan gyro-core itu."
 						},
 						{
-							"duration" : 5.0,
-							"sound" : "lorenzo_q12_01_03",
-							"text" : "That hub’s sitting on a strata of bedrock. Real tough stuff, you get me?"
+							"duration": 5,
+							"sound": "lorenzo_q12_01_03",
+							"text": "Pusat penambangan itu berdiri di atas lapisan batuan dasar. Keras sekali, paham?"
 						},
 						{
-							"duration" : 6.0,
-							"sound" : "lorenzo_q12_01_04",
-							"text" : "Either you use the infrastructure Wonk put together already, or you ain’t getting through it at all."
+							"duration": 6,
+							"sound": "lorenzo_q12_01_04",
+							"text": "Kau harus menggunakan infrastruktur yang sudah dibangun Wonk, kalau tidak, kau tidak akan bisa menembusnya."
 						},
 						{
-							"duration" : 5.0,
-							"sound" : "lorenzo_q12_01_05",
-							"text" : "Way I see it, that mine’s been left on its own for a while. Musta gone into safe mode."
+							"duration": 5,
+							"sound": "lorenzo_q12_01_05",
+							"text": "Menurutku, tambang itu sudah lama ditinggalkan. Mungkin sistemnya masuk ke mode aman."
 						},
 						{
-							"duration" : 5.0,
-							"sound" : "lorenzo_q12_01_06",
-							"text" : "And I don’t think clankers do maintenance, seein’ how they’ve all gone homicidal."
+							"duration": 5,
+							"sound": "lorenzo_q12_01_06",
+							"text": "Dan kurasa robot-robot itu tidak pernah melakukan perawatan, melihat mereka sekarang berubah menjadi pembunuh."
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "lorenzo_q12_01_07",
-							"text" : "Now the hub should be a standard Wonk Planetary Mining Hub."
+							"duration": 4,
+							"sound": "lorenzo_q12_01_07",
+							"text": "Seharusnya pusat itu merupakan Pusat Penambangan Planet Wonk standar."
 						},
 						{
-							"duration" : 6.0,
-							"sound" : "lorenzo_q12_01_08",
-							"text" : "Meanin’ it’s mostly automated. Could be operated by one person when it’s fully powered."
+							"duration": 6,
+							"sound": "lorenzo_q12_01_08",
+							"text": "Artinya, sebagian besar sistemnya otomatis. Satu orang saja bisa mengoperasikannya jika dayanya sudah pulih sepenuhnya."
 						},
 						{
-							"duration" : 5.0,
-							"sound" : "lorenzo_q12_01_09",
-							"text" : "So here’s what I’m gonna do: I’ll head back to my ship, see if I can salvage my gear."
+							"duration": 5,
+							"sound": "lorenzo_q12_01_09",
+							"text": "Jadi, begini rencanaku: aku akan kembali ke kapalku dan mencoba menyelamatkan perlengkapanku."
 						},
 						{
-							"duration" : 5.0,
-							"sound" : "lorenzo_q12_01_10",
-							"text" : "I’ll stop by some ruins, try to salvage anything I need to keep that place goin’."
+							"duration": 5,
+							"sound": "lorenzo_q12_01_10",
+							"text": "Aku akan mampir ke beberapa reruntuhan dan mencari barang-barang yang kubutuhkan untuk menjaga tempat itu tetap beroperasi."
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "lorenzo_q12_01_11",
-							"text" : "All you gotta do is find some batteries to power the Mining Hub stations."
+							"duration": 4,
+							"sound": "lorenzo_q12_01_11",
+							"text": "Tugasmu hanya mencari beberapa baterai untuk menyalakan stasiun-stasiun di Pusat Penambangan."
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "lorenzo_q12_01_12",
-							"text" : "Should be enough to bring that place back to life, get it running."
+							"duration": 4,
+							"sound": "lorenzo_q12_01_12",
+							"text": "Seharusnya itu cukup untuk menghidupkan kembali tempat tersebut dan membuatnya beroperasi."
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "lorenzo_q12_01_13",
-							"text" : "I’ll be there soon as I can, okay? Just don’t do nothin’ I wouldn’t do."
+							"duration": 4,
+							"sound": "lorenzo_q12_01_13",
+							"text": "Aku akan segera menyusul begitu bisa, oke? Jangan lakukan sesuatu yang tidak akan kulakukan."
 						},
 						{
-							"duration" : 2.0,
-							"sound" : "lorenzo_q12_01_14",
-							"text" : "Lorenzo out."
+							"duration": 2,
+							"sound": "lorenzo_q12_01_14",
+							"text": "Lorenzo selesai."
 						}
 					],
-					"name" : "LorenzoActivateHub",
-					"speaker" : "#{DIALOG_NAME_LORENZO}"
+					"name": "LorenzoActivateHub",
+					"speaker": "#{DIALOG_NAME_LORENZO}"
 				},
 				{
-					"audio" : "Dialog - NpcPhone",
-					"lines" : 
-					[
+					"audio": "Dialog - NpcPhone",
+					"lines": [
 						{
-							"duration" : 4.0,
-							"sound" : "lorenzo_q12_02_01",
-							"text" : "How’s it hangin’ hotshot? You workin’ hard or hardly working, eh?"
+							"duration": 4,
+							"sound": "lorenzo_q12_02_01",
+							"text": "Bagaimana kabarmu, jagoan? Sibuk bekerja atau malah tidak bekerja sama sekali, ya?"
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "lorenzo_q12_02_02",
-							"text" : "Ah, I kid. I know you been knocking it outta the park."
+							"duration": 4,
+							"sound": "lorenzo_q12_02_02",
+							"text": "Ah, aku hanya bercanda. Aku tahu kau sudah bekerja keras."
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "lorenzo_q12_02_03",
-							"text" : "Listen, I musta forgot to tell you, but the batteries alone won’t do it."
+							"duration": 4,
+							"sound": "lorenzo_q12_02_03",
+							"text": "Dengarkan, sepertinya aku lupa memberitahumu, baterai saja tidak cukup."
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "lorenzo_q12_02_04",
-							"text" : "Soon as you got ‘em all in place, you need to throw the breaker."
+							"duration": 4,
+							"sound": "lorenzo_q12_02_04",
+							"text": "Setelah semuanya terpasang, kau harus mengaktifkan pemutus arus listrik."
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "lorenzo_q12_02_05",
-							"text" : "It’s a HUGE lever, you can’t miss it. Alright, hotshot? Lorenzo out!"
+							"duration": 4,
+							"sound": "lorenzo_q12_02_05",
+							"text": "Tuasnya BESAR sekali, mustahil tidak terlihat. Mengerti, jagoan? Lorenzo selesai!"
 						}
 					],
-					"name" : "PullTheSwitch",
-					"speaker" : "#{DIALOG_NAME_LORENZO}"
+					"name": "PullTheSwitch",
+					"speaker": "#{DIALOG_NAME_LORENZO}"
 				},
 				{
-					"audio" : "Dialog - NpcPhone",
-					"lines" : 
-					[
+					"audio": "Dialog - NpcPhone",
+					"lines": [
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_q12_03_01",
-							"text" : "Yo, hotshot! Ey! Can you hear me? Hello?"
+							"duration": 3,
+							"sound": "lorenzo_q12_03_01",
+							"text": "Yo, jagoan! Hei! Bisa dengar aku? Halo?"
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "lorenzo_q12_03_02",
-							"text" : "There you are. Musta butt-dialed me. Didn’t mean to pry but…"
+							"duration": 4,
+							"sound": "lorenzo_q12_03_02",
+							"text": "Nah, akhirnya. Sepertinya aku tidak sengaja meneleponmu dari dalam saku. Bukan bermaksud menguping, tapi..."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_q12_03_03",
-							"text" : "Were you talking to a Wonky? "
+							"duration": 3,
+							"sound": "lorenzo_q12_03_03",
+							"text": "Apa tadi kau sedang berbicara dengan Wonky?"
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "lorenzo_q12_03_04",
-							"text" : "You ain’t never heard of it? It’s the company mascot!"
+							"duration": 4,
+							"sound": "lorenzo_q12_03_04",
+							"text": "Kau belum pernah mendengarnya? Itu maskot perusahaan!"
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "lorenzo_q12_03_05",
-							"text" : "They made a whole hullabaloo about it and everything."
+							"duration": 4,
+							"sound": "lorenzo_q12_03_05",
+							"text": "Mereka bahkan membuat acara besar-besaran untuknya."
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "lorenzo_q12_03_06",
-							"text" : "Apparently some bigwig’s kid drew it as a huge lizard and it stuck."
+							"duration": 4,
+							"sound": "lorenzo_q12_03_06",
+							"text": "Katanya, anak salah satu petinggi perusahaan menggambarnya sebagai kadal raksasa, lalu gambar itu dipakai."
 						},
 						{
-							"duration" : 5.0,
-							"sound" : "lorenzo_q12_03_07",
-							"text" : "Of course, everybody hated it but they’d already spent all the money on ads…"
+							"duration": 5,
+							"sound": "lorenzo_q12_03_07",
+							"text": "Tentu saja semua orang membencinya, tapi mereka telanjur menghabiskan banyak uang untuk iklan..."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_q12_03_08",
-							"text" : "So they made him the face of the company store."
+							"duration": 3,
+							"sound": "lorenzo_q12_03_08",
+							"text": "Akhirnya, mereka menjadikannya wajah toko perusahaan."
 						},
 						{
-							"duration" : 5.0,
-							"sound" : "lorenzo_q12_03_09",
-							"text" : "Then stuck one company store in every Mining Hub in every. Single. Planet."
+							"duration": 5,
+							"sound": "lorenzo_q12_03_09",
+							"text": "Lalu mereka membangun satu toko perusahaan di setiap Pusat Penambangan, di setiap planet. Satu. Per. Satu."
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "lorenzo_q12_03_10",
-							"text" : "But Wonk being Wonk, they couldn’t let well enough alone, eh?"
+							"duration": 4,
+							"sound": "lorenzo_q12_03_10",
+							"text": "Tapi namanya juga Wonk, mereka tidak bisa membiarkan sesuatu berjalan begitu saja, ya?"
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_q12_03_11",
-							"text" : "Hadda squeeze all the money they could outta it."
+							"duration": 3,
+							"sound": "lorenzo_q12_03_11",
+							"text": "Mereka harus memeras uang sebanyak mungkin dari semuanya."
 						},
 						{
-							"duration" : 6.0,
-							"sound" : "lorenzo_q12_03_12",
-							"text" : "So what they did was, they gave us all the drillbits and the tools we needed for free, eh?"
+							"duration": 6,
+							"sound": "lorenzo_q12_03_12",
+							"text": "Jadi, mereka memberi kita semua mata bor dan perkakas yang dibutuhkan secara gratis, ya?"
 						},
 						{
-							"duration" : 5.0,
-							"sound" : "lorenzo_q12_03_13",
-							"text" : "But the real primo stuff? The explosives and the high-tech Sticky Wheels?"
+							"duration": 5,
+							"sound": "lorenzo_q12_03_13",
+							"text": "Tapi barang-barang unggulan? Bahan peledak dan Roda Lengket berteknologi tinggi?"
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_q12_03_14",
-							"text" : "They stuck ‘em behind a paywall."
+							"duration": 3,
+							"sound": "lorenzo_q12_03_14",
+							"text": "Semuanya mereka kunci di balik sistem pembayaran."
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "lorenzo_q12_03_15",
-							"text" : "You wanted ‘em? You had to fork over part of your quota."
+							"duration": 4,
+							"sound": "lorenzo_q12_03_15",
+							"text": "Kalau menginginkannya, kau harus menyerahkan sebagian kuotamu."
 						},
 						{
-							"duration" : 5.0,
-							"sound" : "lorenzo_q12_03_16",
-							"text" : "Look for some valuables nearby. Anything big and shiny and expensive-lookin’."
+							"duration": 5,
+							"sound": "lorenzo_q12_03_16",
+							"text": "Coba cari barang berharga di sekitar sini. Apa pun yang besar, berkilau, dan terlihat mahal."
 						},
 						{
-							"duration" : 5.0,
-							"sound" : "lorenzo_q12_03_17",
-							"text" : "I know they look useless, but I’m sure we can find more all over the place."
+							"duration": 5,
+							"sound": "lorenzo_q12_03_17",
+							"text": "Aku tahu benda-benda itu tampak tidak berguna, tapi aku yakin kita bisa menemukan lebih banyak di berbagai tempat."
 						},
 						{
-							"duration" : 5.0,
-							"sound" : "lorenzo_q12_03_18",
-							"text" : "The good news is that I know the prices look crazy, but regular deposits add up."
+							"duration": 5,
+							"sound": "lorenzo_q12_03_18",
+							"text": "Kabar baiknya, meskipun harganya terlihat gila, hasil setoran rutin akan terus bertambah."
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "lorenzo_q12_03_19",
-							"text" : "You’ll be getting your mitts on the good stuff in no time, you get me?"
+							"duration": 4,
+							"sound": "lorenzo_q12_03_19",
+							"text": "Tidak lama lagi kau bisa mendapatkan barang-barang bagus itu, paham?"
 						},
 						{
-							"duration" : 5.0,
-							"sound" : "lorenzo_q12_03_20",
-							"text" : "Yes sir, we’re gonna be down and off this rock before you can say gabbagool!"
+							"duration": 5,
+							"sound": "lorenzo_q12_03_20",
+							"text": "Ya, kita akan segera turun dan meninggalkan batu besar ini sebelum kau sempat mengucapkan gabbagool!"
 						}
 					],
-					"name" : "LorenzoPlaceValuable",
-					"speaker" : "#{DIALOG_NAME_LORENZO}"
+					"name": "LorenzoPlaceValuable",
+					"speaker": "#{DIALOG_NAME_LORENZO}"
 				}
 			],
-			"speaker" : "#{DIALOG_NAME_LORENZO}",
-			"title" : "Lorenzo Mining hub",
-			"uuid" : "3dd519c1-44df-4a35-a966-82cb0a445217"
+			"speaker": "#{DIALOG_NAME_LORENZO}",
+			"title": "Pusat Penambangan Lorenzo",
+			"uuid": "3dd519c1-44df-4a35-a966-82cb0a445217"
 		}
 	]
 }
