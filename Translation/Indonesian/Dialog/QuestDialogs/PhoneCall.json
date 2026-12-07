@@ -20,7 +20,7 @@
 				}
 			],
 			"speaker" : "#{DIALOG_NAME_MYSTERIOUS}",
-			"title" : "Missed Call",
+			"title" : "Panggilan Tak Terjawab",
 			"uuid" : "08b770ad-1e49-4477-80f6-53329500eaef"
 		}
 	]
