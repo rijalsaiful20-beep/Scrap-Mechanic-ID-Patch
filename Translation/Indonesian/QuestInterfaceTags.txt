@@ -1,143 +1,143 @@
 ﻿
 ---- Main Quests in order -----
 --------------------------------------------------------------------------
-QUEST_TUTORIAL_TITLE Getting Started
-QUEST_TUTORIAL_FIRE_DESC No time to rest; put out the burning ship!
-QUEST_TUTORIAL_BUCKET Find a #FFFFC0bucket#FFFFFF of water
-QUEST_TUTORIAL_EXTINGUISH Put out all fires #FFFFC0inside#FFFFFF the ship
-QUEST_TUTORIAL_POWER_DESC The power is out. Search the crash site for the missing battery!
-QUEST_TUTORIAL_CONNECT_DESC The ship's console is broken and the wiring is severed.
-QUEST_TUTORIAL_CRAFT Craft a #FFFFC0Connect Tool
-QUEST_TUTORIAL_CONNECT Reconnect the ship's console
-QUEST_TUTORIAL_USE_CONSOLE_DESC The ship's console is now up and running.
-QUEST_TUTORIAL_USE_CONSOLE Use the ship's console
-QUEST_TUTORIAL_FIND_STATION_DESC The #FFFFC0Logbook#FFFFFF is an essential tool for every Mechanic.
-QUEST_TUTORIAL_OPEN Press #FFFFC0%s#FFFFFF to open the #FFFFC0Logbook
-QUEST_TUTORIAL_TRACK Set a waypoint to the #FFFFC0Mechanic Station#FFFFFF
+QUEST_TUTORIAL_TITLE Memulai Petualangan
+QUEST_TUTORIAL_FIRE_DESC Tidak ada waktu untuk beristirahat; padamkan api di kapal yang terbakar!
+QUEST_TUTORIAL_BUCKET Cari #FFFFC0ember#FFFFFF berisi air
+QUEST_TUTORIAL_EXTINGUISH Padamkan semua api #FFFFC0di dalam#FFFFFF kapal
+QUEST_TUTORIAL_POWER_DESC Listrik padam. Cari baterai yang hilang di lokasi kecelakaan kapal!
+QUEST_TUTORIAL_CONNECT_DESC Konsol kapal rusak dan kabelnya terputus.
+QUEST_TUTORIAL_CRAFT Buat #FFFFC0Alat Penyambung
+QUEST_TUTORIAL_CONNECT Sambungkan kembali konsol kapal
+QUEST_TUTORIAL_USE_CONSOLE_DESC Konsol kapal kini sudah berfungsi kembali.
+QUEST_TUTORIAL_USE_CONSOLE Gunakan konsol kapal
+QUEST_TUTORIAL_FIND_STATION_DESC #FFFFC0Buku Catatan#FFFFFF adalah alat penting bagi setiap Mekanik.
+QUEST_TUTORIAL_OPEN Tekan #FFFFC0%s#FFFFFF untuk membuka #FFFFC0Buku Catatan
+QUEST_TUTORIAL_TRACK Tandai lokasi #FFFFC0Stasiun Mekanik#FFFFFF pada peta
 
 --------------------------------------------------------------------------
-QUEST_MECHANICSTATION_TITLE The Mechanic Station
-QUEST_MECHANICSTATION_FIND_DESC The planetary #FFFFC0Mechanic station#FFFFFF should have the equipment you need to survive.
-QUEST_MECHANICSTATION_FIND Reach the #FFFFC0Mechanic Station#FFFFFF
-QUEST_MECHANICSTATION_INVESTIGATE Investigate the Station
-QUEST_MECHANICSTATION_BATTERY_DESC You must restore power to the control panel.
-QUEST_MECHANICSTATION_CRAFTBOT_DESC You need a #FFFFC0Craftbot#FFFFFF to build better things to survive!
-QUEST_MECHANICSTATION_BUILD_CRAFTBOT Build a #FFFFC0Craftbot
-
---------------------------------------------------------------------------
-
-QUEST_FIND_BATTERY Find the #FFFFC0Master Battery #FFFFFFnearby
-QUEST_RESTORE_POWER Restore power
---------------------------------------------------------------------------
-
-QUEST_MYSTERIOUSCALLER_TITLE A Stranger in Need
-QUEST_MYSTERIOUSCALLER_HIDEOUT_DESC The stranger sounds distressed. Find out what's going on.
-QUEST_MYSTERIOUSCALLER_HIDEOUT_FIND Find the Stranger
-QUEST_MYSTERIOUSCALLER_DEFEND_DESC The stranger is under attack. Help him!
-QUEST_MYSTERIOUSCALLER_DEFEND Defend the Stranger
-QUEST_MYSTERIOUSCALLER_APPROACH Approach the Stranger
-QUEST_MYSTERIOUSCALLER_RUINS_DESC Help Hubert clear out the bots.
-QUEST_MYSTERIOUSCALLER_RUINS_FIND Go to the #FFFFC0nearby ruin
-QUEST_MYSTERIOUSCALLER_RUINS_DESTROY Destroy all bots
+QUEST_MECHANICSTATION_TITLE Stasiun Mekanik
+QUEST_MECHANICSTATION_FIND_DESC #FFFFC0Stasiun Mekanik#FFFFFF di planet ini seharusnya memiliki perlengkapan yang kamu butuhkan untuk bertahan hidup.
+QUEST_MECHANICSTATION_FIND Pergi ke #FFFFC0Stasiun Mekanik#FFFFFF
+QUEST_MECHANICSTATION_INVESTIGATE Selidiki stasiun
+QUEST_MECHANICSTATION_BATTERY_DESC Kamu harus memulihkan daya ke panel kontrol.
+QUEST_MECHANICSTATION_CRAFTBOT_DESC Kamu membutuhkan #FFFFC0Craftbot#FFFFFF untuk membuat berbagai barang yang lebih baik demi bertahan hidup!
+QUEST_MECHANICSTATION_BUILD_CRAFTBOT Buat #FFFFC0Craftbot
 
 --------------------------------------------------------------------------
 
-QUEST_FEEDTHEFARMERS_TITLE Palate Cleanser
-QUEST_FEEDTHEFARMERS_FIND_DESC The Farmers' are starving. Help them out!
-QUEST_FEEDTHEFARMERS_FIND_STATION Find the nearby #FFFFC0Packing Station#FFFFFF
-QUEST_FEEDTHEFARMERS_TOMATOES Tomatoes deposited
-QUEST_FEEDTHEFARMERS_DELIVER_CRATE_DESC Return to the #FFFFC0Farmers' Hideout.#FFFFFF
-QUEST_FEEDTHEFARMERS_DELIVER_CRATE Deliver the crate to the Hideout
-QUEST_FEEDTHEFARMERS_DEPOSIT_CRATE Deposit the crate at the Trader
+QUEST_FIND_BATTERY Temukan #FFFFC0Baterai Utama #FFFFFFdi sekitar sini
+QUEST_RESTORE_POWER Pulihkan aliran listrik
+--------------------------------------------------------------------------
+
+QUEST_MYSTERIOUSCALLER_TITLE Orang Asing yang Membutuhkan Bantuan
+QUEST_MYSTERIOUSCALLER_HIDEOUT_DESC Orang asing itu terdengar sedang dalam kesulitan. Cari tahu apa yang terjadi.
+QUEST_MYSTERIOUSCALLER_HIDEOUT_FIND Temukan orang asing itu
+QUEST_MYSTERIOUSCALLER_DEFEND_DESC Orang asing itu sedang diserang. Bantu dia!
+QUEST_MYSTERIOUSCALLER_DEFEND Lindungi orang asing itu
+QUEST_MYSTERIOUSCALLER_APPROACH Dekati orang asing itu
+QUEST_MYSTERIOUSCALLER_RUINS_DESC Bantu Hubert membersihkan reruntuhan dari para bot.
+QUEST_MYSTERIOUSCALLER_RUINS_FIND Pergi ke reruntuhan #FFFFC0di dekat sini
+QUEST_MYSTERIOUSCALLER_RUINS_DESTROY Hancurkan semua bot
 
 --------------------------------------------------------------------------
 
-QUEST_CLEARMINIDUNGEON_TITLE A Farmers Side Hustle 
-QUEST_CLEARMINIDUNGEON_HUBERT_DESC Find out what Hubert's up to.
-QUEST_CLEARMINIDUNGEON_KEY Take the #FFFFC0Growlab Key
-QUEST_CLEARMINIDUNGEON_TRACK_DESC Track the Growlab's location from the #FFFFC0Logbook.
-QUEST_CLEARMINIDUNGEON_ENTER Enter the #FFFFC0Growlab#FFFFFF
-QUEST_CLEARMINIDUNGEON_END_DESC Explore the #FFFFC0Growlab.
-QUEST_CLEARMINIDUNGEON_END Reach the end
-QUEST_CLEARMINIDUNGEON_REWARD Claim your reward
-QUEST_CLEARMINIDUNGEON_EXIT Exit through the #FFFFC0trash chute
+QUEST_FEEDTHEFARMERS_TITLE Penyegar Selera
+QUEST_FEEDTHEFARMERS_FIND_DESC Para Petani sedang kelaparan. Bantu mereka!
+QUEST_FEEDTHEFARMERS_FIND_STATION Temukan #FFFFC0Stasiun Pengemasan#FFFFFF terdekat
+QUEST_FEEDTHEFARMERS_TOMATOES Tomat berhasil disetorkan
+QUEST_FEEDTHEFARMERS_DELIVER_CRATE_DESC Kembali ke #FFFFC0Persembunyian Petani.#FFFFFF
+QUEST_FEEDTHEFARMERS_DELIVER_CRATE Antar peti ke persembunyian
+QUEST_FEEDTHEFARMERS_DEPOSIT_CRATE Setorkan peti kepada Pedagang
 
 --------------------------------------------------------------------------
 
-QUEST_WATCHTOWER_TITLE Home is Where Your Couch Is
-QUEST_WATCHTOWER_BUILD_DESC Help Hubert rebuild his tower. See the required materials in the #FFFFC0console#FFFFFF or the #FFFFC0Quest log.
-QUEST_WATCHTOWER_BUILD Rebuild Hubert's Watchtower
+QUEST_CLEARMINIDUNGEON_TITLE Pekerjaan Sampingan Petani
+QUEST_CLEARMINIDUNGEON_HUBERT_DESC Cari tahu apa yang sedang dilakukan Hubert.
+QUEST_CLEARMINIDUNGEON_KEY Ambil #FFFFC0Kunci Growlab
+QUEST_CLEARMINIDUNGEON_TRACK_DESC Lacak lokasi Growlab melalui #FFFFC0Buku Catatan.
+QUEST_CLEARMINIDUNGEON_ENTER Masuk ke #FFFFC0Growlab#FFFFFF
+QUEST_CLEARMINIDUNGEON_END_DESC Jelajahi #FFFFC0Growlab.
+QUEST_CLEARMINIDUNGEON_END Capai ujung area
+QUEST_CLEARMINIDUNGEON_REWARD Ambil hadiahmu
+QUEST_CLEARMINIDUNGEON_EXIT Keluar melalui #FFFFC0saluran pembuangan sampah
 
 --------------------------------------------------------------------------
 
-QUEST_FINDRECORDING_TITLE Lost and Found
-QUEST_FINDRECORDING_RECORDING_DESC Meet Hubert at the entrance to the #FFFFC0Hideout.#FFFFFF
-QUEST_FINDRECORDING_RECORDING_LISTEN Get and listen to the #FFFFC0Audio Log#FFFFFF from Hubert
-QUEST_FINDRECORDING_FIND_DESC Find the #FFFFC0abandoned bunks#FFFFFF mentioned in the recording.
-QUEST_FIND_LOCATION_BUNKS Find the #FFFFC0Bunks
-QUEST_FINDRECORDING_INVESTIGATE Investigate the #FFFFC0Bunks
-QUEST_FINDRECORDING_RETRIEVE_DESC There's another recording here, retrieve and play it.
-QUEST_FINDRECORDING_RETRIEVE_LISTEN Listen to the #FFFFC0Audio Log
+QUEST_WATCHTOWER_TITLE Rumah Adalah Tempat Sofamu Berada
+QUEST_WATCHTOWER_BUILD_DESC Bantu Hubert membangun kembali menaranya. Lihat bahan yang dibutuhkan melalui #FFFFC0konsol#FFFFFF atau #FFFFC0Jurnal Misi.
+QUEST_WATCHTOWER_BUILD Bangun kembali Menara Pengawas Hubert
 
 --------------------------------------------------------------------------
 
-QUEST_CLEARWAREHOUSE_TITLE The Warehouse
-QUEST_CLEARWAREHOUSE_KEY Take the #FFFFC0Warehouse Key
-QUEST_CLEARWAREHOUSE_LOOK_DESC Reach the Warehouse and look for the #FFFFC0Mechanic#FFFFFF that made the recordings.
-QUEST_CLEARWAREHOUSE_FIND Find the #FFFFC0Warehouse
-QUEST_CLEARWAREHOUSE_ENTER Enter the #FFFFC0Warehouse
-QUEST_CLEARWAREHOUSE_INVESTIGATE Investigate the #FFFFC0Warehouse
-QUEST_CLEARWAREHOUSE_SHAKING_DESC The Warehouse is shaking. Something big is on the roof.
-QUEST_CLEARWAREHOUSE_ROOF Reach the roof
-QUEST_CLEARWAREHOUSE_DEFEAT Defeat the #FFFFC0Trashbot
+QUEST_FINDRECORDING_TITLE Hilang dan Ditemukan
+QUEST_FINDRECORDING_RECORDING_DESC Temui Hubert di pintu masuk #FFFFC0Persembunyian.#FFFFFF
+QUEST_FINDRECORDING_RECORDING_LISTEN Ambil dan dengarkan #FFFFC0Rekaman Audio#FFFFFF dari Hubert
+QUEST_FINDRECORDING_FIND_DESC Temukan #FFFFC0barak tidur terbengkalai#FFFFFF yang disebutkan dalam rekaman.
+QUEST_FIND_LOCATION_BUNKS Temukan #FFFFC0barak tidur
+QUEST_FINDRECORDING_INVESTIGATE Selidiki #FFFFC0barak tidur
+QUEST_FINDRECORDING_RETRIEVE_DESC Ada rekaman lain di sini. Ambil dan putar rekaman tersebut.
+QUEST_FINDRECORDING_RETRIEVE_LISTEN Dengarkan #FFFFC0Rekaman Audio
 
 --------------------------------------------------------------------------
 
-QUEST_WAREHOUSEDESTRUCTIONQUEST_TITLE Wonk-Y Business
-QUEST_WAREHOUSEDESTRUCTIONQUEST_FOLLOW_DESC Lorenzo seems to know what's going on. Follow him
-QUEST_WAREHOUSEDESTRUCTIONQUEST_FOLLOW Follow Lorenzo
-QUEST_WAREHOUSEDESTRUCTIONQUEST_BREAK_CHEST Break the balloon chest
-QUEST_WAREHOUSEDESTRUCTIONQUEST_APPROACH Approach Lorenzo
-QUEST_WAREHOUSEDESTRUCTIONQUEST_OPEN Interact with console
-QUEST_WAREHOUSEDESTRUCTIONQUEST_BREAK_MAINFRAME_DESC Break the main frame
-QUEST_WAREHOUSEDESTRUCTIONQUEST_BREAK_MAINFRAME Break the main frame
-QUEST_WAREHOUSEDESTRUCTIONQUEST_ESCAPE_DESC The Warehouse is about to self-destruct
-QUEST_WAREHOUSEDESTRUCTIONQUEST_ESCAPE Escape the warehouse
+QUEST_CLEARWAREHOUSE_TITLE Gudang
+QUEST_CLEARWAREHOUSE_KEY Ambil #FFFFC0Kunci Gudang
+QUEST_CLEARWAREHOUSE_LOOK_DESC Pergi ke Gudang dan cari #FFFFC0Mekanik#FFFFFF yang membuat rekaman tersebut.
+QUEST_CLEARWAREHOUSE_FIND Temukan #FFFFC0Gudang
+QUEST_CLEARWAREHOUSE_ENTER Masuk ke #FFFFC0Gudang
+QUEST_CLEARWAREHOUSE_INVESTIGATE Selidiki #FFFFC0Gudang
+QUEST_CLEARWAREHOUSE_SHAKING_DESC Gudang sedang bergetar. Ada sesuatu yang besar di atapnya.
+QUEST_CLEARWAREHOUSE_ROOF Capai bagian atap
+QUEST_CLEARWAREHOUSE_DEFEAT Kalahkan #FFFFC0Trashbot
 
 --------------------------------------------------------------------------
 
-QUEST_SAVEWATCHTOWER_TITLE Where's the Fire?
-QUEST_SAVEWATCHTOWER_RETURN_DESC Hubert needs you!
-QUEST_SAVEWATCHTOWER_RETURN Return to the #FFFFC0Hideout
-QUEST_SAVEWATCHTOWER_EXTINGUISH_DESC Help Hubert put out the fires.
-QUEST_SAVEWATCHTOWER_EXTINGUISHER Get Extinguisher from Hubert
-QUEST_SAVEWATCHTOWER_FIRES Put out the fires
+QUEST_WAREHOUSEDESTRUCTIONQUEST_TITLE Bisnis Wonk-Y
+QUEST_WAREHOUSEDESTRUCTIONQUEST_FOLLOW_DESC Lorenzo sepertinya tahu apa yang sedang terjadi. Ikuti dia.
+QUEST_WAREHOUSEDESTRUCTIONQUEST_FOLLOW Ikuti Lorenzo
+QUEST_WAREHOUSEDESTRUCTIONQUEST_BREAK_CHEST Hancurkan peti balon
+QUEST_WAREHOUSEDESTRUCTIONQUEST_APPROACH Dekati Lorenzo
+QUEST_WAREHOUSEDESTRUCTIONQUEST_OPEN Berinteraksi dengan konsol
+QUEST_WAREHOUSEDESTRUCTIONQUEST_BREAK_MAINFRAME_DESC Hancurkan kerangka utama
+QUEST_WAREHOUSEDESTRUCTIONQUEST_BREAK_MAINFRAME Hancurkan kerangka utama
+QUEST_WAREHOUSEDESTRUCTIONQUEST_ESCAPE_DESC Gudang akan segera menghancurkan dirinya sendiri.
+QUEST_WAREHOUSEDESTRUCTIONQUEST_ESCAPE Kabur dari gudang
 
 --------------------------------------------------------------------------
 
-QUEST_REBUILD_WATCHTOWER_TITLE Built to Last
-QUEST_REBUILD_WATCHTOWER_REBUILD_DESC The Watchtower's wrecked…again. Help Hubert out!
-QUEST_REBUILD_WATCHTOWER_REBUILD Build the new Watchtower
+QUEST_SAVEWATCHTOWER_TITLE Di Mana Apinya?
+QUEST_SAVEWATCHTOWER_RETURN_DESC Hubert membutuhkan bantuanmu!
+QUEST_SAVEWATCHTOWER_RETURN Kembali ke #FFFFC0Persembunyian
+QUEST_SAVEWATCHTOWER_EXTINGUISH_DESC Bantu Hubert memadamkan api.
+QUEST_SAVEWATCHTOWER_EXTINGUISHER Ambil alat pemadam api dari Hubert
+QUEST_SAVEWATCHTOWER_FIRES Padamkan api
 
 --------------------------------------------------------------------------
 
-QUEST_FINDEXCAVATION_TITLE Down Below
-QUEST_FINDEXCAVATION_LORENZO_DESC Lorenzo says he's got a plan. Best prepare for a long journey!
-QUEST_FINDEXCAVATION_FIND Meet Lorenzo
-QUEST_FINDEXCAVATION_KEY Grab the Key
-QUEST_FINDEXCAVATION_ISLAND_DESC Cross the bridge and search the island for a way #FFFFC0Underground.#FFFFFF
-QUEST_FINDEXCAVATION_PULL_LEVER Pull the lever
-QUEST_FINDEXCAVATION_SEARCH Search the island
-QUEST_FINDEXCAVATION_OPEN_ELEVATOR Enter and use the #FFFFC0Elevator
-QUEST_FINDEXCAVATION_UNDERGROUND_DESC Explore the #FFFFC0Underground.
-QUEST_FINDEXCAVATION_EXPLORE Follow the abandoned tunnel
+QUEST_REBUILD_WATCHTOWER_TITLE Dibuat untuk Bertahan Lama
+QUEST_REBUILD_WATCHTOWER_REBUILD_DESC Menara Pengawas itu hancur lagi. Bantu Hubert memperbaikinya!
+QUEST_REBUILD_WATCHTOWER_REBUILD Bangun Menara Pengawas yang baru
 
 --------------------------------------------------------------------------
 
-QUEST_ACTIVATE_MININGHUB_TITLE The Mining Hub
-QUEST_ACTIVATE_MININGHUB_POWER_DESC Find #FFFFC0Power-Batteries#FFFFFF and slot them into the stations.
-QUEST_ACTIVATE_MININGHUB_POWER_DISPENSER #FFFFC0Dispenser#FFFFFF Activated
-QUEST_ACTIVATE_MININGHUB_POWER_SMELTER #FFFFC0Smelter#FFFFFF Activated
+QUEST_FINDEXCAVATION_TITLE Jauh di Bawah Tanah
+QUEST_FINDEXCAVATION_LORENZO_DESC Lorenzo bilang dia punya rencana. Sebaiknya persiapkan diri untuk perjalanan panjang!
+QUEST_FINDEXCAVATION_FIND Temui Lorenzo
+QUEST_FINDEXCAVATION_KEY Ambil kuncinya
+QUEST_FINDEXCAVATION_ISLAND_DESC Seberangi jembatan dan cari jalan menuju #FFFFC0bawah tanah.#FFFFFF
+QUEST_FINDEXCAVATION_PULL_LEVER Tarik tuas
+QUEST_FINDEXCAVATION_SEARCH Jelajahi pulau
+QUEST_FINDEXCAVATION_OPEN_ELEVATOR Masuk dan gunakan #FFFFC0Lift
+QUEST_FINDEXCAVATION_UNDERGROUND_DESC Jelajahi area #FFFFC0bawah tanah.
+QUEST_FINDEXCAVATION_EXPLORE Ikuti terowongan yang terbengkalai
+
+--------------------------------------------------------------------------
+
+QUEST_ACTIVATE_MININGHUB_TITLE Pusat Pertambangan
+QUEST_ACTIVATE_MININGHUB_POWER_DESC Temukan #FFFFC0Baterai Daya#FFFFFF dan pasang pada stasiun-stasiun yang tersedia.
+QUEST_ACTIVATE_MININGHUB_POWER_DISPENSER #FFFFC0Dispenser#FFFFFF Diaktifkan
+QUEST_ACTIVATE_MININGHUB_POWER_SMELTER #FFFFC0Smelter#FFFFFF Diaktifkan
 QUEST_ACTIVATE_MININGHUB_POWER_CASTER #FFFFC0Caster#FFFFFF Activated
 QUEST_ACTIVATE_MININGHUB_POWER_POWERRAILS #FFFFC0Power Rails#FFFFFF Activated
 QUEST_ACTIVATE_MININGHUB_ACTIVATE_PYLON_MAIN The #FFFFC0Mining Hub#FFFFFF is ready to be activated.
