@@ -1,376 +1,370 @@
 {
-	"list" : 
-	[
+	"list": [
 		{
-			"entries" : 
-			[
+			"entries": [
 				{
-					"audio" : "Dialog - NpcPhone",
-					"lines" : 
-					[
+					"audio": "Dialog - NpcPhone",
+					"lines": [
 						{
-							"duration" : 4.0,
-							"sound" : "lorenzo_q11_01_01",
-							"text" : "Ey, hotshot, what’s cookin’? It’s your pal, Lorenzo!"
+							"duration": 4,
+							"sound": "lorenzo_q11_01_01",
+							"text": "Hei, jagoan! Apa kabar? Ini temanmu, Lorenzo!"
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "lorenzo_q11_01_02",
-							"text" : "You know how hard it is to get proper reception on this rock?"
+							"duration": 4,
+							"sound": "lorenzo_q11_01_02",
+							"text": "Kau tahu betapa sulitnya mendapatkan sinyal yang bagus di planet terpencil ini?"
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_q11_01_03",
-							"text" : "Aw buddy you won’t believe what I went through!"
+							"duration": 3,
+							"sound": "lorenzo_q11_01_03",
+							"text": "Kawan, kau tidak akan percaya apa yang baru saja kualami!"
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "lorenzo_q11_01_04",
-							"text" : "What? You thought a lil’ explosion could stop me? Fat chance!"
+							"duration": 4,
+							"sound": "lorenzo_q11_01_04",
+							"text": "Apa? Kau pikir ledakan kecil bisa menghentikanku? Jangan harap!"
 						},
 						{
-							"duration" : 4.5,
-							"sound" : "lorenzo_q11_01_05",
-							"text" : "When I knew the place was gonna blow, I went for that package drop."
+							"duration": 4.5,
+							"sound": "lorenzo_q11_01_05",
+							"text": "Saat tahu tempat itu akan meledak, aku langsung menuju tempat penurunan paket."
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "lorenzo_q11_01_06",
-							"text" : "Barely held onto it when the whole place went kablooey!"
+							"duration": 4,
+							"sound": "lorenzo_q11_01_06",
+							"text": "Aku nyaris tidak bisa bertahan saat seluruh tempat itu meledak!"
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "lorenzo_q11_01_07",
-							"text" : "I’m telling you hotshot, I rode that thing like a wave."
+							"duration": 4,
+							"sound": "lorenzo_q11_01_07",
+							"text": "Percayalah, jagoan, aku menunggangi benda itu seperti sedang berselancar di atas ombak."
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "lorenzo_q11_01_08",
-							"text" : "I musta looked cool as all getout...until I hadda land."
+							"duration": 4,
+							"sound": "lorenzo_q11_01_08",
+							"text": "Aku pasti terlihat keren sekali… sampai akhirnya harus mendarat."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_q11_01_09",
-							"text" : "Not gonna mince words: it was pretty rough."
+							"duration": 3,
+							"sound": "lorenzo_q11_01_09",
+							"text": "Terus terang saja, pendaratannya cukup menyakitkan."
 						},
 						{
-							"duration" : 6.5,
-							"sound" : "lorenzo_q11_01_10",
-							"text" : "Luckily I landed in some meadow. It’s a good thing I’m great with my hands, cause I made me a splint."
+							"duration": 6.5,
+							"sound": "lorenzo_q11_01_10",
+							"text": "Untungnya aku mendarat di sebuah padang rumput. Untung aku terampil menggunakan tangan, jadi aku bisa membuat bidai sendiri."
 						},
 						{
-							"duration" : 5.0,
-							"sound" : "lorenzo_q11_01_11",
-							"text" : "Who needs insurance when you got some good scrap lyin’ around, am I right?"
+							"duration": 5,
+							"sound": "lorenzo_q11_01_11",
+							"text": "Siapa yang butuh asuransi kalau ada besi rongsokan bagus di sekitar kita? Betul, kan?"
 						},
 						{
-							"duration" : 5.5,
-							"sound" : "lorenzo_q11_01_12",
-							"text" : "Anyway, I was looking for materials when I caught me a bot, popped its headbox."
+							"duration": 5.5,
+							"sound": "lorenzo_q11_01_12",
+							"text": "Ngomong-ngomong, saat mencari bahan, aku menangkap seekor robot dan membongkar bagian kepalanya."
 						},
 						{
-							"duration" : 4.5,
-							"sound" : "lorenzo_q11_01_13",
-							"text" : "I wanted to see what was up with them, why they’d gone all feral."
+							"duration": 4.5,
+							"sound": "lorenzo_q11_01_13",
+							"text": "Aku ingin tahu apa yang terjadi pada mereka hingga menjadi begitu liar."
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "lorenzo_q11_01_14",
-							"text" : "Know what I found? Zilch, Nothing. It was all factory standard."
+							"duration": 4,
+							"sound": "lorenzo_q11_01_14",
+							"text": "Tahu apa yang kutemukan? Nihil. Tidak ada apa-apa. Semuanya masih standar pabrik."
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "lorenzo_q11_01_15",
-							"text" : "Meanin’ this is software. And all I know about software…"
+							"duration": 4,
+							"sound": "lorenzo_q11_01_15",
+							"text": "Artinya, ini semua berkaitan dengan perangkat lunak. Dan satu-satunya yang kutahu tentang perangkat lunak…"
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "lorenzo_q11_01_16",
-							"text" : "Is that some pencil neck back at Galactic HQ is writing it."
+							"duration": 4,
+							"sound": "lorenzo_q11_01_16",
+							"text": "Ada kutu buku di markas besar Galactic yang menulisnya."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_q11_01_17",
-							"text" : "That’s all the proof we’re gonna need."
+							"duration": 3,
+							"sound": "lorenzo_q11_01_17",
+							"text": "Itu sudah cukup menjadi bukti yang kita butuhkan."
 						},
 						{
-							"duration" : 6.5,
-							"sound" : "lorenzo_q11_01_18",
-							"text" : "People gotta know, hotshot. And our best chance for that to happen is to get that gyro-core."
+							"duration": 6.5,
+							"sound": "lorenzo_q11_01_18",
+							"text": "Orang-orang harus tahu, jagoan. Dan kesempatan terbaik kita untuk mengungkapnya adalah dengan mendapatkan gyro-core itu."
 						},
 						{
-							"duration" : 6.0,
-							"sound" : "lorenzo_q11_01_19",
-							"text" : "Thankfully, I kept the coordinates for that place we found back at the Warehouse."
+							"duration": 6,
+							"sound": "lorenzo_q11_01_19",
+							"text": "Untungnya, aku masih menyimpan koordinat tempat yang kita temukan di Gudang dulu."
 						},
 						{
-							"duration" : 3.5,
-							"sound" : "lorenzo_q11_01_20",
-							"text" : "I’ll ping them to ya, so meet me there, alright?"
+							"duration": 3.5,
+							"sound": "lorenzo_q11_01_20",
+							"text": "Akan kukirim koordinatnya kepadamu. Temui aku di sana, ya?"
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_q11_01_21",
-							"text" : "Lorenzo, out."
+							"duration": 3,
+							"sound": "lorenzo_q11_01_21",
+							"text": "Lorenzo, selesai!"
 						}
 					],
-					"name" : "Start",
-					"speaker" : "#{DIALOG_NAME_LORENZO}"
+					"name": "Start",
+					"speaker": "#{DIALOG_NAME_LORENZO}"
 				},
 				{
-					"audio" : "Dialog - NpcPhone",
-					"lines" : 
-					[
+					"audio": "Dialog - NpcPhone",
+					"lines": [
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_q11_02_01",
-							"text" : "Ey, hotshot, how’s it hangin’?"
+							"duration": 3,
+							"sound": "lorenzo_q11_02_01",
+							"text": "Hei, jagoan! Apa kabar?"
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "lorenzo_q11_02_02",
-							"text" : "Did you see that big scary thing that is flying by?"
+							"duration": 4,
+							"sound": "lorenzo_q11_02_02",
+							"text": "Apa kau melihat benda besar dan mengerikan yang baru saja terbang melintas?"
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "lorenzo_q11_02_03",
-							"text" : "That’s a Seekerbot. Planet-class. Ain’t no pushover, that one."
+							"duration": 4,
+							"sound": "lorenzo_q11_02_03",
+							"text": "Itu Seekerbot kelas planet. Bukan lawan yang bisa dianggap remeh."
 						},
 						{
-							"duration" : 4.5,
-							"sound" : "lorenzo_q11_02_04",
-							"text" : "Wonk uses those for planetary security, orbital defense, the works."
+							"duration": 4.5,
+							"sound": "lorenzo_q11_02_04",
+							"text": "Wonk menggunakan robot itu untuk keamanan planet, pertahanan orbit, dan berbagai keperluan lainnya."
 						},
 						{
-							"duration" : 4.5,
-							"sound" : "lorenzo_q11_02_05",
-							"text" : "These bad boys got enough firepower to take down a pirate fleet!"
+							"duration": 4.5,
+							"sound": "lorenzo_q11_02_05",
+							"text": "Robot-robot tangguh itu punya daya tembak yang cukup untuk melumpuhkan satu armada bajak laut!"
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "lorenzo_q11_02_06",
-							"text" : "Yes sir, they’re bad news...unless you’re working for Wonk."
+							"duration": 4,
+							"sound": "lorenzo_q11_02_06",
+							"text": "Benar sekali, mereka sangat berbahaya… kecuali kalau kau bekerja untuk Wonk."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_q11_02_07",
-							"text" : "See, them Seekers got this IFF system."
+							"duration": 3,
+							"sound": "lorenzo_q11_02_07",
+							"text": "Begini, Seekerbot itu dilengkapi sistem IFF."
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "lorenzo_q11_02_08",
-							"text" : "That’s fancy-schmancy for “Identify Friend or Foe.”"
+							"duration": 4,
+							"sound": "lorenzo_q11_02_08",
+							"text": "Itu singkatan keren dari \"Identify Friend or Foe\" (Identifikasi Kawan atau Lawan)."
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "lorenzo_q11_02_09",
-							"text" : "Means if you’re a Wonk guy or gal or other, you’re safe."
+							"duration": 4,
+							"sound": "lorenzo_q11_02_09",
+							"text": "Artinya, kalau kau bagian dari Wonk, siapa pun dirimu, kau akan aman."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_q11_02_10",
-							"text" : "But this one...this one ain’t that way at all."
+							"duration": 3,
+							"sound": "lorenzo_q11_02_10",
+							"text": "Tapi yang satu ini… sama sekali tidak seperti itu."
 						},
 						{
-							"duration" : 4.5,
-							"sound" : "lorenzo_q11_02_11",
-							"text" : "See, back when I was at the Warehouse, I was gonna grab onto it."
+							"duration": 4.5,
+							"sound": "lorenzo_q11_02_11",
+							"text": "Begini, saat masih di Gudang dulu, aku berniat menaiki robot itu."
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "lorenzo_q11_02_12",
-							"text" : "Plan was, I’d get snatched, then brought to a retrieval center."
+							"duration": 4,
+							"sound": "lorenzo_q11_02_12",
+							"text": "Rencananya, aku akan ditangkap lalu dibawa ke pusat penjemputan."
 						},
 						{
-							"duration" : 5.0,
-							"sound" : "lorenzo_q11_02_13",
-							"text" : "Someone would come by eventually, and Lorenzo would be home free!"
+							"duration": 5,
+							"sound": "lorenzo_q11_02_13",
+							"text": "Pada akhirnya seseorang pasti datang, dan Lorenzo pun bisa bebas!"
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_q11_02_14",
-							"text" : "But it didn’t go that way, not one bit."
+							"duration": 3,
+							"sound": "lorenzo_q11_02_14",
+							"text": "Tapi kenyataannya sama sekali tidak berjalan sesuai rencana."
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "lorenzo_q11_02_15",
-							"text" : "You know what that bunch bolts did, soon as it saw me?"
+							"duration": 4,
+							"sound": "lorenzo_q11_02_15",
+							"text": "Tahu apa yang dilakukan robot menyebalkan itu begitu melihatku?"
 						},
 						{
-							"duration" : 5.0,
-							"sound" : "lorenzo_q11_02_16",
-							"text" : "Peppered me with missiles it did. Rained down on me like hellfire!"
+							"duration": 5,
+							"sound": "lorenzo_q11_02_16",
+							"text": "Robot itu menghujaniku dengan rudal! Serangannya turun seperti hujan api!"
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "lorenzo_q11_02_17",
-							"text" : "So I did the only thing I could do that made sense: I let go."
+							"duration": 4,
+							"sound": "lorenzo_q11_02_17",
+							"text": "Jadi, aku melakukan satu-satunya hal yang masuk akal: melepaskan diri."
 						},
 						{
-							"duration" : 5.0,
-							"sound" : "lorenzo_q11_02_18",
-							"text" : "I fell and fell… SMACK DAB into that Trashbot’s caboose and like they say…"
+							"duration": 5,
+							"sound": "lorenzo_q11_02_18",
+							"text": "Aku terus jatuh… sampai akhirnya tepat menghantam bagian belakang Trashbot itu, dan seperti kata orang…"
 						},
 						{
-							"duration" : 2.5,
-							"sound" : "lorenzo_q11_02_19",
-							"text" : "The rest is history."
+							"duration": 2.5,
+							"sound": "lorenzo_q11_02_19",
+							"text": "Sisanya sudah menjadi sejarah."
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "lorenzo_q11_02_20",
-							"text" : "Listen, hotshot, thanks for the distraction."
+							"duration": 4,
+							"sound": "lorenzo_q11_02_20",
+							"text": "Dengar, jagoan, terima kasih sudah mengalihkan perhatianku."
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "lorenzo_q11_02_21",
-							"text" : "Truth is, I’m in a situation I don’t wanna deal with."
+							"duration": 4,
+							"sound": "lorenzo_q11_02_21",
+							"text": "Sejujurnya, aku sedang menghadapi masalah yang sebenarnya tidak ingin kuhadapi."
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "lorenzo_q11_02_22",
-							"text" : "But Ma Lazers didn’t raise no quitter, no sir!"
+							"duration": 4,
+							"sound": "lorenzo_q11_02_22",
+							"text": "Tapi Ibu Lazers tidak membesarkan seorang pengecut, tentu saja tidak!"
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "lorenzo_q11_02_23",
-							"text" : "See ya soon, alright?"
+							"duration": 4,
+							"sound": "lorenzo_q11_02_23",
+							"text": "Sampai jumpa lagi, ya?"
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_q11_02_24",
-							"text" : "Lorenzo, out!"
+							"duration": 3,
+							"sound": "lorenzo_q11_02_24",
+							"text": "Lorenzo, selesai!"
 						}
 					],
-					"name" : "LorenzoCall",
-					"speaker" : "#{DIALOG_NAME_LORENZO}"
+					"name": "LorenzoCall",
+					"speaker": "#{DIALOG_NAME_LORENZO}"
 				},
 				{
-					"audio" : "Dialog - Npc",
-					"lines" : 
-					[
+					"audio": "Dialog - Npc",
+					"lines": [
 						{
-							"duration" : 4.0,
-							"sound" : "lorenzo_q11_03_01",
-							"text" : "There’s the mechanic of the hour! How’s it hanging eh?"
+							"duration": 4,
+							"sound": "lorenzo_q11_03_01",
+							"text": "Nah, ini dia mekanik yang kita tunggu-tunggu! Apa kabar?"
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_q11_03_02",
-							"text" : "Ah come on, don’t be so modest."
+							"duration": 3,
+							"sound": "lorenzo_q11_03_02",
+							"text": "Ah, sudahlah, jangan merendah begitu."
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "lorenzo_q11_03_03",
-							"text" : "If it weren’t for you, I’d still be soaking in trash water!"
+							"duration": 4,
+							"sound": "lorenzo_q11_03_03",
+							"text": "Kalau bukan karena dirimu, aku mungkin masih berendam di air sampah!"
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "lorenzo_q11_03_04",
-							"text" : "Listen, hotshot, I think I figured how to get us off this rock."
+							"duration": 4,
+							"sound": "lorenzo_q11_03_04",
+							"text": "Dengar, jagoan, sepertinya aku sudah menemukan cara untuk membawa kita keluar dari planet ini."
 						},
 						{
-							"duration" : 4.5,
-							"sound" : "lorenzo_q11_03_05",
-							"text" : "Remember how I told you I saw this place back in that Wonk office?"
+							"duration": 4.5,
+							"sound": "lorenzo_q11_03_05",
+							"text": "Ingat saat kubilang aku melihat tempat ini di kantor Wonk dulu?"
 						},
 						{
-							"duration" : 5.0,
-							"sound" : "lorenzo_q11_03_06",
-							"text" : "It's a mine. Planetary-class. Means it's loaded with some real heavy-duty stuff."
+							"duration": 5,
+							"sound": "lorenzo_q11_03_06",
+							"text": "Itu sebuah tambang kelas planet. Artinya, tempat itu dipenuhi bahan-bahan berkualitas tinggi."
 						},
 						{
-							"duration" : 6.0,
-							"sound" : "lorenzo_q11_03_07",
-							"text" : "And heavy-duty stuff means heavy-duty power. Those kinds tools need gyro-cores."
+							"duration": 6,
+							"sound": "lorenzo_q11_03_07",
+							"text": "Bahan berkualitas tinggi membutuhkan tenaga besar. Peralatan seperti itu memerlukan gyro-core."
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "lorenzo_q11_03_08",
-							"text" : "You see where I'm going with this?"
+							"duration": 4,
+							"sound": "lorenzo_q11_03_08",
+							"text": "Kau mulai mengerti maksudku?"
 						},
 						{
-							"duration" : 3.5,
-							"sound" : "lorenzo_q11_03_09",
-							"text" : "We jes’ need a big one, some power tools, some alloys."
+							"duration": 3.5,
+							"sound": "lorenzo_q11_03_09",
+							"text": "Kita hanya perlu gyro-core besar, beberapa perkakas bertenaga, dan sejumlah logam campuran."
 						},
 						{
-							"duration" : 3.5,
-							"sound" : "lorenzo_q11_03_10",
-							"text" : "We do that and bada-bing, bada-boom, we fix your ship!"
+							"duration": 3.5,
+							"sound": "lorenzo_q11_03_10",
+							"text": "Kalau semua itu sudah kita dapatkan, beres! Kapalmu bisa kita perbaiki!"
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_q11_03_11",
-							"text" : "We can get off this planet whenever we want!"
+							"duration": 3,
+							"sound": "lorenzo_q11_03_11",
+							"text": "Kita bisa meninggalkan planet ini kapan saja!"
 						},
 						{
-							"duration" : 6.0,
-							"sound" : "lorenzo_q11_03_12",
-							"text" : "All you gotta do, is go out there, past the water. And get into this mine with this here key."
+							"duration": 6,
+							"sound": "lorenzo_q11_03_12",
+							"text": "Yang perlu kau lakukan hanyalah pergi ke sana, melewati perairan, lalu masuk ke tambang ini menggunakan kunci tersebut."
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "lorenzo_q11_03_13",
-							"text" : "Don’t worry your pretty head about the first part. I got it all figured out."
+							"duration": 4,
+							"sound": "lorenzo_q11_03_13",
+							"text": "Jangan khawatir soal bagian pertama. Semuanya sudah kuatur."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_q11_03_14",
-							"text" : "Courtesy of Wonk heavy ordnance, ‘course."
+							"duration": 3,
+							"sound": "lorenzo_q11_03_14",
+							"text": "Tentu saja, berkat persenjataan berat milik Wonk."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_q11_03_15",
-							"text" : "Come on, you can do the honors."
+							"duration": 3,
+							"sound": "lorenzo_q11_03_15",
+							"text": "Ayo, kau saja yang melakukannya."
 						}
 					],
-					"name" : "MeetLorenzo",
-					"speaker" : "#{DIALOG_NAME_LORENZO}"
+					"name": "MeetLorenzo",
+					"speaker": "#{DIALOG_NAME_LORENZO}"
 				},
 				{
-					"audio" : "Dialog - Npc",
-					"lines" : 
-					[
+					"audio": "Dialog - Npc",
+					"lines": [
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_q11_04_01",
-							"text" : "Hotshot! Before you go…"
+							"duration": 3,
+							"sound": "lorenzo_q11_04_01",
+							"text": "Jagoan! Sebelum kau pergi…"
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "lorenzo_q11_04_02",
-							"text" : "I got this thing I was able to salvage. Real primo stuff."
+							"duration": 4,
+							"sound": "lorenzo_q11_04_02",
+							"text": "Aku berhasil menyelamatkan benda ini. Barang yang benar-benar istimewa."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_q11_04_03",
-							"text" : "I call it the Boombox. It’s real loud."
+							"duration": 3,
+							"sound": "lorenzo_q11_04_03",
+							"text": "Aku menyebutnya Boombox. Suaranya sangat keras."
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "lorenzo_q11_04_04",
-							"text" : "Hope you don’t mind, but I loaded it with my mixtape."
+							"duration": 4,
+							"sound": "lorenzo_q11_04_04",
+							"text": "Kuharap kau tidak keberatan, aku sudah mengisinya dengan mixtape buatanku."
 						},
 						{
-							"callback" : "cl_e_giveBoombox",
-							"duration" : 3.0,
-							"sound" : "lorenzo_q11_04_05",
-							"text" : "Real fire stuff from back home. You’ll see."
+							"callback": "cl_e_giveBoombox",
+							"duration": 3,
+							"sound": "lorenzo_q11_04_05",
+							"text": "Isinya lagu-lagu keren dari kampung halamanku. Nanti kau akan tahu sendiri."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "lorenzo_q11_04_06",
-							"text" : "There ya go! See you at the mines!"
+							"duration": 3,
+							"sound": "lorenzo_q11_04_06",
+							"text": "Nah, begitu! Sampai jumpa di tambang!"
 						}
 					],
-					"name" : "RaiseBridge",
-					"speaker" : "#{DIALOG_NAME_LORENZO}"
+					"name": "RaiseBridge",
+					"speaker": "#{DIALOG_NAME_LORENZO}"
 				}
 			],
-			"speaker" : "#{DIALOG_NAME_LORENZO}",
-			"title" : "Down Below",
-			"uuid" : "77c5b04f-6d14-42d7-a947-b4623a84f82a"
+			"speaker": "#{DIALOG_NAME_LORENZO}",
+			"title": "Jauh di Bawah",
+			"uuid": "77c5b04f-6d14-42d7-a947-b4623a84f82a"
 		}
 	]
 }
