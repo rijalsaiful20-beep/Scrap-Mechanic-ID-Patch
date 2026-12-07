@@ -6,9 +6,9 @@
 
 Menerjemahkan antarmuka, deskripsi item, panduan editor, dan dialog agar lebih nyaman dimainkan oleh pemain Indonesia.
 
-[![Translation Progress](https://img.shields.io/badge/Translation%20Progress-24.6%25-orange?style=for-the-badge)](https://github.com/rijalsaiful20-beep/Scrap-Mechanic-ID-Patch)
-[![Completed Files](https://img.shields.io/badge/Files%20Completed-14%2F57-2ea44f?style=for-the-badge)](https://github.com/rijalsaiful20-beep/Scrap-Mechanic-ID-Patch)
-[![Remaining Files](https://img.shields.io/badge/Files%20Remaining-43-blue?style=for-the-badge)](https://github.com/rijalsaiful20-beep/Scrap-Mechanic-ID-Patch)
+[![Translation Progress](https://img.shields.io/badge/Translation%20Progress-26.3%25-orange?style=for-the-badge)](https://github.com/rijalsaiful20-beep/Scrap-Mechanic-ID-Patch)
+[![Completed Files](https://img.shields.io/badge/Files%20Completed-15%2F57-2ea44f?style=for-the-badge)](https://github.com/rijalsaiful20-beep/Scrap-Mechanic-ID-Patch)
+[![Remaining Files](https://img.shields.io/badge/Files%20Remaining-42-blue?style=for-the-badge)](https://github.com/rijalsaiful20-beep/Scrap-Mechanic-ID-Patch)
 
 </div>
 
@@ -18,14 +18,14 @@ Menerjemahkan antarmuka, deskripsi item, panduan editor, dan dialog agar lebih n
 
 | Status | Jumlah |
 |:--|--:|
-| ✅ Selesai diterjemahkan | **14 file** |
-| 🕓 Belum diterjemahkan | **43 file** |
+| ✅ Selesai diterjemahkan | **15 file** |
+| 🕓 Belum diterjemahkan | **42 file** |
 | 📁 Total file yang diterjemahkan | **57 file** |
 | 🚫 File konfigurasi (tidak memerlukan terjemahan) | **2 file** |
 
-**Progress keseluruhan: 24,6%**
+**Progress keseluruhan: 26,3%**
 
-`█████░░░░░░░░░░░░░░░` **24,6%**
+`█████░░░░░░░░░░░░░░░` **26,3%**
 
 > Persentase dihitung berdasarkan jumlah file terjemahan yang sudah selesai, bukan jumlah kata atau baris yang sudah diterjemahkan. File yang masih dikerjakan belum dihitung sebagai selesai.
 
@@ -42,14 +42,14 @@ Menerjemahkan antarmuka, deskripsi item, panduan editor, dan dialog agar lebih n
 | Layar pemuatan | `LoadingScreenTexts.json` | ✅ |
 | Catatan / log | `LogEntryDescriptions.json` | ✅ |
 | Antarmuka log item | `LogItemInterfaceTags.txt` | ✅ |
+| Antarmuka misi | `QuestInterfaceTags.txt` | ✅ |
 
 ### 🕓 Dalam antrean
 
 | Kategori | Jumlah | Status |
 |:--|--:|:--:|
 | Dialog misi (`Dialog/QuestDialogs/`) | 42 file | 🕓 |
-| Antarmuka misi (`QuestInterfaceTags.txt`) | 1 file | 🕓 |
-| **Total tersisa** | **43 file** | |
+| **Total tersisa** | **42 file** | |
 
 ### 🚫 Tidak termasuk target terjemahan
 
