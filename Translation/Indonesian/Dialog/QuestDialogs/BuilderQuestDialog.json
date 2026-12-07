@@ -1,758 +1,697 @@
 {
-	"list" : 
-	[
+	"list": [
 		{
-			"entries" : 
-			[
+			"entries": [
 				{
-					"lines" : 
-					[
+					"lines": [
 						{
-							"animation" : "talk",
-							"duration" : 4.0,
-							"text" : "Sufferin’ stars, I set the forest on fire tryin' to start my jetpack."
+							"animation": "talk",
+							"duration": 4,
+							"text": "Astaga, aku malah membakar hutan saat mencoba menyalakan jetpack-ku."
 						},
 						{
-							"duration" : 4.0,
-							"text" : "If I had a catapult, I could get myself out of this mess!"
+							"duration": 4,
+							"text": "Andai aku punya ketapel, aku bisa melontarkan diriku keluar dari masalah ini!"
 						}
 					],
-					"name" : "StartQuest"
+					"name": "StartQuest"
 				},
 				{
-					"lines" : 
-					[
+					"lines": [
 						{
-							"animation" : "talk",
-							"duration" : 4.0,
-							"text" : "Ah, she's a beauty! Here: a reward for a job well done."
+							"animation": "talk",
+							"duration": 4,
+							"text": "Ah, indah sekali! Ini hadiah untuk pekerjaan yang dilakukan dengan baik."
 						},
 						{
-							"duration" : 4.0,
-							"text" : "Just gotta tweak it a little first. Hm, this'll take a while..."
+							"duration": 4,
+							"text": "Tapi aku harus sedikit mengutak-atiknya dulu. Hmm, sepertinya ini akan memakan waktu…"
 						}
 					],
-					"name" : "FinishQuest"
+					"name": "FinishQuest"
 				}
 			],
-			"hideInLogbook" : true,
-			"speaker" : "#{DIALOG_NAME_BUILDERQUEST_SCRAPPER}",
-			"title" : "BuilderQuest Catapult",
-			"uuid" : "018f3aec-883d-4774-ad27-d199d199e0b9"
+			"hideInLogbook": true,
+			"speaker": "#{DIALOG_NAME_BUILDERQUEST_SCRAPPER}",
+			"title": "Misi Builder: Ketapel",
+			"uuid": "018f3aec-883d-4774-ad27-d199d199e0b9"
 		},
 		{
-			"entries" : 
-			[
+			"entries": [
 				{
-					"lines" : 
-					[
+					"lines": [
 						{
-							"animation" : "talk",
-							"duration" : 4.0,
-							"text" : "Dag nabbit, I went and got myself caught in this cage."
+							"animation": "talk",
+							"duration": 4,
+							"text": "Sial, aku malah terjebak di dalam sangkar ini."
 						},
 						{
-							"duration" : 4.0,
-							"text" : " I gotta get myself out. Get me a crowbar, will you?"
+							"duration": 4,
+							"text": " Aku harus keluar dari sini. Bisa ambilkan linggis untukku?"
 						}
 					],
-					"name" : "StartQuest"
+					"name": "StartQuest"
 				},
 				{
-					"lines" : 
-					[
+					"lines": [
 						{
-							"animation" : "talk",
-							"duration" : 4.0,
-							"text" : "Glory be! Now that's a crowbar. Here: something for your trouble."
+							"animation": "talk",
+							"duration": 4,
+							"text": "Syukurlah! Nah, ini baru linggis! Ini, ambillah sesuatu sebagai tanda terima kasih."
 						},
 						{
-							"duration" : 4.0,
-							"text" : " Dang it, this is way too big to handle! Back to the drawin' board…"
+							"duration": 4,
+							"text": " Sial, benda ini terlalu besar untuk kugunakan! Sepertinya aku harus membuat rancangan baru…"
 						}
 					],
-					"name" : "FinishQuest"
+					"name": "FinishQuest"
 				}
 			],
-			"hideInLogbook" : true,
-			"speaker" : "#{QUEST_CROWBAR_CHARACTER}",
-			"title" : "BuilderQuest Crowbar",
-			"uuid" : "8edddcc1-65e0-4959-81fc-23f01a02f7e2"
+			"hideInLogbook": true,
+			"speaker": "#{QUEST_CROWBAR_CHARACTER}",
+			"title": "Misi Builder: Linggis",
+			"uuid": "8edddcc1-65e0-4959-81fc-23f01a02f7e2"
 		},
 		{
-			"entries" : 
-			[
+			"entries": [
 				{
-					"lines" : 
-					[
+					"lines": [
 						{
-							"animation" : "talk",
-							"duration" : 4.0,
-							"text" : "You’re that Mechanic, right? Them dang bots been ruinin' my stuff."
+							"animation": "talk",
+							"duration": 4,
+							"text": "Kau Mekanik itu, kan? Para robot sialan itu terus merusak barang-barangku."
 						},
 						{
-							"duration" : 4.0,
-							"text" : "Say, could you get me a sledgehammer? I'll make it worth your while..."
+							"duration": 4,
+							"text": "Bisa ambilkan palu godam untukku? Akan kubalas jasamu…"
 						}
 					],
-					"name" : "StartQuest"
+					"name": "StartQuest"
 				},
 				{
-					"lines" : 
-					[
+					"lines": [
 						{
-							"animation" : "talk",
-							"duration" : 4.0,
-							"text" : "Haha! Them clankers are scrap, I tell ya! Um, hold on..."
+							"animation": "talk",
+							"duration": 4,
+							"text": "Haha! Para robot itu sudah jadi rongsokan, kubilang juga apa! Ehm, tunggu sebentar…"
 						},
 						{
-							"duration" : 4.0,
-							"text" : "I can't lift this. Dang. Guess it's time I started working out."
+							"duration": 4,
+							"text": "Aku tidak kuat mengangkatnya. Sial. Sepertinya sudah waktunya aku mulai berolahraga."
 						}
 					],
-					"name" : "FinishQuest"
+					"name": "FinishQuest"
 				}
 			],
-			"hideInLogbook" : true,
-			"speaker" : "#{QUEST_SLEDGEHAMMER_CHARACTER}",
-			"title" : "BuilderQuest Sledgehammer",
-			"uuid" : "d2899ab9-237c-41d2-8287-a7b93c842af8"
+			"hideInLogbook": true,
+			"speaker": "#{QUEST_SLEDGEHAMMER_CHARACTER}",
+			"title": "Misi Builder: Palu Godam",
+			"uuid": "d2899ab9-237c-41d2-8287-a7b93c842af8"
 		},
 		{
-			"entries" : 
-			[
+			"entries": [
 				{
-					"lines" : 
-					[
+					"lines": [
 						{
-							"animation" : "talk",
-							"duration" : 4.0,
-							"text" : "Hey Mechanic. I stepped out to pick some corn and got myself lost!"
+							"animation": "talk",
+							"duration": 4,
+							"text": "Hei, Mekanik. Aku tadi keluar untuk memetik jagung, tapi malah tersesat!"
 						},
 						{
-							"duration" : 4.0,
-							"text" : "If I had a compass, I could find my way back. How about it?"
+							"duration": 4,
+							"text": "Kalau punya kompas, aku bisa menemukan jalan pulang. Bagaimana?"
 						}
 					],
-					"name" : "StartQuest"
+					"name": "StartQuest"
 				},
 				{
-					"lines" : 
-					[
+					"lines": [
 						{
-							"animation" : "talk",
-							"duration" : 4.0,
-							"text" : "Woohoo! That should do it! Here: for your trouble."
+							"animation": "talk",
+							"duration": 4,
+							"text": "Wuhuu! Sepertinya ini cukup! Ini, sebagai tanda terima kasih."
 						},
 						{
-							"duration" : 4.0,
-							"text" : "Now which way's north? Ah, I’ll figure it out."
+							"duration": 4,
+							"text": "Sekarang, mana arah utara? Ah, nanti juga kutemukan."
 						}
 					],
-					"name" : "FinishQuest"
+					"name": "FinishQuest"
 				}
 			],
-			"hideInLogbook" : true,
-			"speaker" : "#{QUEST_COMPASS_CHARACTER}",
-			"title" : "BuilderQuest Compass",
-			"uuid" : "48365742-b4a7-4e52-bd73-4de6fd410fc7"
+			"hideInLogbook": true,
+			"speaker": "#{QUEST_COMPASS_CHARACTER}",
+			"title": "Misi Builder: Kompas",
+			"uuid": "48365742-b4a7-4e52-bd73-4de6fd410fc7"
 		},
 		{
-			"entries" : 
-			[
+			"entries": [
 				{
-					"lines" : 
-					[
+					"lines": [
 						{
-							"animation" : "talk",
-							"duration" : 4.0,
-							"text" : "It'll be night soon, and it gets mighty chilly around these parts."
+							"animation": "talk",
+							"duration": 4,
+							"text": "Sebentar lagi malam, dan udara di sekitar sini sangat dingin."
 						},
 						{
-							"duration" : 4.0,
-							"text" : "If I had a saw blade, I could cut those trees down in a jiffy!"
+							"duration": 4,
+							"text": "Andai aku punya mata gergaji, aku bisa menebang pohon-pohon itu dalam sekejap!"
 						}
 					],
-					"name" : "StartQuest"
+					"name": "StartQuest"
 				},
 				{
-					"lines" : 
-					[
+					"lines": [
 						{
-							"animation" : "talk",
-							"duration" : 4.0,
-							"text" : "That's what I'm talking about! Here; it ain't much, but thanks."
+							"animation": "talk",
+							"duration": 4,
+							"text": "Nah, begitu dong! Ini memang tidak seberapa, tapi terima kasih."
 						},
 						{
-							"duration" : 4.0,
-							"text" : "Now how do I get this dang thing started?"
+							"duration": 4,
+							"text": "Sekarang, bagaimana cara menyalakan benda sialan ini?"
 						}
 					],
-					"name" : "FinishQuest"
+					"name": "FinishQuest"
 				}
 			],
-			"hideInLogbook" : true,
-			"speaker" : "#{DIALOG_NAME_BUILDERQUEST_SCRAPPER}",
-			"title" : "BuilderQuest Sawblade",
-			"uuid" : "78a428c8-5672-466b-a804-c13c6384036b"
+			"hideInLogbook": true,
+			"speaker": "#{DIALOG_NAME_BUILDERQUEST_SCRAPPER}",
+			"title": "Misi Builder: Mata Gergaji",
+			"uuid": "78a428c8-5672-466b-a804-c13c6384036b"
 		},
 		{
-			"entries" : 
-			[
+			"entries": [
 				{
-					"lines" : 
-					[
+					"lines": [
 						{
-							"animation" : "talk",
-							"duration" : 2.0,
-							"text" : "..."
+							"animation": "talk",
+							"duration": 2,
+							"text": "..."
 						}
 					],
-					"name" : "StartQuest"
+					"name": "StartQuest"
 				},
 				{
-					"lines" : 
-					[
+					"lines": [
 						{
-							"duration" : 2.0,
-							"text" : "...!"
+							"duration": 2,
+							"text": "...!"
 						}
 					],
-					"name" : "FinishQuest"
+					"name": "FinishQuest"
 				}
 			],
-			"hideInLogbook" : true,
-			"speaker" : "#{QUEST_POOP_CHARACTER}",
-			"title" : "BuilderQuest Cardboard",
-			"uuid" : "49d37b5c-244c-478a-a864-eec7f4ee82ed"
+			"hideInLogbook": true,
+			"speaker": "#{QUEST_POOP_CHARACTER}",
+			"title": "Misi Builder: Kardus",
+			"uuid": "49d37b5c-244c-478a-a864-eec7f4ee82ed"
 		},
 		{
-			"entries" : 
-			[
+			"entries": [
 				{
-					"lines" : 
-					[
+					"lines": [
 						{
-							"animation" : "talk",
-							"duration" : 2.5,
-							"text" : "....?"
+							"animation": "talk",
+							"duration": 2.5,
+							"text": "....?"
 						}
 					],
-					"name" : "StartQuest"
+					"name": "StartQuest"
 				},
 				{
-					"lines" : 
-					[
+					"lines": [
 						{
-							"duration" : 2.0,
-							"text" : "!!!"
+							"duration": 2,
+							"text": "!!!"
 						}
 					],
-					"name" : "FinishQuest"
+					"name": "FinishQuest"
 				}
 			],
-			"hideInLogbook" : true,
-			"speaker" : "#{QUEST_TOTEBOTKEY_CHARACTER}",
-			"title" : "BuilderQuest Totebot",
-			"uuid" : "b9f4a6c8-c188-4aae-a8e0-5d80914ba4b1"
+			"hideInLogbook": true,
+			"speaker": "#{QUEST_TOTEBOTKEY_CHARACTER}",
+			"title": "Misi Builder: Totebot",
+			"uuid": "b9f4a6c8-c188-4aae-a8e0-5d80914ba4b1"
 		},
 		{
-			"entries" : 
-			[
+			"entries": [
 				{
-					"lines" : 
-					[
+					"lines": [
 						{
-							"animation" : "talk",
-							"duration" : 4.0,
-							"text" : "Uh muh get me a nice bed…git all cozy."
+							"animation": "talk",
+							"duration": 4,
+							"text": "Ehm, ambilkan aku tempat tidur yang nyaman… biar aku bisa tidur dengan hangat."
 						},
 						{
-							"duration" : 3.0,
-							"text" : "So cold...*starts snoring again*"
+							"duration": 3,
+							"text": "Dingin sekali...*mulai mendengkur lagi*"
 						}
 					],
-					"name" : "StartQuest"
+					"name": "StartQuest"
 				},
 				{
-					"lines" : 
-					[
+					"lines": [
 						{
-							"animation" : "talk",
-							"duration" : 3.0,
-							"text" : "Whuh? Whut’s...oh that’s nice."
+							"animation": "talk",
+							"duration": 3,
+							"text": "Hah? Apa… oh, bagus sekali."
 						},
 						{
-							"duration" : 4.0,
-							"text" : "Here…here you go...uh*resumes cartoonish snoring*"
+							"duration": 4,
+							"text": "Ini… ini untukmu… ehm…*kembali mendengkur seperti kartun*"
 						}
 					],
-					"name" : "FinishQuest"
+					"name": "FinishQuest"
 				}
 			],
-			"hideInLogbook" : true,
-			"speaker" : "#{QUEST_COZYBED_CHARACTER}",
-			"title" : "BuilderQuest Cozybed",
-			"uuid" : "93957719-4372-4685-818b-67f2f6fa8c88"
+			"hideInLogbook": true,
+			"speaker": "#{QUEST_COZYBED_CHARACTER}",
+			"title": "Misi Builder: Tempat Tidur Nyaman",
+			"uuid": "93957719-4372-4685-818b-67f2f6fa8c88"
 		},
 		{
-			"entries" : 
-			[
+			"entries": [
 				{
-					"audio" : "Dialog - Npc",
-					"lines" : 
-					[
+					"audio": "Dialog - Npc",
+					"lines": [
 						{
-							"animation" : "ko_talk",
-							"duration" : 3.0,
-							"sound" : "farmer_talk_ko01",
-							"text" : "Ow. Ow, ow ow."
+							"animation": "ko_talk",
+							"duration": 3,
+							"sound": "farmer_talk_ko01",
+							"text": "Aduh. Aduh, aduh, aduh."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "farmer_talk_ko02",
-							"text" : "Dang bot…gots me good."
+							"duration": 3,
+							"sound": "farmer_talk_ko02",
+							"text": "Robot sialan… berhasil menghajarku."
 						}
 					],
-					"name" : "StartQuest"
+					"name": "StartQuest"
 				},
 				{
-					"lines" : 
-					[
+					"lines": [
 						{
-							"animation" : "talk",
-							"duration" : 4.0,
-							"text" : "Suffering stars, Mechanic, thanks for that! Here!"
+							"animation": "talk",
+							"duration": 4,
+							"text": "Astaga, Mekanik! Terima kasih sudah menolongku! Ini!"
 						},
 						{
-							"duration" : 4.0,
-							"text" : "Now, where’s that dag nabbin’ clanker? When I get my hands on it..."
+							"duration": 4,
+							"text": "Sekarang, di mana robot sialan itu? Kalau sampai tertangkap olehnya…"
 						}
 					],
-					"name" : "FinishQuest"
+					"name": "FinishQuest"
 				}
 			],
-			"hideInLogbook" : true,
-			"speaker" : "#{QUEST_BAGUETTE_CHARACTER}",
-			"title" : "BuilderQuest Baguette",
-			"uuid" : "641e2aff-5481-46bf-95c9-e79671d2278e"
+			"hideInLogbook": true,
+			"speaker": "#{QUEST_BAGUETTE_CHARACTER}",
+			"title": "Misi Builder: Baguette",
+			"uuid": "641e2aff-5481-46bf-95c9-e79671d2278e"
 		},
 		{
-			"entries" : 
-			[
+			"entries": [
 				{
-					"lines" : 
-					[
+					"lines": [
 						{
-							"animation" : "talk",
-							"duration" : 4.0,
-							"text" : "You’re the one’s been goin’ around scrappin’ clankers, right?"
+							"animation": "talk",
+							"duration": 4,
+							"text": "Kau yang selama ini berkeliling menghancurkan para robot, kan?"
 						},
 						{
-							"duration" : 4.0,
-							"text" : "Can you get me this many Totebot heads? It’s for a good cause."
+							"duration": 4,
+							"text": "Bisa kumpulkan kepala Totebot sebanyak ini untukku? Ini demi tujuan yang baik."
 						}
 					],
-					"name" : "StartQuest"
+					"name": "StartQuest"
 				},
 				{
-					"lines" : 
-					[
+					"lines": [
 						{
-							"animation" : "talk",
-							"duration" : 4.0,
-							"text" : "Yippee! That’s what I’m talking about. Here. A lil’ somethin’ for ya."
+							"animation": "talk",
+							"duration": 4,
+							"text": "Hore! Nah, begitulah yang kuinginkan. Ini, sedikit hadiah untukmu."
 						},
 						{
-							"duration" : 4.0,
-							"text" : "Now turn that crank for me, will ya? Woo-ee!"
+							"duration": 4,
+							"text": "Sekarang putar engkolnya untukku, ya? Wuih!"
 						}
 					],
-					"name" : "FinishQuest"
+					"name": "FinishQuest"
 				}
 			],
-			"hideInLogbook" : true,
-			"speaker" : "#{DIALOG_NAME_BUILDERQUEST_SCRAPPER}",
-			"title" : "BuilderQuest Music Box",
-			"uuid" : "e33c4bf3-c49d-48ab-818d-513fea3c0eec"
+			"hideInLogbook": true,
+			"speaker": "#{DIALOG_NAME_BUILDERQUEST_SCRAPPER}",
+			"title": "Misi Builder: Kotak Musik",
+			"uuid": "e33c4bf3-c49d-48ab-818d-513fea3c0eec"
 		},
 		{
-			"entries" : 
-			[
+			"entries": [
 				{
-					"lines" : 
-					[
+					"lines": [
 						{
-							"animation" : "talk",
-							"duration" : 3.0,
-							"text" : "..."
+							"animation": "talk",
+							"duration": 3,
+							"text": "..."
 						}
 					],
-					"name" : "StartQuest"
+					"name": "StartQuest"
 				},
 				{
-					"lines" : 
-					[
+					"lines": [
 						{
-							"animation" : "talk",
-							"duration" : 3.0,
-							"text" : "...?"
+							"animation": "talk",
+							"duration": 3,
+							"text": "...?"
 						}
 					],
-					"name" : "FinishQuest"
+					"name": "FinishQuest"
 				}
 			],
-			"hideInLogbook" : true,
-			"speaker" : "#{QUEST_CORNHEART_CHARACTER}",
-			"title" : "BuilderQuest Corn Heart",
-			"uuid" : "6742fa9c-abd2-452d-8a2a-ada1c54172fc"
+			"hideInLogbook": true,
+			"speaker": "#{QUEST_CORNHEART_CHARACTER}",
+			"title": "Misi Builder: Hati Jagung",
+			"uuid": "6742fa9c-abd2-452d-8a2a-ada1c54172fc"
 		},
 		{
-			"entries" : 
-			[
+			"entries": [
 				{
-					"lines" : 
-					[
+					"lines": [
 						{
-							"animation" : "talk",
-							"duration" : 4.0,
-							"text" : "Suffering stars, I can't drive through this river!"
+							"animation": "talk",
+							"duration": 4,
+							"text": "Astaga, aku tidak bisa melewati sungai ini dengan kendaraan!"
 						},
 						{
-							"duration" : 3.0,
-							"text" : "If’n only I had a bridge..."
+							"duration": 3,
+							"text": "Andai saja ada jembatan…"
 						}
 					],
-					"name" : "StartQuest"
+					"name": "StartQuest"
 				},
 				{
-					"lines" : 
-					[
+					"lines": [
 						{
-							"animation" : "talk",
-							"duration" : 4.0,
-							"text" : "Hot dog, you’re the best! I’ll be on the other side in a jiffy."
+							"animation": "talk",
+							"duration": 4,
+							"text": "Wah, kau memang yang terbaik! Sebentar lagi aku akan sampai di seberang."
 						}
 					],
-					"name" : "FinishQuest"
+					"name": "FinishQuest"
 				}
 			],
-			"hideInLogbook" : true,
-			"speaker" : "#{DIALOG_NAME_BUILDERQUEST_SCRAPPER}",
-			"title" : "BuilderQuest Steel Bridge",
-			"uuid" : "1040ebf7-9e34-4e77-9274-dea8becf06c7"
+			"hideInLogbook": true,
+			"speaker": "#{DIALOG_NAME_BUILDERQUEST_SCRAPPER}",
+			"title": "Misi Builder: Jembatan Baja",
+			"uuid": "1040ebf7-9e34-4e77-9274-dea8becf06c7"
 		},
 		{
-			"entries" : 
-			[
+			"entries": [
 				{
-					"lines" : 
-					[
+					"lines": [
 						{
-							"animation" : "talk",
-							"duration" : 4.0,
-							"text" : "Them clankers went and broke my glockenspiel."
+							"animation": "talk",
+							"duration": 4,
+							"text": "Para robot itu merusak xilofonku."
 						},
 						{
-							"duration" : 4.0,
-							"text" : "I’d give anything to make some music again..."
+							"duration": 4,
+							"text": "Aku rela melakukan apa saja agar bisa bermain musik lagi…"
 						}
 					],
-					"name" : "StartQuest"
+					"name": "StartQuest"
 				},
 				{
-					"lines" : 
-					[
+					"lines": [
 						{
-							"animation" : "talk",
-							"duration" : 3.0,
-							"text" : "I’ll be danged; she’s a beauty!"
+							"animation": "talk",
+							"duration": 3,
+							"text": "Astaga, indah sekali!"
 						},
 						{
-							"duration" : 4.0,
-							"text" : "Oh, thank you Mechanic, a million times thank you!"
+							"duration": 4,
+							"text": "Oh, terima kasih, Mekanik! Terima kasih banyak!"
 						}
 					],
-					"name" : "FinishQuest"
+					"name": "FinishQuest"
 				}
 			],
-			"hideInLogbook" : true,
-			"speaker" : "#{QUEST_XYLOPHONE_CHARACTER}",
-			"title" : "BuilderQuest Xylophone",
-			"uuid" : "d462e503-3591-437f-a1c6-aad2e555dcc8"
+			"hideInLogbook": true,
+			"speaker": "#{QUEST_XYLOPHONE_CHARACTER}",
+			"title": "Misi Builder: Xilofon",
+			"uuid": "d462e503-3591-437f-a1c6-aad2e555dcc8"
 		},
 		{
-			"entries" : 
-			[
+			"entries": [
 				{
-					"lines" : 
-					[
+					"lines": [
 						{
-							"animation" : "talk",
-							"duration" : 4.0,
-							"text" : "I jus’ wanted a little honey. Look what them bees done to me!"
+							"animation": "talk",
+							"duration": 4,
+							"text": "Aku cuma ingin mengambil sedikit madu. Lihat apa yang dilakukan lebah-lebah itu kepadaku!"
 						},
 						{
-							"duration" : 4.0,
-							"text" : "If I could pass like one of the...hm..."
+							"duration": 4,
+							"text": "Andai aku bisa menyamar seperti salah satu dari mereka… hmm…"
 						}
 					],
-					"name" : "StartQuest"
+					"name": "StartQuest"
 				},
 				{
-					"lines" : 
-					[
+					"lines": [
 						{
-							"animation" : "talk",
-							"duration" : 4.0,
-							"text" : "Hoo-ah, look at that! Thanks Mechanic!"
+							"animation": "talk",
+							"duration": 4,
+							"text": "Hoo-ah, lihat itu! Terima kasih, Mekanik!"
 						},
 						{
-							"duration" : 4.0,
-							"text" : "I’ll be knee deep in honey in a jiffy."
+							"duration": 4,
+							"text": "Sebentar lagi aku bisa berenang dalam lautan madu!"
 						}
 					],
-					"name" : "FinishQuest"
+					"name": "FinishQuest"
 				}
 			],
-			"hideInLogbook" : true,
-			"speaker" : "#{QUEST_BEESUIT_CHARACTER}",
-			"title" : "BuilderQuest Bee Suit",
-			"uuid" : "adf12efb-bfa1-460a-b004-9111cf972dcb"
+			"hideInLogbook": true,
+			"speaker": "#{QUEST_BEESUIT_CHARACTER}",
+			"title": "Misi Builder: Baju Lebah",
+			"uuid": "adf12efb-bfa1-460a-b004-9111cf972dcb"
 		},
 		{
-			"entries" : 
-			[
+			"entries": [
 				{
-					"lines" : 
-					[
+					"lines": [
 						{
-							"animation" : "talk",
-							"duration" : 4.0,
-							"text" : "My Bessy’s bound to get sick in all this wind and rain."
+							"animation": "talk",
+							"duration": 4,
+							"text": "Bessy-ku pasti akan jatuh sakit kalau terus terkena angin dan hujan seperti ini."
 						},
 						{
-							"duration" : 4.0,
-							"text" : "If I could make her a pen…she wouldn’t have ta catch a cold."
+							"duration": 4,
+							"text": "Kalau aku bisa membuatkan kandang untuknya… dia tidak perlu kedinginan lagi."
 						}
 					],
-					"name" : "StartQuest"
+					"name": "StartQuest"
 				},
 				{
-					"lines" : 
-					[
+					"lines": [
 						{
-							"animation" : "talk",
-							"duration" : 4.0,
-							"text" : "Woo-ee! Here’s something for your trouble."
+							"animation": "talk",
+							"duration": 4,
+							"text": "Wuih! Ini hadiah untukmu atas bantuanmu."
 						},
 						{
-							"duration" : 3.0,
-							"text" : "Git along, Bessy!"
+							"duration": 3,
+							"text": "Ayo, Bessy!"
 						}
 					],
-					"name" : "FinishQuest"
+					"name": "FinishQuest"
 				}
 			],
-			"hideInLogbook" : true,
-			"speaker" : "#{QUEST_WOCHOUSE_CHARACTER}",
-			"title" : "BuilderQuest Woc Pen",
-			"uuid" : "87f15da0-27b3-45e3-ba75-f15e9daea731"
+			"hideInLogbook": true,
+			"speaker": "#{QUEST_WOCHOUSE_CHARACTER}",
+			"title": "Misi Builder: Kandang Woc",
+			"uuid": "87f15da0-27b3-45e3-ba75-f15e9daea731"
 		},
 		{
-			"entries" : 
-			[
+			"entries": [
 				{
-					"lines" : 
-					[
+					"lines": [
 						{
-							"animation" : "talk",
-							"duration" : 4.0,
-							"text" : "How’m I supposed to look for oil in this dang heat?"
+							"animation": "talk",
+							"duration": 4,
+							"text": "Bagaimana aku bisa mencari minyak dalam cuaca sepanas ini?"
 						},
 						{
-							"duration" : 4.0,
-							"text" : "If’n I had a big fan, I could keep myself cool, yes sir..."
+							"duration": 4,
+							"text": "Andai aku punya kipas besar, aku bisa menjaga tubuhku tetap sejuk!"
 						}
 					],
-					"name" : "StartQuest"
+					"name": "StartQuest"
 				},
 				{
-					"lines" : 
-					[
+					"lines": [
 						{
-							"animation" : "talk",
-							"duration" : 4.0,
-							"text" : "Oh bless you, Mechanic. Here; it ain’t much..."
+							"animation": "talk",
+							"duration": 4,
+							"text": "Oh, terima kasih banyak, Mekanik. Ini, memang tidak seberapa…"
 						},
 						{
-							"duration" : 3.0,
-							"text" : "Gonna get started…soon as I’m cool..."
+							"duration": 3,
+							"text": "Aku akan mulai bekerja… setelah tubuhku sejuk dulu…"
 						}
 					],
-					"name" : "FinishQuest"
+					"name": "FinishQuest"
 				}
 			],
-			"hideInLogbook" : true,
-			"speaker" : "#{DIALOG_NAME_BUILDERQUEST_SCRAPPER}",
-			"title" : "BuilderQuest Big Fan",
-			"uuid" : "736c01f1-37a8-4e5b-901e-1308a5aee42c"
+			"hideInLogbook": true,
+			"speaker": "#{DIALOG_NAME_BUILDERQUEST_SCRAPPER}",
+			"title": "Misi Builder: Kipas Besar",
+			"uuid": "736c01f1-37a8-4e5b-901e-1308a5aee42c"
 		},
 		{
-			"entries" : 
-			[
+			"entries": [
 				{
-					"lines" : 
-					[
+					"lines": [
 						{
-							"animation" : "talk",
-							"duration" : 4.0,
-							"text" : "Aw shucks, the quiet’s nice, but I’m bored."
+							"animation": "talk",
+							"duration": 4,
+							"text": "Ah, memang suasananya tenang, tapi aku bosan."
 						},
 						{
-							"duration" : 4.0,
-							"text" : "Wish I had a carousel. I’d ride that all day, yes sir."
+							"duration": 4,
+							"text": "Andai aku punya komidi putar. Aku bisa menaikinya sepanjang hari!"
 						}
 					],
-					"name" : "StartQuest"
+					"name": "StartQuest"
 				},
 				{
-					"lines" : 
-					[
+					"lines": [
 						{
-							"animation" : "talk",
-							"duration" : 4.0,
-							"text" : "Yipee! Look at that! Here; for your trouble."
+							"animation": "talk",
+							"duration": 4,
+							"text": "Yipii! Lihat itu! Ini, sebagai tanda terima kasih."
 						},
 						{
-							"duration" : 4.0,
-							"text" : "I uh...I can’t ride it if you’re lookin’ so…would ya mind?"
+							"duration": 4,
+							"text": "Ehm… aku tidak bisa menaikinya kalau kau terus melihatku… jadi, bisakah kau pergi sebentar?"
 						}
 					],
-					"name" : "FinishQuest"
+					"name": "FinishQuest"
 				}
 			],
-			"hideInLogbook" : true,
-			"speaker" : "#{DIALOG_NAME_BUILDERQUEST_SCRAPPER}",
-			"title" : "BuilderQuest Carousel",
-			"uuid" : "08cc5da2-a6eb-4774-b23f-a60f4670fcc7"
+			"hideInLogbook": true,
+			"speaker": "#{DIALOG_NAME_BUILDERQUEST_SCRAPPER}",
+			"title": "Misi Builder: Komidi Putar",
+			"uuid": "08cc5da2-a6eb-4774-b23f-a60f4670fcc7"
 		},
 		{
-			"entries" : 
-			[
+			"entries": [
 				{
-					"lines" : 
-					[
+					"lines": [
 						{
-							"animation" : "talk",
-							"duration" : 4.0,
-							"text" : "Aw dag nab that soil! Can’t get nothin’ to grow!"
+							"animation": "talk",
+							"duration": 4,
+							"text": "Sialan tanah ini! Tidak ada satu pun tanaman yang bisa tumbuh!"
 						},
 						{
-							"duration" : 4.0,
-							"text" : "Where am I gonna put my tomaters now?"
+							"duration": 4,
+							"text": "Sekarang, di mana aku harus menanam tomat-tomatku?"
 						}
 					],
-					"name" : "StartQuest"
+					"name": "StartQuest"
 				},
 				{
-					"lines" : 
-					[
+					"lines": [
 						{
-							"animation" : "talk",
-							"duration" : 4.0,
-							"text" : "Well I’ll be danged. Here; for a job well done."
+							"animation": "talk",
+							"duration": 4,
+							"text": "Wah, luar biasa! Ini hadiah atas pekerjaan yang bagus."
 						},
 						{
-							"duration" : 3.0,
-							"text" : "Now to make me a proper salad."
+							"duration": 3,
+							"text": "Sekarang waktunya membuat salad yang layak!"
 						}
 					],
-					"name" : "FinishQuest"
+					"name": "FinishQuest"
 				}
 			],
-			"hideInLogbook" : true,
-			"speaker" : "#{QUEST_GARDEN_CHARACTER}",
-			"title" : "BuilderQuest Garden Platform",
-			"uuid" : "69530292-2f4f-4b06-9a7f-20c394aa900a"
+			"hideInLogbook": true,
+			"speaker": "#{QUEST_GARDEN_CHARACTER}",
+			"title": "Misi Builder: Platform Kebun",
+			"uuid": "69530292-2f4f-4b06-9a7f-20c394aa900a"
 		},
 		{
-			"entries" : 
-			[
+			"entries": [
 				{
-					"lines" : 
-					[
+					"lines": [
 						{
-							"animation" : "talk",
-							"duration" : 4.0,
-							"text" : "I hate to bother you, but I could really use a snack."
+							"animation": "talk",
+							"duration": 4,
+							"text": "Aku tidak ingin merepotkanmu, tapi aku benar-benar ingin camilan."
 						},
 						{
-							"duration" : 4.0,
-							"text" : "Some popcorn oughta do it. Think you can swing it?"
+							"duration": 4,
+							"text": "Berondong jagung sepertinya cocok. Bisa bantu mendapatkannya?"
 						}
 					],
-					"name" : "StartQuest"
+					"name": "StartQuest"
 				},
 				{
-					"lines" : 
-					[
+					"lines": [
 						{
-							"animation" : "talk",
-							"duration" : 4.0,
-							"text" : "Sufferin’ stars, it’s beautiful. Please, take this."
+							"animation": "talk",
+							"duration": 4,
+							"text": "Astaga, indah sekali. Silakan, ambillah ini."
 						},
 						{
-							"duration" : 4.0,
-							"text" : "Oh it’s beautiful. Almost too good to eat."
+							"duration": 4,
+							"text": "Oh, indah sekali. Hampir terlalu bagus untuk dimakan."
 						}
 					],
-					"name" : "FinishQuest"
+					"name": "FinishQuest"
 				}
 			],
-			"hideInLogbook" : true,
-			"speaker" : "#{QUEST_POPCORN_CHARACTER}",
-			"title" : "BuilderQuest Popcorn",
-			"uuid" : "538439eb-735c-4dcb-8fb5-f45b9b0ccf9a"
+			"hideInLogbook": true,
+			"speaker": "#{QUEST_POPCORN_CHARACTER}",
+			"title": "Misi Builder: Berondong Jagung",
+			"uuid": "538439eb-735c-4dcb-8fb5-f45b9b0ccf9a"
 		},
 		{
-			"entries" : 
-			[
+			"entries": [
 				{
-					"lines" : 
-					[
+					"lines": [
 						{
-							"animation" : "talk",
-							"duration" : 4.0,
-							"text" : "Ow my poor bones. Must be getting colder..."
+							"animation": "talk",
+							"duration": 4,
+							"text": "Aduh, tulang-tulangku sakit. Sepertinya cuaca semakin dingin…"
 						},
 						{
-							"duration" : 4.0,
-							"text" : "Wish I had a nice place to rest. Call my own, you know?"
+							"duration": 4,
+							"text": "Andai aku punya tempat yang nyaman untuk beristirahat. Tempat milikku sendiri, kau tahu?"
 						}
 					],
-					"name" : "StartQuest"
+					"name": "StartQuest"
 				},
 				{
-					"lines" : 
-					[
+					"lines": [
 						{
-							"animation" : "talk",
-							"duration" : 4.0,
-							"text" : "Oh my stars, it’s perfect. Here; it’s all I got, take it."
+							"animation": "talk",
+							"duration": 4,
+							"text": "Astaga, sempurna sekali! Ini, hanya ini yang kupunya. Ambillah."
 						},
 						{
-							"duration" : 4.0,
-							"text" : "I’m gonna go and take me a proper nap, yes sir."
+							"duration": 4,
+							"text": "Aku akan pergi tidur siang dengan nyaman sekarang!"
 						}
 					],
-					"name" : "FinishQuest"
+					"name": "FinishQuest"
 				}
 			],
-			"hideInLogbook" : true,
-			"speaker" : "#{QUEST_NICEHOUSE_CHARACTER}",
-			"title" : "BuilderQuest Nice House",
-			"uuid" : "c5cdbede-bb7e-46b2-aab1-8aac1a0fc7f9"
+			"hideInLogbook": true,
+			"speaker": "#{QUEST_NICEHOUSE_CHARACTER}",
+			"title": "Misi Builder: Rumah Nyaman",
+			"uuid": "c5cdbede-bb7e-46b2-aab1-8aac1a0fc7f9"
 		}
 	]
 }
