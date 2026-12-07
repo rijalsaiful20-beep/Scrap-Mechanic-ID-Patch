@@ -1,80 +1,80 @@
-LOG_CRASHED_SHIP_TITLE Crashed Ship
-LOG_CRASHED_SHIP_DESC Better keep the ship coordinates handy. This ship may be the only way off the planet. There might be a way to get it up and running. Press the waypoint button to track this location in the compass.
+LOG_CRASHED_SHIP_TITLE Kapal yang Jatuh
+LOG_CRASHED_SHIP_DESC Sebaiknya simpan koordinat kapal ini. Kapal ini mungkin satu-satunya cara untuk meninggalkan planet. Sepertinya masih ada cara untuk memperbaikinya agar bisa beroperasi kembali. Tekan tombol titik arah untuk menandai lokasi ini di kompas.
 
-LOG_MECHANIC_STATION_TITLE Mechanic Station
-LOG_MECHANIC_STATION_DESC A home away from home for any Mechanic. Should have tools and equipment necessary for building and surviving. Press the waypoint button to track this location in the compass.
+LOG_MECHANIC_STATION_TITLE Stasiun Mekanik
+LOG_MECHANIC_STATION_DESC Tempat tinggal kedua bagi para Mekanik. Seharusnya tersedia peralatan dan perlengkapan yang dibutuhkan untuk membangun dan bertahan hidup. Tekan tombol titik arah untuk menandai lokasi ini di kompas.
 
-LOG_PACKINGSTATION_VEG_TITLE Vegetable Packing Station
-LOG_PACKINGSTATION_VEG_DESC Bring vegetables to the Packing Station and get them packed into crates to be transported and delivered to the Hideout. Press the waypoint button to track this location in the compass.
+LOG_PACKINGSTATION_VEG_TITLE Stasiun Pengemasan Sayuran
+LOG_PACKINGSTATION_VEG_DESC Bawa sayuran ke Stasiun Pengemasan untuk dimasukkan ke dalam peti, lalu diangkut dan dikirim ke Lokasi Persembunyian. Tekan tombol titik arah untuk menandai lokasi ini di kompas.
 
-LOG_PACKINGSTATION_FRUIT_TITLE Fruit Packing Station
-LOG_PACKINGSTATION_FRUIT_DESC Bring fruit to the Packing Station and get them packed into crates to be transported and delivered to the Hideout. Press the waypoint button to track this location in the compass.
+LOG_PACKINGSTATION_FRUIT_TITLE Stasiun Pengemasan Buah
+LOG_PACKINGSTATION_FRUIT_DESC Bawa buah ke Stasiun Pengemasan untuk dimasukkan ke dalam peti, lalu diangkut dan dikirim ke Lokasi Persembunyian. Tekan tombol titik arah untuk menandai lokasi ini di kompas.
 
-LOG_HIDEOUT_TITLE Hideout
-LOG_HIDEOUT_DESC The Farmers have had a rough time with all the malfunctioning bots. Check in on them every now and then and do some trading. Press the waypoint button to track this location in the compass.
+LOG_HIDEOUT_TITLE Lokasi Persembunyian
+LOG_HIDEOUT_DESC Para Petani mengalami masa sulit akibat banyak robot yang rusak. Sesekali kunjungi mereka dan lakukan perdagangan. Tekan tombol titik arah untuk menandai lokasi ini di kompas.
 
-LOG_GARAGE_TITLE Scrap Garage
-LOG_GARAGE_DESC The Scrap Garage is a place where creations can be built from blueprints. There seems to be a control panel on the second floor. Press the waypoint button to track this location in the compass.
+LOG_GARAGE_TITLE Garasi Rongsokan
+LOG_GARAGE_DESC Garasi Rongsokan adalah tempat untuk membuat kreasi berdasarkan cetak biru. Sepertinya ada panel kendali di lantai dua. Tekan tombol titik arah untuk menandai lokasi ini di kompas.
 
-LOG_MININGHUB_TITLE Mining Hub
-LOG_MININGHUB_DESC The Mining Hub seems to have played a central role in the mine before the collapse. It should have the tools and equipment necessary for building and surviving. Press the waypoint button to track this location in the compass.
+LOG_MININGHUB_TITLE Pusat Pertambangan
+LOG_MININGHUB_DESC Pusat Pertambangan tampaknya memiliki peran penting dalam kegiatan tambang sebelum runtuh. Seharusnya tersedia peralatan dan perlengkapan yang dibutuhkan untuk membangun dan bertahan hidup. Tekan tombol titik arah untuk menandai lokasi ini di kompas.
 
-LOG_WAREHOUSE_KEY_TITLE Warehouse Key
-LOG_WAREHOUSE_KEY_DESC The Warehouse needs to get investigated. But before entering, it would be a good idea to stack up on a lot of potato ammo and food. The warehouse is an extremely dangerous place.
-Once inside, approach it slowly and tactically.
+LOG_WAREHOUSE_KEY_TITLE Kunci Gudang
+LOG_WAREHOUSE_KEY_DESC Gudang ini perlu diselidiki. Namun, sebelum masuk, sebaiknya kumpulkan banyak amunisi kentang dan makanan. Gudang ini merupakan tempat yang sangat berbahaya.
+Saat sudah berada di dalam, bergeraklah perlahan dan dengan penuh perhitungan.
 
-LOG_WAREHOUSE_MASTERKEY_TITLE Warehouse Master Key
-LOG_WAREHOUSE_MASTERKEY_DESC A ultra-rare master key that grants access to a forbidden area in the Warehouse.
+LOG_WAREHOUSE_MASTERKEY_TITLE Kunci Utama Gudang
+LOG_WAREHOUSE_MASTERKEY_DESC Kunci utama yang sangat langka dan memberikan akses ke area terlarang di dalam Gudang.
 
-LOG_UNDERGROUND_ELEVATOR_01_TITLE Collapsed Mine Key
-LOG_UNDERGROUND_ELEVATOR_01_DESC A key that should unlock the old mine on the excavation island. Very little is known about what lies within.
+LOG_UNDERGROUND_ELEVATOR_01_TITLE Kunci Tambang Runtuh
+LOG_UNDERGROUND_ELEVATOR_01_DESC Kunci yang seharusnya dapat membuka tambang tua di pulau penggalian. Sangat sedikit informasi yang diketahui tentang apa yang ada di dalamnya.
 
-LOG_ACCESSCARD_01_TITLE Access Card 1
-LOG_ACCESSCARD_01_DESC An executive at Wonk likely misplaced this access card. The underground elevator levels are secured by the company’s unconventional paywall system. This card unlocks additional floors as soon as the bank quota is fulfilled. 
+LOG_ACCESSCARD_01_TITLE Kartu Akses 1
+LOG_ACCESSCARD_01_DESC Seorang petinggi Wonk kemungkinan salah meletakkan kartu akses ini. Lantai-lantai lift bawah tanah diamankan dengan sistem pembayaran unik milik perusahaan. Kartu ini akan membuka lantai tambahan setelah kuota bank terpenuhi. 
 
-LOG_ACCESSCARD_02_TITLE Access Card 2
-LOG_ACCESSCARD_02_DESC An executive at Wonk likely misplaced this access card. The underground elevator levels are secured by the company’s unconventional paywall system. This card unlocks additional floors as soon as the bank quota is fulfilled.
+LOG_ACCESSCARD_02_TITLE Kartu Akses 2
+LOG_ACCESSCARD_02_DESC Seorang petinggi Wonk kemungkinan salah meletakkan kartu akses ini. Lantai-lantai lift bawah tanah diamankan dengan sistem pembayaran unik milik perusahaan. Kartu ini akan membuka lantai tambahan setelah kuota bank terpenuhi.
 
-LOG_ACCESSCARD_03_TITLE Access Card 3
-LOG_ACCESSCARD_03_DESC An executive at Wonk likely misplaced this access card. The underground elevator levels are secured by the company’s unconventional paywall system. This card unlocks additional floors as soon as the bank quota is fulfilled.
+LOG_ACCESSCARD_03_TITLE Kartu Akses 3
+LOG_ACCESSCARD_03_DESC Seorang petinggi Wonk kemungkinan salah meletakkan kartu akses ini. Lantai-lantai lift bawah tanah diamankan dengan sistem pembayaran unik milik perusahaan. Kartu ini akan membuka lantai tambahan setelah kuota bank terpenuhi.
 
-LOG_ACCESSCARD_04_TITLE Access Card 4
-LOG_ACCESSCARD_04_DESC An executive at Wonk likely misplaced this access card. The underground elevator levels are secured by the company’s unconventional paywall system. This card unlocks additional floors as soon as the bank quota is fulfilled.
+LOG_ACCESSCARD_04_TITLE Kartu Akses 4
+LOG_ACCESSCARD_04_DESC Seorang petinggi Wonk kemungkinan salah meletakkan kartu akses ini. Lantai-lantai lift bawah tanah diamankan dengan sistem pembayaran unik milik perusahaan. Kartu ini akan membuka lantai tambahan setelah kuota bank terpenuhi.
 
-LOG_GROWLAB_01_TITLE Growlab 1
-LOG_GROWLAB_01_DESC The farmers used these facilities to grow and experiment on non-Wonk regulated seeds, but they have now become infested with bots. The Growlab is a hostile place. Going there well equipped is recommended. This Growlab might contain carrot seeds...
+LOG_GROWLAB_01_TITLE Laboratorium Tanam 1
+LOG_GROWLAB_01_DESC Para Petani menggunakan fasilitas ini untuk menanam dan bereksperimen dengan benih yang tidak diatur oleh Wonk. Namun, kini tempat ini telah dipenuhi robot. Laboratorium Tanam merupakan tempat yang berbahaya. Disarankan untuk datang dengan perlengkapan yang memadai. Laboratorium ini mungkin menyimpan benih wortel...
 
-LOG_GROWLAB_02_TITLE Growlab 2
-LOG_GROWLAB_02_DESC The farmers used these facilities to grow and experiment on non-Wonk regulated seeds, but they have now become infested with bots. The Growlab is a hostile place. Going there well equipped is recommended. This Growlab might contain redbeat seeds...
+LOG_GROWLAB_02_TITLE Laboratorium Tanam 2
+LOG_GROWLAB_02_DESC Para Petani menggunakan fasilitas ini untuk menanam dan bereksperimen dengan benih yang tidak diatur oleh Wonk. Namun, kini tempat ini telah dipenuhi robot. Laboratorium Tanam merupakan tempat yang berbahaya. Disarankan untuk datang dengan perlengkapan yang memadai. Laboratorium ini mungkin menyimpan benih bit merah...
 
-LOG_GROWLAB_03_TITLE Growlab 3
-LOG_GROWLAB_03_DESC The farmers used these facilities to grow and experiment on non-Wonk regulated seeds, but they have now become infested with bots. The Growlab is a hostile place. Going there well equipped is recommended. This Growlab might contain banana seeds...
+LOG_GROWLAB_03_TITLE Laboratorium Tanam 3
+LOG_GROWLAB_03_DESC Para Petani menggunakan fasilitas ini untuk menanam dan bereksperimen dengan benih yang tidak diatur oleh Wonk. Namun, kini tempat ini telah dipenuhi robot. Laboratorium Tanam merupakan tempat yang berbahaya. Disarankan untuk datang dengan perlengkapan yang memadai. Laboratorium ini mungkin menyimpan benih pisang...
 
-LOG_GROWLAB_04_TITLE Growlab 4
-LOG_GROWLAB_04_DESC The farmers used these facilities to grow and experiment on non-Wonk regulated seeds, but they have now become infested with bots. The Growlab is a hostile place. Going there well equipped is recommended. This Growlab might contain blueberry seeds...
+LOG_GROWLAB_04_TITLE Laboratorium Tanam 4
+LOG_GROWLAB_04_DESC Para Petani menggunakan fasilitas ini untuk menanam dan bereksperimen dengan benih yang tidak diatur oleh Wonk. Namun, kini tempat ini telah dipenuhi robot. Laboratorium Tanam merupakan tempat yang berbahaya. Disarankan untuk datang dengan perlengkapan yang memadai. Laboratorium ini mungkin menyimpan benih bluberi...
 
-LOG_GROWLAB_05_TITLE Growlab 5
-LOG_GROWLAB_05_DESC The farmers used these facilities to grow and experiment on non-Wonk regulated seeds, but they have now become infested with bots. The Growlab is a hostile place. Going there well equipped is recommended. This Growlab might contain orange seeds...
+LOG_GROWLAB_05_TITLE Laboratorium Tanam 5
+LOG_GROWLAB_05_DESC Para Petani menggunakan fasilitas ini untuk menanam dan bereksperimen dengan benih yang tidak diatur oleh Wonk. Namun, kini tempat ini telah dipenuhi robot. Laboratorium Tanam merupakan tempat yang berbahaya. Disarankan untuk datang dengan perlengkapan yang memadai. Laboratorium ini mungkin menyimpan benih jeruk...
 
-LOG_GROWLAB_06_TITLE Growlab 6
-LOG_GROWLAB_06_DESC The farmers used these facilities to grow and experiment on non-Wonk regulated seeds, but they have now become infested with bots. The Growlab is a hostile place. Going there well equipped is recommended. This Growlab might contain broccoli seeds...
+LOG_GROWLAB_06_TITLE Laboratorium Tanam 6
+LOG_GROWLAB_06_DESC Para Petani menggunakan fasilitas ini untuk menanam dan bereksperimen dengan benih yang tidak diatur oleh Wonk. Namun, kini tempat ini telah dipenuhi robot. Laboratorium Tanam merupakan tempat yang berbahaya. Disarankan untuk datang dengan perlengkapan yang memadai. Laboratorium ini mungkin menyimpan benih brokoli...
 
-LOG_GROWLAB_07_TITLE Growlab 7
-LOG_GROWLAB_07_DESC The farmers used these facilities to grow and experiment on non-Wonk regulated seeds, but they have now become infested with bots. The Growlab is a hostile place. Going there well equipped is recommended. This Growlab might contain pineapple seeds...
+LOG_GROWLAB_07_TITLE Laboratorium Tanam 7
+LOG_GROWLAB_07_DESC Para Petani menggunakan fasilitas ini untuk menanam dan bereksperimen dengan benih yang tidak diatur oleh Wonk. Namun, kini tempat ini telah dipenuhi robot. Laboratorium Tanam merupakan tempat yang berbahaya. Disarankan untuk datang dengan perlengkapan yang memadai. Laboratorium ini mungkin menyimpan benih nanas...
 
-LOG_AUDIOLOG_SUMMARY SUMMARY
+LOG_AUDIOLOG_SUMMARY RINGKASAN
 
-LOG_AUDIOLOG_01_TITLE Audio Log 1
-LOG_AUDIOLOG_01_DESC A salvaged recording from a stranded Wonk mechanic named Lorenzo Lazers. With his ship having crashed on the planet and supplies running out, he sets off to the nearest Wonk Warehouse in hopes of finding supplies.
+LOG_AUDIOLOG_01_TITLE Rekaman Audio 1
+LOG_AUDIOLOG_01_DESC Rekaman yang berhasil diselamatkan dari seorang Mekanik Wonk yang terdampar bernama Lorenzo Lazers. Setelah kapalnya jatuh di planet ini dan persediaannya mulai menipis, ia berangkat menuju Gudang Wonk terdekat dengan harapan menemukan persediaan.
 
-LOG_AUDIOLOG_02_TITLE Audio Log 2
-LOG_AUDIOLOG_02_DESC Starved and hunted by rogue robots on his way to the Warehouse, Lorenzo has managed to put together some weapons to defend himself from his attackers. His fate is, for the time being, unknown.
+LOG_AUDIOLOG_02_TITLE Rekaman Audio 2
+LOG_AUDIOLOG_02_DESC Kelaparan dan diburu robot-robot liar dalam perjalanan menuju Gudang, Lorenzo berhasil membuat beberapa senjata untuk melindungi dirinya dari para penyerang. Nasibnya hingga saat ini masih belum diketahui.
 
-LOG_AUDIOLOG_03_TITLE Audio Log 3
-LOG_AUDIOLOG_03_DESC Stuck in the Warehouse for a considerable amount of time, Lorenzo realizes he needs to find a way off the planet. Drawn by loud, rumbling noises from the top of the Warehouse, he decides to investigate.
+LOG_AUDIOLOG_03_TITLE Rekaman Audio 3
+LOG_AUDIOLOG_03_DESC Setelah terjebak cukup lama di dalam Gudang, Lorenzo menyadari bahwa ia harus menemukan cara untuk meninggalkan planet ini. Karena tertarik oleh suara gemuruh keras dari bagian atas Gudang, ia memutuskan untuk menyelidikinya.
 
-LOG_BABYWOC_WHISTLE_TITLE New Best Friend
-LOG_BABYWOC_WHISTLE_DESC Use the whistle to summon or recall your companion. Can carry a revival baguette and a glowstick to help you survive.
+LOG_BABYWOC_WHISTLE_TITLE Sahabat Baru
+LOG_BABYWOC_WHISTLE_DESC Gunakan peluit untuk memanggil atau menyuruh temanmu kembali. Ia dapat membawa roti baguette pemulih dan tongkat cahaya untuk membantumu bertahan hidup.
 
-LOG_LORENZO_PHOTO_TITLE Mama Lazers Picture Frame
-LOG_LORENZO_PHOTO_DESC A precious picture with a good memory. Bring it back to Lorenzo.
+LOG_LORENZO_PHOTO_TITLE Bingkai Foto Mama Lazers
+LOG_LORENZO_PHOTO_DESC Foto berharga yang menyimpan kenangan indah. Bawalah kembali kepada Lorenzo.
