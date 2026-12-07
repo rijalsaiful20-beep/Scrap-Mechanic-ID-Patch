@@ -1,84 +1,78 @@
 {
-	"list" : 
-	[
+	"list": [
 		{
-			"entries" : 
-			[
+			"entries": [
 				{
-					"audio" : "Dialog - Mainframe",
-					"lines" : 
-					[
+					"audio": "Dialog - Mainframe",
+					"lines": [
 						{
-							"duration" : 4.0,
-							"sound" : "mainframe_q08_25_01",
-							"text" : "WARNING. CRITICAL HARDWARE FAILURE."
+							"duration": 4,
+							"sound": "mainframe_q08_25_01",
+							"text": "PERINGATAN. KERUSAKAN PERANGKAT KERAS KRITIS."
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "mainframe_q08_25_02",
-							"text" : "ANTI-THEFT SYSTEMS DISABLED."
+							"duration": 4,
+							"sound": "mainframe_q08_25_02",
+							"text": "SISTEM ANTIPENCURIAN DINONAKTIFKAN."
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "mainframe_q08_25_04",
-							"text" : "WONK SELF-DESTRUCT DRM ACTIVATED."
+							"duration": 4,
+							"sound": "mainframe_q08_25_04",
+							"text": "DRM PENGHANCURAN DIRI WONK DIAKTIFKAN."
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "mainframe_q08_25_05",
-							"text" : "TO UNDO, PRESS ANY KEY IN 3...2..1..."
+							"duration": 4,
+							"sound": "mainframe_q08_25_05",
+							"text": "UNTUK MEMBATALKAN, TEKAN TOMBOL APA SAJA DALAM 3...2..1..."
 						}
 					],
-					"hideInLogbook" : true,
-					"name" : "MainframeDialog01",
-					"speaker" : "#{DIALOG_NAME_MAINFRAME}"
+					"hideInLogbook": true,
+					"name": "MainframeDialog01",
+					"speaker": "#{DIALOG_NAME_MAINFRAME}"
 				},
 				{
-					"audio" : "Dialog - Mainframe",
-					"lines" : 
-					[
+					"audio": "Dialog - Mainframe",
+					"lines": [
 						{
-							"duration" : 7.0,
-							"sound" : "mainframe_q08_25_07",
-							"text" : "COMMENCING SELF-DESTRUCT SEQUENCE. PLEASE ASSUME MINIMUM SAFE DISTANCE."
+							"duration": 7,
+							"sound": "mainframe_q08_25_07",
+							"text": "MEMULAI PROSEDUR PENGHANCURAN DIRI. HARAP BERADA PADA JARAK AMAN MINIMUM."
 						}
 					],
-					"hideInLogbook" : true,
-					"name" : "MainframeDialog02",
-					"speaker" : "#{DIALOG_NAME_MAINFRAME}"
+					"hideInLogbook": true,
+					"name": "MainframeDialog02",
+					"speaker": "#{DIALOG_NAME_MAINFRAME}"
 				},
 				{
-					"audio" : "Dialog - Mainframe",
-					"lines" : 
-					[
+					"audio": "Dialog - Mainframe",
+					"lines": [
 						{
-							"duration" : 5.0,
-							"sound" : "mainframe_q08_25_08",
-							"text" : "SELF-DESTRUCT SEQUENCE INITIATED."
+							"duration": 5,
+							"sound": "mainframe_q08_25_08",
+							"text": "PROSEDUR PENGHANCURAN DIRI DIMULAI."
 						}
 					],
-					"hideInLogbook" : true,
-					"name" : "MainframeDialog03",
-					"speaker" : "#{DIALOG_NAME_MAINFRAME}"
+					"hideInLogbook": true,
+					"name": "MainframeDialog03",
+					"speaker": "#{DIALOG_NAME_MAINFRAME}"
 				},
 				{
-					"audio" : "Dialog - Mainframe",
-					"lines" : 
-					[
+					"audio": "Dialog - Mainframe",
+					"lines": [
 						{
-							"duration" : 5.0,
-							"sound" : "mainframe_q08_25_13",
-							"text" : "THANK YOU FOR USING WONK'S IP PROTECTING DRM."
+							"duration": 5,
+							"sound": "mainframe_q08_25_13",
+							"text": "TERIMA KASIH TELAH MENGGUNAKAN DRM PELINDUNG IP MILIK WONK."
 						}
 					],
-					"hideInLogbook" : true,
-					"name" : "MainframeDialog04",
-					"speaker" : "#{DIALOG_NAME_MAINFRAME}"
+					"hideInLogbook": true,
+					"name": "MainframeDialog04",
+					"speaker": "#{DIALOG_NAME_MAINFRAME}"
 				}
 			],
-			"speaker" : "#{DIALOG_NAME_MAINFRAME}",
-			"title" : "Warehouse Mainframe",
-			"uuid" : "9a2add6a-e172-4d7c-9240-169af954f6e2"
+			"speaker": "#{DIALOG_NAME_MAINFRAME}",
+			"title": "Mainframe Gudang",
+			"uuid": "9a2add6a-e172-4d7c-9240-169af954f6e2"
 		}
 	]
 }
