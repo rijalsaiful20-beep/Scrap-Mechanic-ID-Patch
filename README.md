@@ -23,7 +23,7 @@ Menerjemahkan antarmuka, deskripsi item, panduan editor, dan dialog agar lebih n
 | 📁 Total file yang diterjemahkan | **57 file** |
 | 🚫 File konfigurasi (tidak memerlukan terjemahan) | **2 file** |
 
-**Progress keseluruhan: 38,6%**
+**Progress keseluruhan: 42,1%**
 
 `███████░░░░░░░░░░░░░` **35,1%**
 
@@ -43,14 +43,14 @@ Menerjemahkan antarmuka, deskripsi item, panduan editor, dan dialog agar lebih n
 | Catatan / log | `LogEntryDescriptions.json` | ✅ |
 | Antarmuka log item | `LogItemInterfaceTags.txt` | ✅ |
 | Antarmuka misi | `QuestInterfaceTags.txt` | ✅ |
-| Dialog misi | `AxobotBarkDialog.json`, `AxobotDialog.json`, `BosstrainQuestDialog.json`, `BuildWatchtowerQuestDialog.json`, `BuilderQuestDialog.json`, `ClearMinidungeonQuest.json`, `ClearWarehouseQuest.json` | ✅ |
+| Dialog misi | `AxobotBarkDialog.json`, `AxobotDialog.json`, `BosstrainQuestDialog.json`, `BuildWatchtowerQuestDialog.json`, `BuilderQuestDialog.json`, `ClearMinidungeonQuest.json`, `ClearWarehouseQuest.json`, `DestroyWarehouseQuestDialog.json`, `DrillbotFightDialog.json` | ✅ |
 
 ### 🕓 Dalam antrean
 
 | Kategori | Jumlah | Status |
 |:--|--:|:--:|
-| Dialog misi (`Dialog/QuestDialogs/`) | 37 file | 🕓 |
-| **Total tersisa** | **37 file** | |
+| Dialog misi (`Dialog/QuestDialogs/`) | 33 file | 🕓 |
+| **Total tersisa** | **33 file** | |
 
 ### 🚫 Tidak termasuk target terjemahan
 
