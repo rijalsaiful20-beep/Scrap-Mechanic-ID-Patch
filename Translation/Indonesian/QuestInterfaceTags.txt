@@ -211,14 +211,14 @@ QUEST_BOSSTRAIN_INSPECT_WRECK Periksa bangkai kendaraan
 QUEST_BOSSTRAIN_GET_CORE Ambil #FFFFC0Gyro-Core#FFFFFF
 QUEST_BOSSTRAIN_CORE_RETRIVED Inti berhasil ditemukan. Kapal akhirnya bisa diperbaiki!
 QUEST_BOSSTRAIN_CORE_RETRIVED_ALTERNATE #FFFFC0Gyro-Core#FFFFFF berhasil ditemukan. Kapal akhirnya bisa diperbaiki!
-QUEST_BOSSTRAIN_INSERT_CORE Pasang #FFFFC0Gyro-Core#FFFFFF ke dalam #FFFFC0Kapal
+QUEST_BOSSTRAIN_INSERT_CORE Pasang #FFFFC0Gyro-Core#FFFFFF ke dalam #FFFFC0Kapal#FFFFFF
 
 --------------------------------------------------------------------------
 
 QUEST_ENDGAME_TITLE Satu Perjalanan Terakhir
 
 QUEST_ENDGAME_SHIP_DESC Bantu Lorenzo melakukan sedikit pekerjaan sementara dia menangani perbaikan.
-QUEST_ENDGAME_GOTO_SHIP Ambil #FFFFC0Benda Penting
+QUEST_ENDGAME_GOTO_SHIP Ambil #FFFFC0Benda Penting#FFFFFF
 QUEST_ENDGAME_PICKUP_PHOTO Bawa kembali #FFFFC0Foto#FFFFFF kepada Lorenzo
 
 QUEST_ENGAME_GOODBYE_DESC #FFFFC0Kapal#FFFFFF kini tampak seperti baru dan siap berangkat. Luangkan waktu untuk berpamitan.
