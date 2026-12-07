@@ -1,358 +1,349 @@
 {
-	"list" : 
-	[
+	"list": [
 		{
-			"entries" : 
-			[
+			"entries": [
 				{
-					"audio" : "Dialog - NpcPhone",
-					"lines" : 
-					[
+					"audio": "Dialog - NpcPhone",
+					"lines": [
 						{
-							"duration" : 3.0,
-							"sound" : "hubert_bb05_01",
-							"text" : "Well grind my gourds, this place is really somethin’."
+							"duration": 3,
+							"sound": "hubert_bb05_01",
+							"text": "Astaga, tempat ini benar-benar luar biasa."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "hubert_bb05_02",
-							"text" : "More you dig, the deeper it goes. Probably somewhere shady."
+							"duration": 3,
+							"sound": "hubert_bb05_02",
+							"text": "Semakin dalam kau menggali, semakin jauh pula lubangnya. Pasti ada sesuatu yang mencurigakan di bawah sana."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "hubert_bb05_03",
-							"text" : "No wonder Wonk wanted us off this planet."
+							"duration": 3,
+							"sound": "hubert_bb05_03",
+							"text": "Pantas saja Wonk ingin kita meninggalkan planet ini."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "hubert_bb05_04",
-							"text" : "We woulda noticed, otherwise."
+							"duration": 3,
+							"sound": "hubert_bb05_04",
+							"text": "Kalau tidak, kita pasti sudah menyadarinya."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "hubert_bb05_05",
-							"text" : "No sir, I never did think I’d go through so much excitement."
+							"duration": 3,
+							"sound": "hubert_bb05_05",
+							"text": "Sungguh, aku tidak pernah menyangka akan mengalami begitu banyak hal mendebarkan."
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "hubert_bb05_06",
-							"text" : "You know what the worst thing ever happened to me was, before this?"
+							"duration": 4,
+							"sound": "hubert_bb05_06",
+							"text": "Kau tahu hal terburuk yang pernah kualami sebelum semua ini?"
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "hubert_bb05_07",
-							"text" : "I got stink bugs in my tomatoes. Maybe some aphids. That was it!"
+							"duration": 3,
+							"sound": "hubert_bb05_07",
+							"text": "Ada kepik di tomatku. Mungkin beberapa kutu daun juga. Cuma itu!"
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "hubert_bb05_08",
-							"text" : "Now I ain’t sayin’ it was a bad life."
+							"duration": 3,
+							"sound": "hubert_bb05_08",
+							"text": "Bukan berarti kehidupanku dulu buruk."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "hubert_bb05_09",
-							"text" : "It were nice and borin’, came an’ went with the seasons."
+							"duration": 3,
+							"sound": "hubert_bb05_09",
+							"text": "Semuanya menyenangkan dan membosankan, datang dan berlalu mengikuti pergantian musim."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "hubert_bb05_10",
-							"text" : "But sometimes, I wanted more. And then this happened."
+							"duration": 3,
+							"sound": "hubert_bb05_10",
+							"text": "Tapi terkadang aku menginginkan sesuatu yang lebih. Lalu semua ini terjadi."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "hubert_bb05_11",
-							"text" : "And you came along. And thunderation, let me tell ya…"
+							"duration": 3,
+							"sound": "hubert_bb05_11",
+							"text": "Kemudian kau datang. Astaga, biar kuberitahu..."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "hubert_bb05_12",
-							"text" : "I got enough excitement to last me a lifetime."
+							"duration": 3,
+							"sound": "hubert_bb05_12",
+							"text": "Aku sudah mendapat cukup banyak pengalaman mendebarkan untuk seumur hidup."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "hubert_bb05_13",
-							"text" : "If’n I could go back, I’d whack myself over the head just for thinkin’ about it!"
+							"duration": 3,
+							"sound": "hubert_bb05_13",
+							"text": "Kalau bisa kembali ke masa lalu, aku akan memukul kepalaku sendiri karena pernah memikirkan hal itu!"
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "hubert_bb05_14",
-							"text" : "‘More excitement’ my fennel. Shoulda stuck to my beets."
+							"duration": 3,
+							"sound": "hubert_bb05_14",
+							"text": "Katanya ingin lebih banyak keseruan. Omong kosong! Seharusnya aku tetap menanam bit saja."
 						}
 					],
-					"name" : "hubert_bondbuilder1",
-					"speaker" : "#{DIALOG_NAME_HUBERT}"
+					"name": "hubert_bondbuilder1",
+					"speaker": "#{DIALOG_NAME_HUBERT}"
 				}
 			],
-			"hideInLogbook" : true,
-			"speaker" : "#{DIALOG_NAME_HUBERT}",
-			"title" : "Hubert Bond Builder 1",
-			"uuid" : "a34ed1a6-3904-4408-8945-8bad41e577e7"
+			"hideInLogbook": true,
+			"speaker": "#{DIALOG_NAME_HUBERT}",
+			"title": "Ikatan Hubert 1",
+			"uuid": "a34ed1a6-3904-4408-8945-8bad41e577e7"
 		},
 		{
-			"entries" : 
-			[
+			"entries": [
 				{
-					"audio" : "Dialog - NpcPhone",
-					"lines" : 
-					[
+					"audio": "Dialog - NpcPhone",
+					"lines": [
 						{
-							"duration" : 4.0,
-							"sound" : "hubert_bb06_01",
-							"text" : "Thunderation, Mechanic, I had no idea bein’ underground would be this hot."
+							"duration": 4,
+							"sound": "hubert_bb06_01",
+							"text": "Astaga, Mekanik! Aku tidak menyangka udara di bawah tanah sepanas ini."
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "hubert_bb06_02",
-							"text" : "I thought the summer heat was hot enough but boil my beets this is swelterin’!"
+							"duration": 4,
+							"sound": "hubert_bb06_02",
+							"text": "Kukira panas musim panas saja sudah cukup, tapi astaga, di sini panasnya luar biasa!"
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "hubert_bb06_03",
-							"text" : "You’d think we’re close enough to hit some lava flow or somethin’."
+							"duration": 3,
+							"sound": "hubert_bb06_03",
+							"text": "Rasanya kita sudah cukup dekat dengan aliran lava atau semacamnya."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "hubert_bb06_04",
-							"text" : "But that’s just nonsense, right?"
+							"duration": 3,
+							"sound": "hubert_bb06_04",
+							"text": "Tapi itu tidak masuk akal, kan?"
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "hubert_bb06_05",
-							"text" : "I mean, they can’t have dug that far, right? That’s miles down."
+							"duration": 3,
+							"sound": "hubert_bb06_05",
+							"text": "Maksudku, mereka tidak mungkin menggali sedalam itu, kan? Jaraknya pasti bermil-mil."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "hubert_bb06_06",
-							"text" : "I mean, we’d know. Lava’s just molten rock. We’d be meltin’ by now."
+							"duration": 3,
+							"sound": "hubert_bb06_06",
+							"text": "Maksudku, kita pasti akan tahu kalau ada lava. Lava hanyalah batuan cair. Seharusnya kita sudah meleleh sekarang."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "hubert_bb06_07",
-							"text" : "We’d…we’d see that rock float up and…all around us…"
+							"duration": 3,
+							"sound": "hubert_bb06_07",
+							"text": "Kita akan... melihat batuan itu mengapung ke atas dan... mengelilingi kita..."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "hubert_bb06_08",
-							"text" : "And the air would be hot enough to set m’whiskers on fire"
+							"duration": 3,
+							"sound": "hubert_bb06_08",
+							"text": "Dan udaranya akan cukup panas untuk membakar kumisku."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "hubert_bb06_09",
-							"text" : "Rake my radishes, is it gettin’ hotter in here?"
+							"duration": 3,
+							"sound": "hubert_bb06_09",
+							"text": "Astaga, kenapa rasanya semakin panas di sini?"
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "hubert_bb06_10",
-							"text" : "I could…do with a dip in the ocean, cool my britches…"
+							"duration": 3,
+							"sound": "hubert_bb06_10",
+							"text": "Aku... ingin berendam di laut sebentar untuk mendinginkan diri..."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "hubert_bb06_12",
-							"text" : "Maybe go a little further down the road. Bet you need me to fetch sumthin’."
+							"duration": 3,
+							"sound": "hubert_bb06_12",
+							"text": "Mungkin aku akan berjalan sedikit lebih jauh. Kurasa kau butuh bantuanku mengambil sesuatu."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "hubert_bb06_13",
-							"text" : "Right, Lorenzo? You need anythin’? Mechanic?"
+							"duration": 3,
+							"sound": "hubert_bb06_13",
+							"text": "Benar, Lorenzo? Ada yang kau butuhkan? Mekanik?"
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "hubert_bb06_14",
-							"text" : "You don’t? Oh, rutabagas."
+							"duration": 3,
+							"sound": "hubert_bb06_14",
+							"text": "Tidak? Astaga..."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "hubert_bb06_15",
-							"text" : "I think I need a minute."
+							"duration": 3,
+							"sound": "hubert_bb06_15",
+							"text": "Kurasa aku butuh waktu sebentar."
 						}
 					],
-					"name" : "hubert_bondbuilder2",
-					"speaker" : "#{DIALOG_NAME_HUBERT}"
+					"name": "hubert_bondbuilder2",
+					"speaker": "#{DIALOG_NAME_HUBERT}"
 				}
 			],
-			"hideInLogbook" : true,
-			"speaker" : "#{DIALOG_NAME_HUBERT}",
-			"title" : "Hubert Bond Builder 2",
-			"uuid" : "6fce2c05-8628-4e54-83c4-5f69e0c576f5"
+			"hideInLogbook": true,
+			"speaker": "#{DIALOG_NAME_HUBERT}",
+			"title": "Ikatan Hubert 2",
+			"uuid": "6fce2c05-8628-4e54-83c4-5f69e0c576f5"
 		},
 		{
-			"entries" : 
-			[
+			"entries": [
 				{
-					"audio" : "Dialog - NpcPhone",
-					"lines" : 
-					[
+					"audio": "Dialog - NpcPhone",
+					"lines": [
 						{
-							"duration" : 3.0,
-							"sound" : "hubert_bb07_01",
-							"text" : "Oh hey, Mechanic!"
+							"duration": 3,
+							"sound": "hubert_bb07_01",
+							"text": "Oh, hei, Mekanik!"
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "hubert_bb07_02",
-							"text" : "Hope you’re handlin’ everything jus’ fine there. Lorenzo’s been keepin’ me busy."
+							"duration": 4,
+							"sound": "hubert_bb07_02",
+							"text": "Kuharap semuanya berjalan lancar di sana. Lorenzo terus memberiku pekerjaan."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "hubert_bb07_03",
-							"text" : "Thunderation, if I’d known how hard all this maintenance were…"
+							"duration": 3,
+							"sound": "hubert_bb07_03",
+							"text": "Astaga, kalau tahu perawatan seperti ini begitu sulit..."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "hubert_bb07_04",
-							"text" : "I wouldn’t have bothered you with everythin’ before, no sir."
+							"duration": 3,
+							"sound": "hubert_bb07_04",
+							"text": "Seharusnya dulu aku tidak merepotkanmu dengan semua hal itu."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "hubert_bb07_05",
-							"text" : "There’s all this screwin’ and unscrewin’ and weldin’ and fixin’..."
+							"duration": 3,
+							"sound": "hubert_bb07_05",
+							"text": "Ada banyak pekerjaan memasang baut, melepas baut, mengelas, dan memperbaiki..."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "hubert_bb07_06",
-							"text" : "Hoo-wee, can keep a man busy all hours of the day, yes sir!"
+							"duration": 3,
+							"sound": "hubert_bb07_06",
+							"text": "Wah, pekerjaan seperti ini bisa menyibukkan seseorang sepanjang hari!"
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "hubert_bb07_07",
-							"text" : "And all those tools. Still can’t tell an open wrench from a monkey wrench."
+							"duration": 4,
+							"sound": "hubert_bb07_07",
+							"text": "Belum lagi semua perkakas itu. Aku masih tidak bisa membedakan kunci pas biasa dengan kunci inggris."
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "hubert_bb07_08",
-							"text" : "Told Lorenzo I could jes’ use one for the other and he near blew a gasket."
+							"duration": 4,
+							"sound": "hubert_bb07_08",
+							"text": "Kubilang kepada Lorenzo bahwa keduanya bisa saling menggantikan, dan dia hampir meledak marah."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "hubert_bb07_09",
-							"text" : "I mean, it’s all nuts to me but that man’s real particular, yes sir."
+							"duration": 3,
+							"sound": "hubert_bb07_09",
+							"text": "Bagiku semuanya membingungkan, tapi orang itu benar-benar teliti."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "hubert_bb07_10",
-							"text" : "You sure I shouldn’t just go back to my farm?"
+							"duration": 3,
+							"sound": "hubert_bb07_10",
+							"text": "Kau yakin aku tidak sebaiknya kembali saja ke ladangku?"
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "hubert_bb07_11",
-							"text" : "I could get y’all some tomatoes…"
+							"duration": 3,
+							"sound": "hubert_bb07_11",
+							"text": "Aku bisa membawakan kalian tomat..."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "hubert_bb07_12",
-							"text" : "No? Just…keep doin’ what I’m doin’ huh?"
+							"duration": 3,
+							"sound": "hubert_bb07_12",
+							"text": "Tidak? Jadi aku hanya perlu melanjutkan pekerjaan ini, begitu?"
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "hubert_bb07_13",
-							"text" : "I’ll get back to it, then. See you around."
+							"duration": 3,
+							"sound": "hubert_bb07_13",
+							"text": "Kalau begitu, aku akan kembali bekerja. Sampai jumpa."
 						}
 					],
-					"name" : "hubert_bondbuilder3",
-					"speaker" : "#{DIALOG_NAME_HUBERT}"
+					"name": "hubert_bondbuilder3",
+					"speaker": "#{DIALOG_NAME_HUBERT}"
 				}
 			],
-			"hideInLogbook" : true,
-			"speaker" : "#{DIALOG_NAME_HUBERT}",
-			"title" : "Hubert Bond Builder 3",
-			"uuid" : "36633e9b-4a3b-4333-bee5-112bb2d82296"
+			"hideInLogbook": true,
+			"speaker": "#{DIALOG_NAME_HUBERT}",
+			"title": "Ikatan Hubert 3",
+			"uuid": "36633e9b-4a3b-4333-bee5-112bb2d82296"
 		},
 		{
-			"entries" : 
-			[
+			"entries": [
 				{
-					"audio" : "Dialog - NpcPhone",
-					"lines" : 
-					[
+					"audio": "Dialog - NpcPhone",
+					"lines": [
 						{
-							"duration" : 3.0,
-							"sound" : "hubert_bb08_01",
-							"text" : "So I been thinkin’, after everythin’…"
+							"duration": 3,
+							"sound": "hubert_bb08_01",
+							"text": "Jadi, setelah semua yang terjadi, aku mulai berpikir..."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "hubert_bb08_02",
-							"text" : "All the clankers and the buildin’ and the wreckin’."
+							"duration": 3,
+							"sound": "hubert_bb08_02",
+							"text": "Semua robot, pembangunan, dan kehancuran itu."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "hubert_bb08_03",
-							"text" : "It’s all very too much for me, yes sir."
+							"duration": 3,
+							"sound": "hubert_bb08_03",
+							"text": "Semuanya terlalu berat bagiku."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "hubert_bb08_04",
-							"text" : "If I’d known bein’ a beet farmer would have all this excitement, well…"
+							"duration": 3,
+							"sound": "hubert_bb08_04",
+							"text": "Kalau saja aku tahu menjadi petani bit akan membawa begitu banyak keseruan, mungkin..."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "hubert_bb08_05",
-							"text" : "Leapin’ lettuces, I’d have switched to broccoli instead."
+							"duration": 3,
+							"sound": "hubert_bb08_05",
+							"text": "Astaga, seharusnya aku beralih menanam brokoli saja."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "hubert_bb08_06",
-							"text" : "Thunderation, that’s what I oughtta do!"
+							"duration": 3,
+							"sound": "hubert_bb08_06",
+							"text": "Astaga, itu yang seharusnya kulakukan!"
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "hubert_bb08_07",
-							"text" : "Yes sir, soon as we’re outta here, I’m changin’ my ways."
+							"duration": 3,
+							"sound": "hubert_bb08_07",
+							"text": "Ya, begitu kita keluar dari sini, aku akan mengubah kebiasaanku."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "hubert_bb08_08",
-							"text" : "No more beets for ol’ Hubert, no sir."
+							"duration": 3,
+							"sound": "hubert_bb08_08",
+							"text": "Tidak ada lagi bit untuk Hubert tua ini!"
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "hubert_bb08_09",
-							"text" : "Jes’ broccoli, as far as the eye can see. Plain, borin’ and flavorless."
+							"duration": 4,
+							"sound": "hubert_bb08_09",
+							"text": "Hanya brokoli sejauh mata memandang. Sederhana, membosankan, dan tidak berasa."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "hubert_bb08_10",
-							"text" : "Like things oughtta be."
+							"duration": 3,
+							"sound": "hubert_bb08_10",
+							"text": "Seperti seharusnya."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "hubert_bb08_11",
-							"text" : "*sighs*"
+							"duration": 3,
+							"sound": "hubert_bb08_11",
+							"text": "*Menghela napas*"
 						},
 						{
-							"duration" : 4.0,
-							"sound" : "hubert_bb08_12",
-							"text" : "Thunderation, who am I kiddin’? I couldn’t settle for broccoli."
+							"duration": 4,
+							"sound": "hubert_bb08_12",
+							"text": "Astaga, siapa yang coba kubohongi? Aku tidak mungkin puas hanya dengan brokoli."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "hubert_bb08_13",
-							"text" : "I’m a man of action, yes sir! Broccoli’s a ninny’s crop."
+							"duration": 3,
+							"sound": "hubert_bb08_13",
+							"text": "Aku ini pria yang penuh aksi! Brokoli itu tanaman untuk orang lemah."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "hubert_bb08_14",
-							"text" : "I’ll do some carrots on the side. Maybe some herbs, too."
+							"duration": 3,
+							"sound": "hubert_bb08_14",
+							"text": "Aku akan menanam wortel juga. Mungkin beberapa tanaman herbal."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "hubert_bb08_15",
-							"text" : "Really mix it up."
+							"duration": 3,
+							"sound": "hubert_bb08_15",
+							"text": "Biar lebih bervariasi."
 						},
 						{
-							"duration" : 3.0,
-							"sound" : "hubert_bb08_16",
-							"text" : "Watch out world, here comes Hubert!"
+							"duration": 3,
+							"sound": "hubert_bb08_16",
+							"text": "Bersiaplah, dunia! Hubert datang!"
 						}
 					],
-					"name" : "hubert_bondbuilder4",
-					"speaker" : "#{DIALOG_NAME_HUBERT}"
+					"name": "hubert_bondbuilder4",
+					"speaker": "#{DIALOG_NAME_HUBERT}"
 				}
 			],
-			"hideInLogbook" : true,
-			"speaker" : "#{DIALOG_NAME_HUBERT}",
-			"title" : "Hubert Bond Builder 4",
-			"uuid" : "311352dc-a17f-4390-8d73-8be46ac69448"
+			"hideInLogbook": true,
+			"speaker": "#{DIALOG_NAME_HUBERT}",
+			"title": "Ikatan Hubert 4",
+			"uuid": "311352dc-a17f-4390-8d73-8be46ac69448"
 		}
 	]
 }
