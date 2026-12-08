@@ -8,7 +8,7 @@
 						{
 							"duration": 5,
 							"sound": "lorenzo_q15_02_01",
-							"text": "Baiklah, jagoan. Kalau denah lantai yang kita temukan benar, seharusnya kamu sudah melewati lapisan batuan dasar."
+							"text": "Baiklah, hotshot. Kalau denah lantai yang kita temukan benar, seharusnya kamu sudah melewati lapisan batuan dasar."
 						},
 						{
 							"duration": 3,
@@ -53,7 +53,7 @@
 						{
 							"duration": 3,
 							"sound": "lorenzo_q15_02_10",
-							"text": "Kamu pasti bisa, jagoan. Kami semua mengandalkanmu."
+							"text": "Kamu pasti bisa, hotshot. Kami semua mengandalkanmu."
 						},
 						{
 							"duration": 2,
@@ -70,7 +70,7 @@
 						{
 							"duration": 3,
 							"sound": "lorenzo_q15_04_01",
-							"text": "Hei, jagoan, dengar, aku—"
+							"text": "Hei, hotshot, dengar, aku—"
 						},
 						{
 							"duration": 3,
@@ -95,7 +95,7 @@
 						{
 							"duration": 4,
 							"sound": "lorenzo_q15_04_06",
-							"text": "Demi baut-bautku, aku tidak tahu apa yang ada di bawah sana, jagoan, tapi baunya luar biasa busuk."
+							"text": "Demi baut-bautku, aku tidak tahu apa yang ada di bawah sana, hotshot, tapi baunya luar biasa busuk."
 						},
 						{
 							"duration": 5,
@@ -125,7 +125,7 @@
 						{
 							"duration": 2,
 							"sound": "lorenzo_q15_04_12",
-							"text": "Maaf, jagoan. Aku harus pergi."
+							"text": "Maaf, hotshot. Aku harus pergi."
 						},
 						{
 							"duration": 3,
@@ -142,7 +142,7 @@
 						{
 							"duration": 4,
 							"sound": "lorenzo_q18_01_01",
-							"text": "Demi roda gigiku, jagoan, kuotanya sudah selesai? Aku benar-benar kagum!"
+							"text": "Demi roda gigiku, hotshot, kuotanya sudah selesai? Aku benar-benar kagum!"
 						},
 						{
 							"duration": 6,
@@ -162,7 +162,7 @@
 						{
 							"duration": 2,
 							"sound": "lorenzo_q18_01_05",
-							"text": "Hati-hati, jagoan."
+							"text": "Hati-hati, hotshot."
 						}
 					],
 					"name": "LorenzoStartStation2",
