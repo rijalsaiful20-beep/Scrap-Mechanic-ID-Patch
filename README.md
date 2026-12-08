@@ -6,7 +6,7 @@
 
 Menerjemahkan antarmuka, deskripsi item, panduan editor, dan dialog agar lebih nyaman dimainkan oleh pemain Indonesia.
 
-Patch ini menambahkan folder bahasa **Indonesian** ke dalam folder bahasa game. Folder **English** dan **Spanish** bawaan tetap dipertahankan. Jika ada kalimat terjemahan yang kurang jelas, pilih **English** di game untuk melihat teks asli dan memahami maksudnya. Nama **Indonesian** mungkin belum tampil dengan benar di pilihan bahasa karena daftar bahasa game belum mencantumkannya.
+Patch ini menambahkan folder bahasa **Indonesian** ke dalam folder bahasa game. Folder bahasa yang sudah ada tetap dipertahankan. Jika ada kalimat terjemahan yang kurang jelas, pilih **English** di game untuk melihat teks asli dan memahami maksudnya.
 
 [![Translation Progress](https://img.shields.io/badge/Translation%20Progress-100%25-brightgreen?style=for-the-badge)](https://github.com/rijalsaiful20-beep/Scrap-Mechanic-ID-Patch)
 [![Completed Files](https://img.shields.io/badge/Files%20Completed-57%2F57-2ea44f?style=for-the-badge)](https://github.com/rijalsaiful20-beep/Scrap-Mechanic-ID-Patch)
@@ -106,14 +106,7 @@ Unduh [Scrap-Mechanic-Indonesian-Language-Patch.zip](https://github.com/rijalsai
 1. Buka folder instalasi Scrap Mechanic melalui Steam.
 2. Buka `Data/Gui/Language`.
 3. Ekstrak isi ZIP ke folder utama game. ZIP akan menambahkan `Data/Gui/Language/Indonesian`.
-4. Folder `English` dan `Spanish` bawaan tidak perlu diganti atau dihapus.
-5. Jalankan game dan pilih bahasa Indonesian. Nama pilihan mungkin belum jelas atau belum muncul sebagai “Indonesian” karena daftar bahasa game belum mencantumkannya.
-
-Jika folder bahasa `Indonesian` sudah pernah kamu buat, ekstrak ZIP ke folder utama game dan izinkan file di dalam folder Indonesian digabung atau diperbarui.
-
-### 3. Kembali ke teks asli
-
-Pilih bahasa **English** di pengaturan game. Bahasa Inggris tetap berisi teks asli, sehingga bisa dipakai untuk memahami kalimat yang terjemahan Indonesian-nya kurang jelas. Patch ini menambahkan folder Indonesian dan tidak mengganti folder bahasa bawaan.
+4. Jalankan game dan pilih bahasa **Indonesian** dari menu bahasa.
 
 ---
 
