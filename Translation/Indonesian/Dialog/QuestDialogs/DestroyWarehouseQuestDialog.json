@@ -168,7 +168,7 @@
 						{
 							"duration": 3,
 							"sound": "lorenzo_q08_02_12",
-							"text": "Bagaimana kalau kita coba membukanya? Bagaimana menurutmu, jagoan?"
+							"text": "Bagaimana kalau kita coba membukanya? Bagaimana menurutmu, hotshot?"
 						}
 					],
 					"name": "LorenzoTrashbotFree02Dialog",
@@ -217,7 +217,7 @@
 						{
 							"duration": 3,
 							"sound": "lorenzo_q08_04_01",
-							"text": "Lewat sini, jagoan! Cepat!"
+							"text": "Lewat sini, hotshot! Cepat!"
 						}
 					],
 					"hideInLogbook": true,
@@ -328,12 +328,12 @@
 						{
 							"duration": 5,
 							"sound": "lorenzo_q08_11_02",
-							"text": "Mungkin beberapa petani yang tertinggal. Kita harus menyelamatkan mereka, jagoan!"
+							"text": "Mungkin beberapa petani yang tertinggal. Kita harus menyelamatkan mereka, hotshot!"
 						},
 						{
 							"duration": 1.5,
 							"sound": "lorenzo_q08_12_01",
-							"text": "Jagoan, lihat!"
+							"text": "Hotshot, lihat!"
 						},
 						{
 							"duration": 5,
@@ -527,7 +527,7 @@
 						{
 							"duration": 4,
 							"sound": "lorenzo_q08_17_01",
-							"text": "Hei, jagoan! Mau mencoba membuka benda penuh baut ini?"
+							"text": "Hei, hotshot! Mau mencoba membuka benda penuh baut ini?"
 						}
 					],
 					"hideInLogbook": true,
@@ -545,7 +545,7 @@
 						{
 							"duration": 4,
 							"sound": "lorenzo_q08_18_02",
-							"text": "Ah, tadi sudah kulonggarkan untukmu. Ayo, jagoan!"
+							"text": "Ah, tadi sudah kulonggarkan untukmu. Ayo, hotshot!"
 						}
 					],
 					"name": "LorenzoDoorOpenedDialog",
@@ -609,7 +609,7 @@
 						{
 							"duration": 6.5,
 							"sound": "lorenzo_q08_22_02",
-							"text": "Kita harus menghentikan pabrik ini, jagoan. Coba kita lihat, mungkin salah satu tombol ini bisa melakukan sesuatu…"
+							"text": "Kita harus menghentikan pabrik ini, hotshot. Coba kita lihat, mungkin salah satu tombol ini bisa melakukan sesuatu…"
 						}
 					],
 					"name": "LorenzoFindConverterDialog04",
@@ -636,7 +636,7 @@
 						{
 							"duration": 4,
 							"sound": "lorenzo_q08_23_04",
-							"text": "Yah, aku sudah kehabisan ide, jagoan. Aku tidak tahu cara menghentikannya."
+							"text": "Yah, aku sudah kehabisan ide, hotshot. Aku tidak tahu cara menghentikannya."
 						},
 						{
 							"duration": 2.5,
@@ -655,7 +655,7 @@
 						},
 						{
 							"duration": 1,
-							"text": "Tunjukkan siapa bosnya, jagoan!"
+							"text": "Tunjukkan siapa bosnya, hotshot!"
 						},
 						{
 							"duration": 1,
@@ -663,7 +663,7 @@
 						},
 						{
 							"duration": 1,
-							"text": "Satu pukulan lagi, jagoan!"
+							"text": "Satu pukulan lagi, hotshot!"
 						},
 						{
 							"duration": 1,
@@ -679,7 +679,7 @@
 						{
 							"duration": 1,
 							"sound": "lorenzo_q08_24_01",
-							"text": "Tunjukkan siapa bosnya, jagoan!"
+							"text": "Tunjukkan siapa bosnya, hotshot!"
 						}
 					],
 					"hideInLogbook": true,
@@ -761,7 +761,7 @@
 						{
 							"duration": 7,
 							"sound": "lorenzo_q08_25_11",
-							"text": "Dengar, jagoan! Aku akan mencoba menghentikan benda ini sebelum meledak. Temui aku di luar, oke?"
+							"text": "Dengar, hotshot! Aku akan mencoba menghentikan benda ini sebelum meledak. Temui aku di luar, oke?"
 						},
 						{
 							"duration": 3,
