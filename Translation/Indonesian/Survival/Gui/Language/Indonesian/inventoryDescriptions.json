@@ -69,8 +69,8 @@
 	},
 	"05900757-a49f-4907-b498-96bfd2b15176": {
 		"description": "Craftbot portabel yang cocok dibawa di kendaraan sebagai cadangan. Berguna untuk perbaikan cepat atau situasi bertahan hidup lainnya.",
-		"title": "Portable Craftbot",
-		"upperCaseTitle": "PORTABLE CRAFTBOT"
+		"title": "Craftbot Portabel",
+		"upperCaseTitle": "CRAFTBOT PORTABEL"
 	},
 	"05a3e48b-0483-4897-b1e3-370271f815ed": {
 		"title": "Bijih Campuran",
@@ -437,8 +437,8 @@
 		"upperCaseTitle": "BALOK DEKOTORA"
 	},
 	"1b47f36c-7c6e-451c-87b2-34fdf33d6989": {
-		"title": "Generator Pipe Tee",
-		"upperCaseTitle": "GENERATOR PIPE TEE"
+		"title": "Sambungan T Pipa Generator",
+		"upperCaseTitle": "SAMBUNGAN T PIPA GENERATOR"
 	},
 	"1b927252-ee6d-420e-8bb4-ae42fcb43ba8": {
 		"title": "Berongga Beton",
@@ -561,8 +561,8 @@
 		"upperCaseTitle": "PAPAN KERAS KERJA"
 	},
 	"20d4a103-c842-40d7-9df8-0ba0f9000752": {
-		"title": "Ivy Pipe T",
-		"upperCaseTitle": "IVY PIPE T"
+		"title": "Pipa Ivy Bentuk T",
+		"upperCaseTitle": "PIPA IVY BENTUK T"
 	},
 	"20dcd41c-0a11-4668-9b00-97f278ce21af": {
 		"description": "Mendeteksi, lalu mengaktifkan! Sensor akan aktif saat mendeteksi permukaan apa pun yang terlihat olehnya, dengan jangkauan hingga 10 blok. Sensor dapat mengaktifkan mesin, pendorong, pengontrol, dan lainnya.",
@@ -637,8 +637,8 @@
 		"upperCaseTitle": "DUDUKAN CANGKIR"
 	},
 	"23ac6823-51a4-4581-b8ca-061c76f093f6": {
-		"title": "Haystack",
-		"upperCaseTitle": "HAYSTACK"
+		"title": "Tumpukan Jerami",
+		"upperCaseTitle": "TUMPUKAN JERAMI"
 	},
 	"23bdcd57-88d1-4626-a57a-a9cca055e3d1": {
 		"title": "Panel Dekotora Samping",
@@ -701,8 +701,8 @@
 	},
 	"27a221b1-9809-4df1-901a-caafe119c9b6": {
 		"description": "Gunakan di Dressbot untuk membuat pakaian baru.",
-		"title": "Garment Box (Rare)",
-		"upperCaseTitle": "GARMENT BOX (RARE)"
+		"title": "Kotak Pakaian (Langka)",
+		"upperCaseTitle": "KOTAK PAKAIAN (LANGKA)"
 	},
 	"27c00cfb-4e7f-45fc-a037-f9a941464ce6": {
 		"title": "Papan Fresh Neon",
@@ -828,8 +828,8 @@
 		"upperCaseTitle": "OBJ_HARVESTS_TREES_PINE01_P08"
 	},
 	"2fa43c38-9a66-4c03-a159-756a0c8b0078": {
-		"title": "Modular Sofa Armrest",
-		"upperCaseTitle": "MODULAR SOFA ARMREST"
+		"title": "Sandaran Tangan Sofa Modular",
+		"upperCaseTitle": "SANDARAN TANGAN SOFA MODULAR"
 	},
 	"2ff2b13f-5a50-443c-bbda-1f40f6aa917f": {
 		"title": "Mini Craftbot",
@@ -973,8 +973,8 @@
 	},
 	"3a3280e4-03b6-4a4d-9e02-e348478213c9": {
 		"description": "Lempar saat malam atau di tempat gelap agar lebih mudah melihat.",
-		"title": "Glowstick",
-		"upperCaseTitle": "GLOWSTICK"
+		"title": "Tongkat Cahaya",
+		"upperCaseTitle": "TONGKAT CAHAYA"
 	},
 	"3ac141b5-3fbe-4588-9679-c458ac07642a": {
 		"title": "Sudut Balok Industri",
@@ -1019,8 +1019,8 @@
 		"upperCaseTitle": "CORALIUM"
 	},
 	"3c0cf002-905f-45bc-84ef-b4fbb4549a63": {
-		"title": "Modular Sofa",
-		"upperCaseTitle": "MODULAR SOFA"
+		"title": "Sofa Modular",
+		"upperCaseTitle": "SOFA MODULAR"
 	},
 	"3c2689bd-57ef-45ed-9ed6-d4eea775202a": {
 		"description": "Masukkan blok bangunan apa pun ke Sawbot untuk menghasilkan baji dari bahan yang sama.",
@@ -1280,8 +1280,8 @@
 	},
 	"47ece75a-bfca-4e8a-b618-4f609fcea0da": {
 		"description": "Wortel yang bergizi.",
-		"title": "Carrot",
-		"upperCaseTitle": "CARROT"
+		"title": "Wortel",
+		"upperCaseTitle": "WORTEL"
 	},
 	"488dfd3c-eb6b-4663-90b1-add00b1c2700": {
 		"title": "Patung Perawatan Kapal",
@@ -1331,8 +1331,8 @@
 		"upperCaseTitle": "BENIH BLUBERI"
 	},
 	"4beb69d3-ede9-434e-9535-62e7677f6982": {
-		"title": "Lowrider Plaque",
-		"upperCaseTitle": "LOWRIDER PLAQUE"
+		"title": "Plakat Lowrider",
+		"upperCaseTitle": "PLAKAT LOWRIDER"
 	},
 	"4c17571c-89b5-40f3-b13f-e9399591d0b4": {
 		"title": "Pintu Kamar Mandi Stall",
@@ -1372,8 +1372,8 @@
 	},
 	"4ce00048-f735-4fab-b978-5f405e60f48f": {
 		"description": "Redbeet yang bergizi.",
-		"title": "Redbeet",
-		"upperCaseTitle": "REDBEET"
+		"title": "Bit Merah",
+		"upperCaseTitle": "BIT MERAH"
 	},
 	"4d3d1a02-83ff-4795-9fa7-85eaee8f36f2": {
 		"title": "Bijih Campuran",
@@ -1482,8 +1482,8 @@
 	},
 	"54d8ef21-357d-48a3-a66d-40446f6bb686": {
 		"description": "Menambah HP maksimum dan memberikan perk khusus secara acak.",
-		"title": "Veggie Burger",
-		"upperCaseTitle": "VEGGIE BURGER"
+		"title": "Burger Sayur",
+		"upperCaseTitle": "BURGER SAYUR"
 	},
 	"54ea2236-001c-4560-8e6d-3942a885bb3b": {
 		"title": "Derek Atas",
@@ -1758,8 +1758,8 @@
 	},
 	"63695efd-0862-49f2-ace6-4d1758147fae": {
 		"description": "Gunakan di Dressbot untuk membuat pakaian baru.",
-		"title": "Garment Box (Common)",
-		"upperCaseTitle": "GARMENT BOX (COMMON)"
+		"title": "Kotak Pakaian (Umum)",
+		"upperCaseTitle": "KOTAK PAKAIAN (UMUM)"
 	},
 	"63910258-85da-45eb-8108-bb5c489695a0": {
 		"title": "Ivy Pipe Lurus",
@@ -1849,8 +1849,8 @@
 		"upperCaseTitle": "PERANGKAP LALAT TANAMAN"
 	},
 	"684002ad-3218-4dd0-a6dd-53e6dfdec562": {
-		"title": "Generator Tank",
-		"upperCaseTitle": "GENERATOR TANK"
+		"title": "Tangki Generator",
+		"upperCaseTitle": "TANGKI GENERATOR"
 	},
 	"6873a5b8-c874-4424-8422-920d467140e9": {
 		"title": "Roda Dekotora Besar",
@@ -1880,9 +1880,9 @@
 		"upperCaseTitle": "MERIAM AIR"
 	},
 	"6993e5df-6852-4e84-88ae-df49f765e784": {
-		"description": "Gunakan tanah liat bersama Clay Gun untuk menyemprotkan tanah liat dalam lengkungan tinggi. Alat ini memungkinkanmu membangun dengan cara baru yang lebih berantakan. Cocok untuk membentuk area di sekitarmu.",
-		"title": "Clay Gun",
-		"upperCaseTitle": "CLAY GUN"
+		"description": "Gunakan tanah liat bersama Senapan Tanah Liat untuk menyemprotkan tanah liat dalam lengkungan tinggi. Alat ini memungkinkanmu membangun dengan cara baru yang lebih berantakan. Cocok untuk membentuk area di sekitarmu.",
+		"title": "Senapan Tanah Liat",
+		"upperCaseTitle": "SENAPAN TANAH LIAT"
 	},
 	"69fffafa-8084-4de0-9368-e7954d8e1686": {
 		"title": "Rongsokan Stair",
@@ -2160,8 +2160,8 @@
 	},
 	"7ab0cac7-b055-4283-b0bc-f85dd4d0416b": {
 		"description": "Gunakan di Dressbot untuk membuat pakaian baru.",
-		"title": "Garment Box (Epic)",
-		"upperCaseTitle": "GARMENT BOX (EPIC)"
+		"title": "Kotak Pakaian (Epik)",
+		"upperCaseTitle": "KOTAK PAKAIAN (EPIK)"
 	},
 	"7b2955eb-0491-46b4-b43d-b7ea4edd3852": {
 		"title": "Kayu Kabel Gulungan",
@@ -2393,8 +2393,8 @@
 		"upperCaseTitle": "OBJ_HARVESTS_TREES_LEAFY03_P03"
 	},
 	"8836fff8-11fc-4596-bb8b-4bf50e79a8bf": {
-		"title": "Dekotora Pyramid",
-		"upperCaseTitle": "DEKOTORA PYRAMID"
+		"title": "Piramida Dekotora",
+		"upperCaseTitle": "PIRAMIDA DEKOTORA"
 	},
 	"884080be-c723-4e6e-828b-6019af8beed6": {
 		"title": "Papan Utilitas",
@@ -2515,8 +2515,8 @@
 	},
 	"8fd2cf31-70b3-499a-bfb0-7e3d2c580258": {
 		"description": "Menyembunyikan sambungan pada kreasimu dari mekanik lain. Hubungkan ke wadah baterai.",
-		"title": "Encryptor: Anti-Connection",
-		"upperCaseTitle": "ENCRYPTOR: ANTI-CONNECTION"
+		"title": "Pengacak: Anti-Sambungan",
+		"upperCaseTitle": "PENGACAK: ANTI-SAMBUNGAN"
 	},
 	"903871bd-e71f-4681-ad56-8bf180fe4da9": {
 		"description": "Mineral berharga yang umum ditemukan.",
@@ -2615,8 +2615,8 @@
 		"upperCaseTitle": "DEREK KAIT"
 	},
 	"967b042a-2f92-4fa1-9d7a-801b7faf4a6e": {
-		"title": "Dekotora LED horn",
-		"upperCaseTitle": "DEKOTORA LED HORN"
+		"title": "Klakson LED Dekotora",
+		"upperCaseTitle": "KLAKSON LED DEKOTORA"
 	},
 	"968de65c-75f3-471b-954e-6165a4b6d3d6": {
 		"title": "Kayu Rongsokan",
@@ -2645,8 +2645,8 @@
 	},
 	"98a85002-3b45-4fe8-b2fb-390a9953e877": {
 		"description": "Masukkan Bunga Pigmen ke sarang lebah untuk menghasilkan lilin lebah.",
-		"title": "Beehive",
-		"upperCaseTitle": "BEEHIVE"
+		"title": "Sarang Lebah",
+		"upperCaseTitle": "SARANG LEBAH"
 	},
 	"98ef8fca-d4a3-4b9a-8699-0630b003b9fa": {
 		"title": "Kapal Ganda fan",
@@ -2870,8 +2870,8 @@
 	},
 	"a5985971-1f95-4373-a5d9-4ce0a3e74851": {
 		"description": "Memancarkan sinyal pelacak yang dapat dinyalakan atau dimatikan di Buku Catatan.",
-		"title": "Beacon",
-		"upperCaseTitle": "BEACON"
+		"title": "Suar Pelacak",
+		"upperCaseTitle": "SUAR PELACAK"
 	},
 	"a5a857de-14be-11ed-861d-0242ac120002": {
 		"title": "Baji Kayu Rongsokan",
@@ -3159,8 +3159,8 @@
 		"upperCaseTitle": "OBJ_MOLTENORB_T2"
 	},
 	"b8f17d3c-e07d-438d-8295-39fda96fb86b": {
-		"title": "Dekotora Star",
-		"upperCaseTitle": "DEKOTORA STAR"
+		"title": "Bintang Dekotora",
+		"upperCaseTitle": "BINTANG DEKOTORA"
 	},
 	"b8f9c227-ab51-4d38-b425-dfc208cc4dd6": {
 		"description": "Kursi turret berbentuk bola yang memungkinkanmu membidik ke segala arah (360°). Pasang apa pun yang kamu inginkan di sisi depannya.",
@@ -3527,8 +3527,8 @@
 		"upperCaseTitle": "DEREK KABEL GULUNGAN"
 	},
 	"cbd2c2d3-ea26-4805-b9fe-5694f89f162f": {
-		"title": "Woc Picture",
-		"upperCaseTitle": "WOC PICTURE"
+		"title": "Gambar Woc",
+		"upperCaseTitle": "GAMBAR WOC"
 	},
 	"cc454365-7262-4953-a190-4bead4f4a260": {
 		"title": "Papan Pelindung",
@@ -3593,8 +3593,8 @@
 		"upperCaseTitle": "PAPAN PAKET INSTRUCTION"
 	},
 	"cfeaa663-afeb-4ebb-bd3d-057b6f792382": {
-		"title": "Dekotora Scrolling Bearings",
-		"upperCaseTitle": "DEKOTORA SCROLLING BEARINGS"
+		"title": "Bearing Berputar Dekotora",
+		"upperCaseTitle": "BEARING BERPUTAR DEKOTORA"
 	},
 	"cffd3eb7-21db-4dde-bbc3-453e6bd7d941": {
 		"title": "Vortex Permata",
@@ -3609,8 +3609,8 @@
 		"upperCaseTitle": "OBJ_HARVESTS_TREES_BIRCH03_P05"
 	},
 	"d053adac-e217-49de-b184-ad4bfbe1e52d": {
-		"title": "Recycling Bin",
-		"upperCaseTitle": "RECYCLING BIN"
+		"title": "Tempat Daur Ulang",
+		"upperCaseTitle": "TEMPAT DAUR ULANG"
 	},
 	"d0aa2676-5266-432a-bf7e-3887e6ddedd5": {
 		"description": "Menambahkan daya serap guncangan dan menjaga kestabilan. Cocok untuk kendaraan agar tidak mudah terguling. Suspensinya kecil, tetapi pantulannya lebih kaku.",
@@ -3618,8 +3618,8 @@
 		"upperCaseTitle": "SUSPENSI SPORT TINGKAT 3"
 	},
 	"d0afb527-e786-4a22-a907-6da7e7cba8cb": {
-		"title": "Locker",
-		"upperCaseTitle": "LOCKER"
+		"title": "Loker",
+		"upperCaseTitle": "LOKER"
 	},
 	"d1840356-ad77-4505-a9a0-10d11a77986f": {
 		"title": "obj_hideout_dropoff",
@@ -3709,8 +3709,8 @@
 		"upperCaseTitle": "BETON BESAR FONDASI"
 	},
 	"d70849a1-cc53-4d17-b3bc-cac1adc75ceb": {
-		"title": "Plasma saw 1",
-		"upperCaseTitle": "PLASMA SAW 1"
+		"title": "Gergaji Plasma 1",
+		"upperCaseTitle": "GERGAJI PLASMA 1"
 	},
 	"d740a27d-cc0f-4866-9e07-6a5c516ad719": {
 		"title": "Blok Logam Usang",
@@ -3785,8 +3785,8 @@
 		"upperCaseTitle": "OBJ_HARVESTS_TREES_SPRUCE02_P03"
 	},
 	"de7a75db-207d-48fe-a385-fc4c61b40cf6": {
-		"title": "Scaffolding Step",
-		"upperCaseTitle": "SCAFFOLDING STEP"
+		"title": "Anak Tangga Perancah",
+		"upperCaseTitle": "ANAK TANGGA PERANCAH"
 	},
 	"de7eea5b-9262-476b-a5bb-238d0e91f81f": {
 		"title": "KO Bag",
@@ -4117,8 +4117,8 @@
 		"upperCaseTitle": "KECIL BAJA BRACKET"
 	},
 	"f27cf05c-f6f9-43dc-93db-f810372110ec": {
-		"title": "Farmbot Target",
-		"upperCaseTitle": "FARMBOT TARGET"
+		"title": "Target Farmbot",
+		"upperCaseTitle": "TARGET FARMBOT"
 	},
 	"f293a245-2415-4da5-b012-01134652611f": {
 		"title": "obj_robotparts_tapebotshooter",
@@ -4168,8 +4168,8 @@
 		"upperCaseTitle": "PRODUCE PAPAN IKLAN"
 	},
 	"f57e4a93-f61b-4418-83c1-3d8cbcd6322a": {
-		"title": "Ivy Pipe bend",
-		"upperCaseTitle": "IVY PIPE BEND"
+		"title": "Tekukan Pipa Ivy",
+		"upperCaseTitle": "TEKUKAN PIPA IVY"
 	},
 	"f5b5acb3-afd5-4755-a7fe-2151f0559d43": {
 		"title": "Industri Beam Ujung",
