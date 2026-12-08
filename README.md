@@ -6,6 +6,8 @@
 
 Menerjemahkan antarmuka, deskripsi item, panduan editor, dan dialog agar lebih nyaman dimainkan oleh pemain Indonesia.
 
+**Kompatibilitas:** Scrap Mechanic **versi 1.0.7** (Patch 1.0.7 Hotfix). Patch ini disiapkan untuk versi tersebut; kompatibilitas dengan versi lain belum diuji.
+
 Patch ini menambahkan folder bahasa **Indonesian** ke dalam folder bahasa game. Folder bahasa yang sudah ada tetap dipertahankan. Jika ada kalimat terjemahan yang kurang jelas, pilih **English** di game untuk melihat teks asli dan memahami maksudnya.
 
 [![Translation Progress](https://img.shields.io/badge/Translation%20Progress-100%25-brightgreen?style=for-the-badge)](https://github.com/rijalsaiful20-beep/Scrap-Mechanic-ID-Patch)
