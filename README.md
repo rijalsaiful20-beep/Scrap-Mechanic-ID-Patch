@@ -16,14 +16,6 @@ Patch ini menggunakan slot bahasa **Spanish** untuk menampilkan terjemahan Bahas
 
 ---
 
-## 📦 Cara Memasang Patch
-
-1. Unduh [Scrap-Mechanic-Indonesian-Spanish-Patch.zip](https://github.com/rijalsaiful20-beep/Scrap-Mechanic-ID-Patch/raw/refs/heads/main/Scrap-Mechanic-Indonesian-Spanish-Patch.zip).
-2. Buka folder instalasi Scrap Mechanic melalui Steam.
-3. Ekstrak isi ZIP ke folder utama game. Arsip ini sudah memiliki struktur `Data/Gui/Language/Spanish`.
-4. Jalankan Scrap Mechanic dan pilih bahasa **Spanish** di pengaturan bahasa.
-5. Bahasa **English** tetap berisi teks asli game. Jika ada terjemahan yang kurang jelas, pilih **English** untuk memahami maksud teks sumber.
-
 ## 📊 Progress Penerjemahan
 
 | Status | Jumlah |
@@ -98,6 +90,50 @@ Saran koreksi, istilah alternatif, dan laporan kesalahan terjemahan sangat terbu
 ## ⚠️ Disclaimer
 
 Proyek ini merupakan patch terjemahan komunitas dan tidak berafiliasi dengan, didukung oleh, atau disponsori oleh Axolot Games. Scrap Mechanic dan seluruh aset terkait tetap merupakan hak milik pemegang hak masing-masing.
+
+---
+
+## 📦 Cara Memasang Patch
+
+### 1. Cadangkan folder bahasa Spanish
+
+Jalankan PowerShell sebagai pengguna biasa:
+
+```powershell
+$game = "C:\Program Files (x86)\Steam\steamapps\common\Scrap Mechanic"
+$original = Join-Path $game "Data\Gui\Language\Spanish"
+$backup = Join-Path $game "Data\Gui\Language\Spanish-Backup"
+
+if (-not (Test-Path -LiteralPath $original)) {
+    throw "Folder bahasa Spanish tidak ditemukan: $original"
+}
+
+Copy-Item -LiteralPath $original -Destination $backup -Recurse -Force
+Write-Host "Cadangan dibuat di: $backup"
+```
+
+Perintah ini mencadangkan file bahasa Spanish asli sebelum patch dipasang.
+
+### 2. Unduh dan pasang patch
+
+1. Unduh [Scrap-Mechanic-Indonesian-Spanish-Patch.zip](https://github.com/rijalsaiful20-beep/Scrap-Mechanic-ID-Patch/raw/refs/heads/main/Scrap-Mechanic-Indonesian-Spanish-Patch.zip).
+2. Buka folder instalasi Scrap Mechanic melalui Steam.
+3. Ekstrak isi ZIP ke folder utama game. Arsip ini sudah memiliki struktur `Data/Gui/Language/Spanish`.
+4. Jalankan Scrap Mechanic dan pilih bahasa **Spanish** di pengaturan bahasa.
+5. Bahasa **English** tetap berisi teks asli game. Jika ada terjemahan yang kurang jelas, pilih **English** untuk memahami maksud teks sumber.
+
+### 3. Mengembalikan bahasa Spanish asli
+
+Jika ingin menghapus patch dan mengembalikan file asli, tutup game lalu jalankan:
+
+```powershell
+$game = "C:\Program Files (x86)\Steam\steamapps\common\Scrap Mechanic"
+$installed = Join-Path $game "Data\Gui\Language\Spanish"
+$backup = Join-Path $game "Data\Gui\Language\Spanish-Backup"
+
+Remove-Item -LiteralPath $installed -Recurse -Force
+Move-Item -LiteralPath $backup -Destination $installed
+```
 
 ---
 
