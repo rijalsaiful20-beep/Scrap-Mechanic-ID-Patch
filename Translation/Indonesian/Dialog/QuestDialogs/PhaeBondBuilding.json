@@ -8,7 +8,7 @@
 						{
 							"duration": 3,
 							"sound": "phae_bb09_01",
-							"text": "Ada apa, jagoan? Bukan bermaksud ikut campur, tapi..."
+							"text": "Ada apa, dynamo? Bukan bermaksud ikut campur, tapi..."
 						},
 						{
 							"duration": 4,
@@ -53,7 +53,7 @@
 						{
 							"duration": 3,
 							"sound": "phae_bb09_10",
-							"text": "Tapi kau berhasil terbang, jagoan. Kau berhasil!"
+							"text": "Tapi kau berhasil terbang, dynamo. Kau berhasil!"
 						},
 						{
 							"duration": 3,
@@ -73,7 +73,7 @@
 						{
 							"duration": 2,
 							"sound": "phae_bb09_14",
-							"text": "Semoga berhasil, jagoan."
+							"text": "Semoga berhasil, dynamo."
 						}
 					],
 					"name": "phae_bondbuilder1",
@@ -93,7 +93,7 @@
 						{
 							"duration": 4,
 							"sound": "phae_bb10_01",
-							"text": "Hei, jagoan. Tahu apa yang terus kupikirkan selama kita dikurung di bawah sana?"
+							"text": "Hei, dynamo. Tahu apa yang terus kupikirkan selama kita dikurung di bawah sana?"
 						},
 						{
 							"duration": 3,
@@ -158,7 +158,7 @@
 						{
 							"duration": 3,
 							"sound": "phae_bb10_14",
-							"text": "Baiklah. Aku harus kembali bekerja. Terus semangat, jagoan!"
+							"text": "Baiklah. Aku harus kembali bekerja. Terus semangat, dynamo!"
 						}
 					],
 					"name": "phae_bondbuilder2",
@@ -273,7 +273,7 @@
 						{
 							"duration": 3,
 							"sound": "phae_bb11_20",
-							"text": "Jadi... jadilah dirimu sendiri, jagoan. Mengerti? Jadilah dirimu sendiri."
+							"text": "Jadi... jadilah dirimu sendiri, dynamo. Mengerti? Jadilah dirimu sendiri."
 						}
 					],
 					"name": "phae_bondbuilder3",
