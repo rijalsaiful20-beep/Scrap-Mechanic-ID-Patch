@@ -44,7 +44,7 @@
 						{
 							"duration": 4,
 							"sound": "phae_bi01_04",
-							"text": "Siap beraksi, jagoan?"
+							"text": "Siap beraksi, dynamo?"
 						}
 					],
 					"name": "phae_bark_04",
@@ -64,7 +64,7 @@
 						{
 							"duration": 3,
 							"sound": "phae_q20_03_01",
-							"text": "Aku tahu Hubert bilang kaulah yang membebaskan kami, jagoan."
+							"text": "Aku tahu Hubert bilang kaulah yang membebaskan kami, dynamo."
 						},
 						{
 							"duration": 3,
@@ -94,7 +94,7 @@
 						{
 							"duration": 3,
 							"sound": "phae_q20_03_07",
-							"text": "Orang itu pasti kau, jagoan."
+							"text": "Orang itu pasti kau, dynamo."
 						}
 					],
 					"name": "PhaeBlastoff",
