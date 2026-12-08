@@ -99,7 +99,7 @@ Proyek ini merupakan patch terjemahan komunitas dan tidak berafiliasi dengan, di
 
 ### 1. Unduh patch
 
-Unduh [Scrap-Mechanic-Indonesian-Language-Patch.zip](https://github.com/rijalsaiful20-beep/Scrap-Mechanic-ID-Patch/raw/refs/heads/main/Scrap-Mechanic-Indonesian-Language-Patch.zip).
+Unduh [Scrap-Mechanic-Indonesian-Language-Patch.zip](https://github.com/rijalsaiful20-beep/Scrap-Mechanic-ID-Patch/releases/download/v1.0.0/indonesian-patch.zip).
 
 ### 2. Tambahkan folder bahasa Indonesian
 
