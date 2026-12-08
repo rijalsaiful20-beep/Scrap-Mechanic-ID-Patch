@@ -6,6 +6,8 @@
 
 Menerjemahkan antarmuka, deskripsi item, panduan editor, dan dialog agar lebih nyaman dimainkan oleh pemain Indonesia.
 
+Patch ini menggunakan slot bahasa **Spanish** untuk menampilkan terjemahan Bahasa Indonesia. Folder bahasa **English** tetap menggunakan teks asli game. Jika ada kalimat terjemahan yang kurang jelas, pilih bahasa **English** di game untuk melihat dan memahami maksud teks sumbernya.
+
 [![Translation Progress](https://img.shields.io/badge/Translation%20Progress-100%25-brightgreen?style=for-the-badge)](https://github.com/rijalsaiful20-beep/Scrap-Mechanic-ID-Patch)
 [![Completed Files](https://img.shields.io/badge/Files%20Completed-57%2F57-2ea44f?style=for-the-badge)](https://github.com/rijalsaiful20-beep/Scrap-Mechanic-ID-Patch)
 [![Remaining Files](https://img.shields.io/badge/Files%20Remaining-0-brightgreen?style=for-the-badge)](https://github.com/rijalsaiful20-beep/Scrap-Mechanic-ID-Patch)
