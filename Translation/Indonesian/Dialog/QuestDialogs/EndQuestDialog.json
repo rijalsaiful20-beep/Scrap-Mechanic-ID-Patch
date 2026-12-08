@@ -8,7 +8,7 @@
 						{
 							"duration": 4,
 							"sound": "lorenzo_q20_01_01",
-							"text": "Wah, lihat benda ini! Ini gyro-core kelas S, jagoan."
+							"text": "Wah, lihat benda ini! Ini gyro-core kelas S, hotshot."
 						},
 						{
 							"duration": 3,
@@ -43,7 +43,7 @@
 						{
 							"duration": 4,
 							"sound": "lorenzo_q20_01_08",
-							"text": "Kau bersedia! Wah, jagoan, aku tahu aku bisa mengandalkanmu, kawan!"
+							"text": "Kau bersedia! Wah, hotshot, aku tahu aku bisa mengandalkanmu, kawan!"
 						},
 						{
 							"duration": 3,
@@ -127,7 +127,7 @@
 						{
 							"duration": 3,
 							"sound": "lorenzo_q20_05_03",
-							"text": "Lupakan soal galaksi, jagoan. Kau bahkan bisa menaklukkan seluruh alam semesta."
+							"text": "Lupakan soal galaksi, hotshot. Kau bahkan bisa menaklukkan seluruh alam semesta."
 						},
 						{
 							"duration": 3,
@@ -147,7 +147,7 @@
 						{
 							"duration": 3,
 							"sound": "lorenzo_q20_05_07",
-							"text": "Jadi bagaimana, jagoan? Siap meninggalkan tempat ini?"
+							"text": "Jadi bagaimana, hotshot? Siap meninggalkan tempat ini?"
 						}
 					],
 					"name": "LorenzoBlastoff",
