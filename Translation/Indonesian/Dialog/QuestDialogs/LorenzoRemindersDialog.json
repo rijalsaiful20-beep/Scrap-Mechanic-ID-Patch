@@ -8,7 +8,7 @@
 						{
 							"duration": 3,
 							"sound": "lorenzo_r01_01",
-							"text": "Hei, jagoan, kenapa terburu-buru?"
+							"text": "Hei, hotshot, kenapa terburu-buru?"
 						}
 					],
 					"name": "lorenzo_reminder_01",
@@ -44,7 +44,7 @@
 						{
 							"duration": 3,
 							"sound": "lorenzo_r01_04",
-							"text": "Hei, jagoan, mau ke mana?"
+							"text": "Hei, hotshot, mau ke mana?"
 						}
 					],
 					"name": "lorenzo_reminder_04",
@@ -68,7 +68,7 @@
 						{
 							"duration": 3,
 							"sound": "lorenzo_r01_06",
-							"text": "Hei, jagoan, kenapa buru-buru sekali?"
+							"text": "Hei, hotshot, kenapa buru-buru sekali?"
 						}
 					],
 					"name": "lorenzo_reminder_06",
