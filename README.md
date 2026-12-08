@@ -6,7 +6,7 @@
 
 Menerjemahkan antarmuka, deskripsi item, panduan editor, dan dialog agar lebih nyaman dimainkan oleh pemain Indonesia.
 
-Patch ini menggunakan slot bahasa **Spanish** untuk menampilkan terjemahan Bahasa Indonesia. Folder bahasa **English** tetap menggunakan teks asli game. Jika ada kalimat terjemahan yang kurang jelas, pilih bahasa **English** di game untuk melihat dan memahami maksud teks sumbernya.
+Patch ini menambahkan folder bahasa **Indonesian** ke dalam folder bahasa game. Folder **English** dan **Spanish** bawaan tetap dipertahankan. Jika ada kalimat terjemahan yang kurang jelas, pilih **English** di game untuk melihat teks asli dan memahami maksudnya. Nama **Indonesian** mungkin belum tampil dengan benar di pilihan bahasa karena daftar bahasa game belum mencantumkannya.
 
 [![Translation Progress](https://img.shields.io/badge/Translation%20Progress-100%25-brightgreen?style=for-the-badge)](https://github.com/rijalsaiful20-beep/Scrap-Mechanic-ID-Patch)
 [![Completed Files](https://img.shields.io/badge/Files%20Completed-57%2F57-2ea44f?style=for-the-badge)](https://github.com/rijalsaiful20-beep/Scrap-Mechanic-ID-Patch)
@@ -93,32 +93,27 @@ Proyek ini merupakan patch terjemahan komunitas dan tidak berafiliasi dengan, di
 
 ---
 
+---
+
 ## 📦 Cara Memasang Patch
 
-### 1. Cadangkan folder bahasa Spanish
+### 1. Unduh patch
+
+Unduh [Scrap-Mechanic-Indonesian-Language-Patch.zip](https://github.com/rijalsaiful20-beep/Scrap-Mechanic-ID-Patch/raw/refs/heads/main/Scrap-Mechanic-Indonesian-Language-Patch.zip).
+
+### 2. Tambahkan folder bahasa Indonesian
 
 1. Buka folder instalasi Scrap Mechanic melalui Steam.
-2. Masuk ke `Data/Gui/Language`.
-3. Salin folder `Spanish`.
-4. Tempelkan salinannya di folder yang sama.
-5. Ubah nama salinan tersebut menjadi `Spanish-Backup`.
-
-Cadangan ini menyimpan file bahasa Spanish asli sebelum patch dipasang.
-
-### 2. Unduh dan pasang patch
-
-1. Unduh [Scrap-Mechanic-Indonesian-Spanish-Patch.zip](https://github.com/rijalsaiful20-beep/Scrap-Mechanic-ID-Patch/raw/refs/heads/main/Scrap-Mechanic-Indonesian-Spanish-Patch.zip).
-2. Ekstrak isi ZIP ke folder utama game. Arsip ini sudah memiliki struktur `Data/Gui/Language/Spanish`.
-3. Jika Windows meminta konfirmasi penggabungan atau penggantian file, lanjutkan prosesnya.
-4. Jalankan Scrap Mechanic dan pilih bahasa **Spanish** di pengaturan bahasa.
-5. Bahasa **English** tetap berisi teks asli game. Jika ada terjemahan yang kurang jelas, pilih **English** untuk memahami maksud teks sumber.
-
-### 3. Mengembalikan bahasa Spanish asli
-
-1. Tutup game.
 2. Buka `Data/Gui/Language`.
-3. Hapus atau pindahkan folder `Spanish` hasil patch.
-4. Ubah nama folder `Spanish-Backup` kembali menjadi `Spanish`.
+3. Ekstrak isi ZIP ke folder utama game. ZIP akan menambahkan `Data/Gui/Language/Indonesian`.
+4. Folder `English` dan `Spanish` bawaan tidak perlu diganti atau dihapus.
+5. Jalankan game dan pilih bahasa Indonesian. Nama pilihan mungkin belum jelas atau belum muncul sebagai “Indonesian” karena daftar bahasa game belum mencantumkannya.
+
+Jika folder bahasa `Indonesian` sudah pernah kamu buat, ekstrak ZIP ke folder utama game dan izinkan file di dalam folder Indonesian digabung atau diperbarui.
+
+### 3. Kembali ke teks asli
+
+Pilih bahasa **English** di pengaturan game. Bahasa Inggris tetap berisi teks asli, sehingga bisa dipakai untuk memahami kalimat yang terjemahan Indonesian-nya kurang jelas. Patch ini menambahkan folder Indonesian dan tidak mengganti folder bahasa bawaan.
 
 ---
 
