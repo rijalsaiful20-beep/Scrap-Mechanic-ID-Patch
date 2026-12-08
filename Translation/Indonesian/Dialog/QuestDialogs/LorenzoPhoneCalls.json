@@ -8,7 +8,7 @@
 						{
 							"duration": 3,
 							"sound": "lorenzo_c01_01_01",
-							"text": "Hei, jagoan! Ini temanmu, Lorenzo!"
+							"text": "Hei, hotshot! Ini temanmu, Lorenzo!"
 						},
 						{
 							"duration": 3,
@@ -78,7 +78,7 @@
 						{
 							"duration": 3,
 							"sound": "lorenzo_c02_01_01",
-							"text": "*Bersiul* Mama mia, jagoan, kau kaya raya!"
+							"text": "*Bersiul* Mama mia, hotshot, kau kaya raya!"
 						},
 						{
 							"duration": 3,
@@ -88,7 +88,7 @@
 						{
 							"duration": 3,
 							"sound": "lorenzo_c02_01_03",
-							"text": "Ah, jangan begitu, jagoan. Tidak bisa dibiarkan."
+							"text": "Ah, jangan begitu, hotshot. Tidak bisa dibiarkan."
 						},
 						{
 							"duration": 4,
@@ -333,7 +333,7 @@
 						{
 							"duration": 3,
 							"sound": "lorenzo_bc04_01_08",
-							"text": "Aku harus meneleponmu lagi nanti, jagoan!"
+							"text": "Aku harus meneleponmu lagi nanti, hotshot!"
 						}
 					],
 					"name": "lorenzo_bonus_4",
