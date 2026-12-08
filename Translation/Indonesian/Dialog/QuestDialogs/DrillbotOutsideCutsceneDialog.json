@@ -35,7 +35,7 @@
 						{
 							"duration": 4,
 							"sound": "lorenzo_q19_13_01",
-							"text": "Bangun, jagoan. Semuanya sudah selesai."
+							"text": "Bangun, hotshot. Semuanya sudah selesai."
 						}
 					],
 					"name": "lorenzo_dbo_01",
@@ -99,7 +99,7 @@
 						{
 							"duration": 2,
 							"sound": "lorenzo_q19_14_02",
-							"text": "Coba ambil benda itu kalau bisa, jagoan."
+							"text": "Coba ambil benda itu kalau bisa, hotshot."
 						}
 					],
 					"name": "GyroCoreGet",
@@ -112,7 +112,7 @@
 						{
 							"duration": 3,
 							"sound": "lorenzo_q19_14_04",
-							"text": "Nah, itu dia jagoan kita! Semuanya! Kembali ke kapal!"
+							"text": "Nah, itu dia hotshot kita! Semuanya! Kembali ke kapal!"
 						},
 						{
 							"duration": 2,
