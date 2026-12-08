@@ -8,7 +8,7 @@
 						{
 							"duration": 3,
 							"sound": "lorenzo_q13_01_01",
-							"text": "Hei, jagoan! Apa kabar?"
+							"text": "Hei, hotshot! Apa kabar?"
 						},
 						{
 							"duration": 2,
@@ -38,7 +38,7 @@
 						{
 							"duration": 4,
 							"sound": "lorenzo_q13_01_07",
-							"text": "Astaga, jagoan..."
+							"text": "Astaga, hotshot..."
 						},
 						{
 							"duration": 4,
@@ -98,7 +98,7 @@
 						{
 							"duration": 3,
 							"sound": "lorenzo_q13_01_19",
-							"text": "Sampai jumpa lagi, jagoan. Lorenzo selesai."
+							"text": "Sampai jumpa lagi, hotshot. Lorenzo selesai."
 						}
 					],
 					"name": "LorenzoFirstQuotaStart",
@@ -110,7 +110,7 @@
 						{
 							"duration": 2,
 							"sound": "lorenzo_q13_03_01",
-							"text": "Hei, jagoan!"
+							"text": "Hei, hotshot!"
 						},
 						{
 							"duration": 3,
@@ -142,7 +142,7 @@
 						{
 							"duration": 2,
 							"sound": "lorenzo_q13_07_01",
-							"text": "Halo? Jagoan?"
+							"text": "Halo? Hotshot?"
 						},
 						{
 							"duration": 3,
@@ -162,7 +162,7 @@
 						{
 							"duration": 4,
 							"sound": "lorenzo_q13_07_05",
-							"text": "Sebaiknya kau periksa untuk berjaga-jaga, jagoan. Siapa tahu ada apa di sana."
+							"text": "Sebaiknya kau periksa untuk berjaga-jaga, hotshot. Siapa tahu ada apa di sana."
 						},
 						{
 							"duration": 2,
@@ -179,7 +179,7 @@
 						{
 							"duration": 4,
 							"sound": "lorenzo_q13_05_01",
-							"text": "Astaga, jagoan! Kau benar-benar membuat tempat ini jadi hidup!"
+							"text": "Astaga, hotshot! Kau benar-benar membuat tempat ini jadi hidup!"
 						},
 						{
 							"duration": 4,
