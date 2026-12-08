@@ -16,6 +16,14 @@ Patch ini menggunakan slot bahasa **Spanish** untuk menampilkan terjemahan Bahas
 
 ---
 
+## 📦 Cara Memasang Patch
+
+1. Unduh [Scrap-Mechanic-Indonesian-Spanish-Patch.zip](https://github.com/rijalsaiful20-beep/Scrap-Mechanic-ID-Patch/raw/refs/heads/main/Scrap-Mechanic-Indonesian-Spanish-Patch.zip).
+2. Buka folder instalasi Scrap Mechanic melalui Steam.
+3. Ekstrak isi ZIP ke folder utama game. Arsip ini sudah memiliki struktur `Data/Gui/Language/Spanish`.
+4. Jalankan Scrap Mechanic dan pilih bahasa **Spanish** di pengaturan bahasa.
+5. Bahasa **English** tetap berisi teks asli game. Jika ada terjemahan yang kurang jelas, pilih **English** untuk memahami maksud teks sumber.
+
 ## 📊 Progress Penerjemahan
 
 | Status | Jumlah |
