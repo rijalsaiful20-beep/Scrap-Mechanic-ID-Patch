@@ -8,7 +8,7 @@
 						{
 							"duration": 3,
 							"sound": "lorenzo_q19_01_01",
-							"text": "Hei, jagoan. Ini Lorenzo."
+							"text": "Hei, hotshot. Ini Lorenzo."
 						},
 						{
 							"duration": 3,
@@ -18,7 +18,7 @@
 						{
 							"duration": 4,
 							"sound": "lorenzo_q19_01_03",
-							"text": "Baut-bautku sampai miring! Jagoan, kukira sebelumnya aku sudah marah besar pada mereka, tapi sekarang aku benar-benar murka!"
+							"text": "Baut-bautku sampai miring! Hotshot, kukira sebelumnya aku sudah marah besar pada mereka, tapi sekarang aku benar-benar murka!"
 						},
 						{
 							"duration": 3,
@@ -43,7 +43,7 @@
 						{
 							"duration": 4,
 							"sound": "lorenzo_q19_01_08",
-							"text": "Tapi aneh sekali, jagoan. Sinyalnya muncul sesaat, lalu menghilang kembali entah ke mana."
+							"text": "Tapi aneh sekali, hotshot. Sinyalnya muncul sesaat, lalu menghilang kembali entah ke mana."
 						},
 						{
 							"duration": 4,
@@ -95,7 +95,7 @@
 						{
 							"duration": 3,
 							"sound": "lorenzo_q19_04_01",
-							"text": "Jagoan! Hei, jagoan, kau di sana?"
+							"text": "Hotshot! Hei, hotshot, kau di sana?"
 						},
 						{
 							"duration": 3,
@@ -105,7 +105,7 @@
 						{
 							"duration": 5,
 							"sound": "lorenzo_q19_04_03",
-							"text": "Kau tidak akan percaya, jagoan. Ada markas yang luar biasa besar dan kereta yang superrr besar di sini!"
+							"text": "Kau tidak akan percaya, hotshot. Ada markas yang luar biasa besar dan kereta yang superrr besar di sini!"
 						},
 						{
 							"duration": 4,
@@ -145,7 +145,7 @@
 						{
 							"duration": 3,
 							"sound": "lorenzo_q19_04_11",
-							"text": "Kau harus melihatnya sendiri, jagoan. Pemandangannya benar-benar luar biasa."
+							"text": "Kau harus melihatnya sendiri, hotshot. Pemandangannya benar-benar luar biasa."
 						}
 					],
 					"name": "LorenzoFloorArrival",
@@ -157,7 +157,7 @@
 						{
 							"duration": 3,
 							"sound": "lorenzo_q19_06_01",
-							"text": "Jagoan! Kau di mana? Aku kepanasan sampai rasanya meleleh di sini!"
+							"text": "Hotshot! Kau di mana? Aku kepanasan sampai rasanya meleleh di sini!"
 						},
 						{
 							"duration": 3,
@@ -167,7 +167,7 @@
 						{
 							"duration": 3,
 							"sound": "lorenzo_q19_06_03",
-							"text": "Aku butuh kau segera datang ke sini, secepat mungkin, mengerti, jagoan?"
+							"text": "Aku butuh kau segera datang ke sini, secepat mungkin, mengerti, hotshot?"
 						},
 						{
 							"duration": 4,
@@ -183,7 +183,7 @@
 						{
 							"duration": 3,
 							"sound": "lorenzo_q19_06_06",
-							"text": "Sebaiknya kau segera ke sini, mengerti, jagoan?"
+							"text": "Sebaiknya kau segera ke sini, mengerti, hotshot?"
 						}
 					],
 					"name": "LorenzoTrainIntro",
@@ -195,7 +195,7 @@
 						{
 							"duration": 3,
 							"sound": "lorenzo_q19_07_01",
-							"text": "Baiklah, jagoan. Keretanya siap berangkat."
+							"text": "Baiklah, hotshot. Keretanya siap berangkat."
 						},
 						{
 							"duration": 4,
@@ -220,7 +220,7 @@
 						{
 							"duration": 3,
 							"sound": "lorenzo_q19_07_06",
-							"text": "Ayo, jagoan. Aku tahu perjalanan ke sini tidak mudah."
+							"text": "Ayo, hotshot. Aku tahu perjalanan ke sini tidak mudah."
 						},
 						{
 							"duration": 3,
@@ -267,7 +267,7 @@
 						{
 							"duration": 3,
 							"sound": "lorenzo_q19_07_15",
-							"text": "Sekarang ayo kita ambil inti itu, jagoan. Gas pol!"
+							"text": "Sekarang ayo kita ambil inti itu, hotshot. Gas pol!"
 						}
 					],
 					"name": "LorenzoTrainBoarded",
