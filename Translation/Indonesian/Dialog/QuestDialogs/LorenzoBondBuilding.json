@@ -8,7 +8,7 @@
 						{
 							"duration": 3,
 							"sound": "lorenzo_bb01_01",
-							"text": "Bagaimana kabarmu, jagoan? Baik-baik saja?"
+							"text": "Bagaimana kabarmu, hotshot? Baik-baik saja?"
 						},
 						{
 							"duration": 3,
@@ -78,7 +78,7 @@
 						{
 							"duration": 3,
 							"sound": "lorenzo_bb02_01",
-							"text": "Baiklah, jagoan. Aku tahu kau sibuk, ya? Banyak sekali yang harus kau urus."
+							"text": "Baiklah, hotshot. Aku tahu kau sibuk, ya? Banyak sekali yang harus kau urus."
 						},
 						{
 							"duration": 3,
@@ -108,7 +108,7 @@
 						{
 							"duration": 3,
 							"sound": "lorenzo_bb02_07",
-							"text": "Nanti aku telepon lagi, ya, jagoan?"
+							"text": "Nanti aku telepon lagi, ya, hotshot?"
 						}
 					],
 					"name": "lorenzo_bondbuilder2",
@@ -128,7 +128,7 @@
 						{
 							"duration": 3,
 							"sound": "lorenzo_bb03_01",
-							"text": "Kau tahu, jagoan, belakangan ini aku terus berpikir. Sebenarnya... apa yang ingin kau lakukan?"
+							"text": "Kau tahu, hotshot, belakangan ini aku terus berpikir. Sebenarnya... apa yang ingin kau lakukan?"
 						},
 						{
 							"duration": 3,
@@ -178,12 +178,12 @@
 						{
 							"duration": 4,
 							"sound": "lorenzo_bb03_11",
-							"text": "Ibuku pasti akan membuat zozzona andalannya untukmu. Jagoan, rasanya benar-benar luar biasa!"
+							"text": "Ibuku pasti akan membuat zozzona andalannya untukmu. Hotshot, rasanya benar-benar luar biasa!"
 						},
 						{
 							"duration": 4,
 							"sound": "lorenzo_bb03_12",
-							"text": "Bagaimanapun, aku harus kembali bekerja. Sampai nanti, jagoan!"
+							"text": "Bagaimanapun, aku harus kembali bekerja. Sampai nanti, hotshot!"
 						}
 					],
 					"name": "lorenzo_bondbuilder3",
@@ -283,7 +283,7 @@
 						{
 							"duration": 3,
 							"sound": "lorenzo_bb012_01",
-							"text": "Hei, jagoan. Kau harus bicara dengan Hubert."
+							"text": "Hei, hotshot. Kau harus bicara dengan Hubert."
 						},
 						{
 							"duration": 3,
@@ -328,7 +328,7 @@
 						{
 							"duration": 2,
 							"sound": "lorenzo_bb012_10",
-							"text": "Terima kasih, jagoan. Lorenzo selesai."
+							"text": "Terima kasih, hotshot. Lorenzo selesai."
 						}
 					],
 					"name": "lorenzo_bondbuilder5",
@@ -348,7 +348,7 @@
 						{
 							"duration": 3,
 							"sound": "lorenzo_bb013_01",
-							"text": "Hei, jagoan. Aku tahu kau sudah berusaha sebaik mungkin."
+							"text": "Hei, hotshot. Aku tahu kau sudah berusaha sebaik mungkin."
 						},
 						{
 							"duration": 3,
