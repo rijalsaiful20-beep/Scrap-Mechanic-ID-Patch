@@ -103,12 +103,17 @@ Proyek ini merupakan patch terjemahan komunitas dan tidak berafiliasi dengan, di
 
 Buka halaman [Releases](https://github.com/rijalsaiful20-beep/Scrap-Mechanic-ID-Patch/releases), pilih rilis terbaru, lalu unduh file ZIP pada bagian **Assets**.
 
-### 2. Tambahkan folder bahasa Indonesian
+### 2. Cadangkan folder bahasa asli
 
-1. Buka folder instalasi Scrap Mechanic melalui Steam.
-2. Buka `Data/Gui/Language`.
-3. Ekstrak isi ZIP ke folder utama game. ZIP akan menambahkan `Data/Gui/Language/Indonesian`.
-4. Jalankan game dan pilih bahasa **Indonesian** dari menu bahasa.
+Sebelum memasang patch, gunakan File Explorer untuk membuat salinan folder `Data/Gui/Language` dan `Survival/Gui/Language` dari folder instalasi game. Simpan salinannya di lokasi lain agar file asli dapat dipulihkan jika diperlukan.
+
+### 3. Pasang patch
+
+1. Tutup Scrap Mechanic.
+2. Buka folder instalasi game melalui Steam.
+3. Ekstrak isi ZIP ke folder utama Scrap Mechanic. Gabungkan folder jika diminta.
+4. ZIP menambahkan file bahasa Indonesian di `Data/Gui/Language` dan `Survival/Gui/Language`.
+5. Jalankan game dan pilih bahasa **Indonesian** dari menu bahasa.
 
 ---
 
