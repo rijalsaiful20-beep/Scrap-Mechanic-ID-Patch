@@ -6,9 +6,9 @@
 
 Menerjemahkan antarmuka, deskripsi item, panduan editor, dan dialog agar lebih nyaman dimainkan oleh pemain Indonesia.
 
-[![Translation Progress](https://img.shields.io/badge/Translation%20Progress-94.7%25-orange?style=for-the-badge)](https://github.com/rijalsaiful20-beep/Scrap-Mechanic-ID-Patch)
-[![Completed Files](https://img.shields.io/badge/Files%20Completed-54%2F57-2ea44f?style=for-the-badge)](https://github.com/rijalsaiful20-beep/Scrap-Mechanic-ID-Patch)
-[![Remaining Files](https://img.shields.io/badge/Files%20Remaining-3-blue?style=for-the-badge)](https://github.com/rijalsaiful20-beep/Scrap-Mechanic-ID-Patch)
+[![Translation Progress](https://img.shields.io/badge/Translation%20Progress-100%25-brightgreen?style=for-the-badge)](https://github.com/rijalsaiful20-beep/Scrap-Mechanic-ID-Patch)
+[![Completed Files](https://img.shields.io/badge/Files%20Completed-57%2F57-2ea44f?style=for-the-badge)](https://github.com/rijalsaiful20-beep/Scrap-Mechanic-ID-Patch)
+[![Remaining Files](https://img.shields.io/badge/Files%20Remaining-0-brightgreen?style=for-the-badge)](https://github.com/rijalsaiful20-beep/Scrap-Mechanic-ID-Patch)
 
 </div>
 
@@ -18,14 +18,14 @@ Menerjemahkan antarmuka, deskripsi item, panduan editor, dan dialog agar lebih n
 
 | Status | Jumlah |
 |:--|--:|
-| ✅ Selesai diterjemahkan | **54 file** |
-| 🕓 Belum diterjemahkan | **3 file** |
+| ✅ Selesai diterjemahkan | **57 file** |
+| 🕓 Belum diterjemahkan | **0 file** |
 | 📁 Total file yang diterjemahkan | **57 file** |
 | 🚫 File konfigurasi (tidak memerlukan terjemahan) | **2 file** |
 
-**Progress keseluruhan: 94,7%**
+**Progress keseluruhan: 100%**
 
-`███████████████████░` **94,7%**
+`████████████████████` **100%**
 
 > Persentase dihitung berdasarkan jumlah file terjemahan yang sudah selesai, bukan jumlah kata atau baris yang sudah diterjemahkan. File yang masih dikerjakan belum dihitung sebagai selesai.
 
@@ -43,14 +43,14 @@ Menerjemahkan antarmuka, deskripsi item, panduan editor, dan dialog agar lebih n
 | Catatan / log | `LogEntryDescriptions.json` | ✅ |
 | Antarmuka log item | `LogItemInterfaceTags.txt` | ✅ |
 | Antarmuka misi | `QuestInterfaceTags.txt` | ✅ |
-| Dialog misi | `AxobotBarkDialog.json`, `AxobotDialog.json`, `BosstrainQuestDialog.json`, `BuildWatchtowerQuestDialog.json`, `BuilderQuestDialog.json`, `ClearMinidungeonQuest.json`, `ClearWarehouseQuest.json`, `DestroyWarehouseQuestDialog.json`, `DrillbotFightDialog.json`, `DrillbotIntroCutsceneDialog.json`, `DrillbotOutsideCutsceneDialog.json`, `EndQuestDialog.json`, `FeedFarmersQuestDialog.json`, `FindExcavationQuestDialog.json`, `FindRecordingQuestDialog.json`, `FirstQuotaDialog.json`, `HubertBarkDialog.json`, `HubertBondBuilding.json`, `HubertPhoneCalls.json`, `LorenzoBarkDialog.json`, `LorenzoBondBuilding.json`, `LorenzoPhoneCalls.json`, `LorenzoRemindersDialog.json`, `MiningHubDialog.json`, `MysteriousCallerDialog.json`, `PhaeBarkDialog.json`, `PhaeBondBuilding.json`, `PhoneQuestDialog.json`, `RebuildWatchtowerQuestDialog.json`, `Recording1Dialog.json`, `Recording2Dialog.json`, `Recording3Dialog.json`, `SaveTheWatchtowerQuestDialog.json`, `SavingPhaeDialog.json`, `ScrapyardQuestDialog.json`, `SecondQuotaDialog.json`, `SecondStationDialog.json`, `TraderTrackingQuest.json`, `TrashbotFightDialog.json` | ✅ |
+| Dialog misi | `AxobotBarkDialog.json`, `AxobotDialog.json`, `BosstrainQuestDialog.json`, `BuildWatchtowerQuestDialog.json`, `BuilderQuestDialog.json`, `BuilderQuestTemplateDialog.json`, `ClearMinidungeonQuest.json`, `ClearWarehouseQuest.json`, `DestroyWarehouseQuestDialog.json`, `DrillbotFightDialog.json`, `DrillbotIntroCutsceneDialog.json`, `DrillbotOutsideCutsceneDialog.json`, `EndQuestDialog.json`, `FeedFarmersQuestDialog.json`, `FindExcavationQuestDialog.json`, `FindRecordingQuestDialog.json`, `FirstQuotaDialog.json`, `HubertBarkDialog.json`, `HubertBondBuilding.json`, `HubertPhoneCalls.json`, `LorenzoBarkDialog.json`, `LorenzoBondBuilding.json`, `LorenzoPhoneCalls.json`, `LorenzoRemindersDialog.json`, `MiningHubDialog.json`, `MysteriousCallerDialog.json`, `PhaeBarkDialog.json`, `PhaeBondBuilding.json`, `PhoneCall.json`, `PhoneQuestDialog.json`, `RebuildWatchtowerQuestDialog.json`, `Recording1Dialog.json`, `Recording2Dialog.json`, `Recording3Dialog.json`, `SaveTheWatchtowerQuestDialog.json`, `SavingPhaeDialog.json`, `ScrapyardQuestDialog.json`, `SecondQuotaDialog.json`, `SecondStationDialog.json`, `TraderTrackingQuest.json`, `TrashbotFightDialog.json`, `WarehouseMainframeDialog.json` | ✅ |
 
 ### 🕓 Dalam antrean
 
 | Kategori | Jumlah | Status |
 |:--|--:|:--:|
-| Dialog misi (`Dialog/QuestDialogs/`) | 3 file | 🕓 |
-| **Total tersisa** | **5 file** | |
+| Dialog misi (`Dialog/QuestDialogs/`) | 0 file | ✅ |
+| **Total tersisa** | **0 file** | |
 
 ### 🚫 Tidak termasuk target terjemahan
 
